@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-11-28",
+   "number": 34,
+   "headline": "AI agents placed 0.4% of Black Friday orders, families trust them with groceries not TVs, and Skylight hides its subscription until February",
+   "brief": "Bain says AI agents placed just 0.4% of online orders, and about half of big retailers still block them. Shoppers are far more willing to let AI buy groceries than electronics. Skylight extends its bundle deals to Nov 30 with Plus billing delayed to Feb 1, Google still has no new Nest Hub, and early Alexa+ in France is smart but slow.",
+   "generated_at": "Daily run",
+   "item_count": 6,
+   "zh": {
+    "headline": "黑五 AI 代理只下了 0.4% 的订单，家庭肯让它买菜不肯让它买电视，Skylight 把订阅费藏到 2 月",
+    "brief": "贝恩说 AI 代理只完成了 0.4% 的网购订单，约一半大零售商仍在屏蔽它们。消费者愿意让 AI 买菜，远多于买电子产品。Skylight 把套装优惠延到 11 月 30 日，Plus 推迟到 2 月 1 日收费；谷歌仍没有新的 Nest Hub；法国抢先版 Alexa+ 聪明但慢。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-11-27",
    "number": 33,
    "headline": "Black Friday's AI traffic more than doubles, OpenAI edits its neutrality promise, and Amazon buys ads on the chatbot it blocks",

@@ -1,0 +1,173 @@
+{
+ "issue": {
+  "id": "2026-11-28",
+  "number": 34,
+  "headline": "AI agents placed 0.4% of Black Friday orders, families trust them with groceries not TVs, and Skylight hides its subscription until February",
+  "brief": "Bain says AI agents placed just 0.4% of online orders, and about half of big retailers still block them. Shoppers are far more willing to let AI buy groceries than electronics. Skylight extends its bundle deals to Nov 30 with Plus billing delayed to Feb 1, Google still has no new Nest Hub, and early Alexa+ in France is smart but slow.",
+  "generated_at": "Daily run",
+  "item_count": 6,
+  "zh": {
+   "headline": "黑五 AI 代理只下了 0.4% 的订单，家庭肯让它买菜不肯让它买电视，Skylight 把订阅费藏到 2 月",
+   "brief": "贝恩说 AI 代理只完成了 0.4% 的网购订单，约一半大零售商仍在屏蔽它们。消费者愿意让 AI 买菜，远多于买电子产品。Skylight 把套装优惠延到 11 月 30 日，Plus 推迟到 2 月 1 日收费；谷歌仍没有新的 Nest Hub；法国抢先版 Alexa+ 聪明但慢。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-11-28",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust",
+   "published": "Nov 27",
+   "title": "Bain: AI agents placed just 0.4% of online orders, and about half of big retailers won't let them shop",
+   "summary": "Bain & Co found AI agent purchases were 0.4% of global e-commerce transactions and 0.2% of their value. Human Forward tested ChatGPT, Gemini, Muse and other agents on 200 websites, and about half of big retailers and popular brands did not let them shop. Meanwhile Adobe says AI traffic to US retail sites more than doubled on Thanksgiving.",
+   "relevance": "Agents are winning the research step but not the checkout, and many stores still shut the door on them. Kora's grocery ordering works because it hands a ready cart to Instacart, a partner that wants the order, instead of sending a bot to fight a website.",
+   "take": "Record traffic, 0.4% of orders. The agents came to Black Friday to window-shop. Kora should pitch 'the cart is already built' and leave 'it buys for you' to the people still waiting on retailer permission.",
+   "runtu": "My Black Friday was a list on the fridge and a cart I checked myself. Save me the twenty minutes and I don't need the robot to press 'buy'.",
+   "deep_analysis": {
+    "what": "Bain measured agent purchases at 0.4% of global e-commerce transactions and 0.2% of value. About half of big retailers in Human Forward's 200-site test block AI assistants. Amazon blocked Meta's Muse in September, eBay, United and Kohl's restrict agents, JPMorgan blocked outside agents last month, and Best Buy's terms say it is not responsible for any 'Digital Agent'. Visa found agents failed 42.8% of shopping runs.",
+    "impact": "Trust is the bottleneck, not interest. A Morning Consult poll for Visa found 54% of adults have used AI for a shopping task, but only 23% trust it to pay. Liability is unsettled, and retailers and banks are pushing the risk onto shoppers. Assistants that keep a person in the loop for the final tap fit where families actually are.",
+    "next": [
+     "Keep the confirm-before-checkout step in Kora's Instacart flow, and say so plainly in marketing",
+     "Watch Cyber Monday numbers from Adobe and Bain for any jump in agent checkout share",
+     "Track which grocers block agents versus partner with them before planning any new store integrations"
+    ]
+   },
+   "zh": {
+    "published": "11月27日",
+    "title": "贝恩：AI 代理只下了 0.4% 的网购订单，大约一半大零售商不让它们进门",
+    "summary": "贝恩咨询发现，AI 代理完成的购买只占全球电商交易笔数的 0.4%、金额的 0.2%。Human Forward 用 ChatGPT、Gemini、Muse 等代理测试了 200 个网站，大约一半大零售商和热门品牌不允许 AI 助手下单。与此同时，Adobe 说感恩节当天从 AI 导到美国零售网站的流量翻了一倍多。",
+    "relevance": "代理赢下了做功课，没赢下结账，很多商店还把它们挡在门外。Kora 的买菜功能把做好的购物车交给愿意接单的合作方 Instacart，而不是派个机器人去跟网站硬碰。",
+    "take": "流量创纪录，订单 0.4%。AI 代理来黑五，主要是逛街。Kora 就讲“购物车已经帮你装好了”，“替你下单”这句话留给还在等零售商点头的人。",
+    "runtu": "我的黑五就是冰箱上一张单子，购物车我自己看一遍。帮我省二十分钟就够了，“付款”那一下我自己按。",
+    "deep_analysis": {
+     "what": "贝恩测得代理购买占全球电商交易笔数 0.4%、金额 0.2%。Human Forward 测试的 200 个网站里，约一半大零售商屏蔽 AI 助手。亚马逊 9 月封了 Meta 的 Muse，eBay、美联航和 Kohl's 限制代理，摩根大通上个月拦下外部代理，百思买条款写明不为任何“数字代理”的行为负责。Visa 测试中，代理有 42.8% 的购物任务失败。",
+     "impact": "卡住的是信任，不是兴趣。Visa 委托 Morning Consult 的调查显示，54% 的成年人用 AI 做过购物相关的事，但只有 23% 放心让它付钱。责任归属还没定，零售商和银行在把风险推给消费者。最后一步让人自己确认的助手，正好贴合家庭现在的状态。",
+     "next": [
+      "保留 Kora 买菜流程中“结账前确认”这一步，并在宣传里直说",
+      "关注 Adobe 和贝恩的网络星期一数据，看代理结账占比有没有跳升",
+      "规划新的商店接入之前，先摸清哪些超市屏蔽代理、哪些愿意合作"
+     ]
+    }
+   },
+   "id": "2026-11-28-01"
+  },
+  {
+   "date": "2026-11-28",
+   "rank": 2,
+   "topic": "grocery",
+   "priority": "high",
+   "source": "Fortune via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/black-friday-put-ai-shopping-080000379.html",
+   "published": "Nov 27",
+   "title": "52% of US shoppers would let AI buy groceries, but only 15% would trust it with electronics",
+   "summary": "An American Express survey cited by Fortune found 52% of US consumers would let AI buy household essentials or groceries, against 15% for big-ticket items like electronics. In a Visa test, 22 AI agents each made 15 shopping trips, and only 57% ended in a purchase or suggestion that matched the shopper's needs. A Zeta poll found just 9% would let AI buy gifts without reviewing them first.",
+   "relevance": "Groceries are the purchase families are most willing to hand to AI, which is exactly where Kora's fridge-photo meal plans and Instacart ordering sit. The low trust on everything else is a reason to stay focused on the weekly shop.",
+   "take": "Families will trust a robot with milk, not with a TV. Turns out the boring purchase is the winning one. Kora should own the weekly grocery run before anyone else notices.",
+   "runtu": "Groceries are the same twenty things every week anyway. Get those right and I'll stop checking every line.",
+   "zh": {
+    "published": "11月27日",
+    "title": "52% 的美国消费者愿意让 AI 买菜，愿意让它买电子产品的只有 15%",
+    "summary": "《财富》引用的美国运通调查显示，52% 的美国消费者愿意让 AI 购买日用品或食品杂货，愿意让它买电子产品等大件的只有 15%。在 Visa 的测试里，22 个 AI 代理各完成 15 次购物，只有 57% 的结果符合购物者需求。Zeta 的调查发现，只有 9% 的人愿意让 AI 不经检查就买礼物。",
+    "relevance": "买菜是家庭最愿意交给 AI 的一类消费，正好是 Kora 拍冰箱做膳食计划、再用 Instacart 下单的位置。其他品类信任度低，说明 Kora 应该继续专注每周采购。",
+    "take": "牛奶可以交给机器人，电视不行。最无聊的那单生意，偏偏最好做。Kora 趁别人还没反应过来，先把每周买菜这件事拿下。",
+    "runtu": "每周买的反正就是那二十样。把这些弄对了，我就不用一行一行去核对了。"
+   },
+   "id": "2026-11-28-02"
+  },
+  {
+   "date": "2026-11-28",
+   "rank": 3,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Skylight",
+   "url": "https://myskylight.com/products/calendar-max-two-buddies-with-plus-plan-bundle",
+   "published": "Nov 28",
+   "title": "Skylight stretches Black Friday to Nov 30, with up to $220 off Calendar bundles and Plus billing pushed to Feb 1",
+   "summary": "Skylight's store lists the 15-inch Calendar 2 with one Buddy at $379.98 (was $479.98) and the 27-inch Calendar Max with two Buddies at $699.97 (was $919.97). The deals end November 30 at 11:59 PM PST. Bundles with Plus show $79 a year starting February 1, so the subscription stays free through the holidays.",
+   "relevance": "Skylight is selling the whole household, not one screen, by pairing the wall calendar with kid devices. Delaying the $79 Plus charge to February hides the subscription cost during gift season, which is the comparison Kora's buyers will make.",
+   "take": "Free Plus until February, when the gift glow wears off and the card gets billed. Smart. Kora's answer is to make its own full price easy to see in one line.",
+   "runtu": "A February bill I forgot about is how I end up paying for three apps. Show me the yearly cost on the box and I'll trust you more.",
+   "zh": {
+    "published": "11月28日",
+    "title": "Skylight 把黑五延到 11 月 30 日，套装最高省 220 美元，Plus 订阅推迟到 2 月 1 日才收费",
+    "summary": "Skylight 官网上，15 英寸 Calendar 2 加一个 Buddy 的套装卖 379.98 美元（原价 479.98），27 英寸 Calendar Max 加两个 Buddy 卖 699.97 美元（原价 919.97）。优惠截止到太平洋时间 11 月 30 日 23:59。带 Plus 的套装显示每年 79 美元、从 2 月 1 日开始收费，也就是整个假期订阅都免费。",
+    "relevance": "Skylight 卖的是一整个家：墙上的日历加上给孩子的小设备。把 79 美元的 Plus 收费推到 2 月，送礼季里订阅成本就看不见了，而这恰恰是 Kora 的买家会比较的地方。",
+    "take": "Plus 免费到 2 月，等礼物的新鲜劲过了再扣卡。聪明。Kora 的回应很简单：一句话把自己的全部价格写清楚。",
+    "runtu": "我就是这样被 2 月份忘掉的账单绑上三个 App 的。盒子上写明一年多少钱，我反而更信你。"
+   },
+   "id": "2026-11-28-03"
+  },
+  {
+   "date": "2026-11-28",
+   "rank": 4,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/11/27/amazon-echo-show-black-friday-google-nest-hub",
+   "published": "Nov 27",
+   "title": "Google still has no new Nest Hub, and a 9to5Google editor is tempted by $99.99 Echo Shows",
+   "summary": "9to5Google's Ben Schoon wrote that Google has not released a new Nest Hub, whose last hardware update was in 2021, and the Nest Hub Max's in 2019. The Echo Show 8.7-inch and 11-inch are each about $100 off for Black Friday, starting at $99.99.",
+   "relevance": "Google's kitchen display is aging while Amazon sells screens near cost, so the low end of the market is Amazon's for now. Kora competes on family features and calm, not on being the cheapest screen.",
+   "take": "Five years without a new Nest Hub, and Google's own fans are eyeing the Echo aisle. A shelf is not a strategy. Kora should court the Nest Hub owners whose Assistant leaves their displays next August.",
+   "runtu": "If my screen is getting old and its assistant is going away, I'll switch. Just make moving our calendar over painless.",
+   "zh": {
+    "published": "11月27日",
+    "title": "谷歌还是没有新的 Nest Hub，9to5Google 的编辑都开始心动 99.99 美元的 Echo Show 了",
+    "summary": "9to5Google 的 Ben Schoon 写道，谷歌一直没发布新的 Nest Hub，它上一次硬件更新是 2021 年，Nest Hub Max 则是 2019 年。黑五期间，8.7 英寸和 11 英寸的 Echo Show 各降约 100 美元，起价 99.99 美元。",
+    "relevance": "谷歌的厨房屏在变老，亚马逊在接近成本价卖屏，低端市场暂时归亚马逊。Kora 拼的是家庭功能和安静好用，不是最便宜的屏。",
+    "take": "五年没出新 Nest Hub，连谷歌的粉丝都在逛 Echo 货架了。货架不等于战略。Kora 该去争取那些 Nest Hub 用户，明年 8 月他们屏上的 Assistant 就要下线了。",
+    "runtu": "屏旧了、助手也要没了，我就换。只要把我们家日历搬过来别太折腾。"
+   },
+   "id": "2026-11-28-04"
+  },
+  {
+   "date": "2026-11-28",
+   "rank": 5,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "Journal du Net",
+   "url": "https://www.journaldunet.com/intelligence-artificielle/1558565-alexa-amazon-rattrape-enfin-chatgpt-et-gemini-a-un-detail-pres/",
+   "published": "Nov 24",
+   "title": "Alexa+ heads to France, but a hands-on test timed 4 seconds for a smart-home command and 8 for a restaurant search",
+   "summary": "Journal du Net tested early-access Alexa+ in France on an Echo Dot Max ahead of a public release expected in the coming weeks. It found answers about two to three times slower than the old Alexa, around 4 seconds for a smart-home command and 8 for a restaurant search. Alexa+ will be included with Prime or cost €22.99 a month without it.",
+   "relevance": "Amazon's smarter assistant is trading speed for brains, and a busy kitchen notices every second. Fast answers to simple requests like timers and lists are where 'Hey Kora' can beat it.",
+   "take": "Smarter, just slower. Eight seconds to find a restaurant is long enough to call one. Kora should time its own 'Hey Kora' replies and brag if they win.",
+   "runtu": "Eight seconds with a pot boiling over is forever. I'd take a quick dumb timer over a slow clever one.",
+   "zh": {
+    "published": "11月24日",
+    "title": "Alexa+ 要进法国了，但实测智能家居指令要 4 秒，找餐厅要 8 秒",
+    "summary": "Journal du Net 在法国用 Echo Dot Max 试用了抢先版 Alexa+，正式版预计几周内上线。测试发现回答比旧版 Alexa 慢两到三倍，智能家居指令约 4 秒，搜餐厅约 8 秒。Alexa+ 将包含在 Prime 会员里，非会员每月 22.99 欧元。",
+    "relevance": "亚马逊的新助手用速度换了聪明，而忙乱的厨房对每一秒都很敏感。在计时器、清单这类简单请求上回答得快，就是“Hey Kora”能赢的地方。",
+    "take": "更聪明了，只是更慢。找家餐厅要 8 秒，够直接打个电话了。Kora 不妨给“Hey Kora”的回应计个时，赢了就大声说。",
+    "runtu": "锅都快溢出来了，8 秒就是一辈子。我宁要一个快的笨计时器，也不要一个慢的聪明助手。"
+   },
+   "id": "2026-11-28-05"
+  },
+  {
+   "date": "2026-11-28",
+   "rank": 6,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "Tech Times UK",
+   "url": "https://www.techtimes.co.uk/ai-shopping-agents-black-friday-scam-risks-1810448",
+   "published": "Nov 27",
+   "title": "Black Friday turns into 'AI versus AI' as hidden webpage instructions can push shopping agents off course",
+   "summary": "Tech Times UK reports that malicious instructions hidden in content an agent reads, such as a webpage, can push it to disclose information or misuse connected tools. TrendLife's Lynette Owens called it 'a war of AI versus AI'. The advice: limit agent access, never share one-time passcodes, and require approval before any payment.",
+   "relevance": "Families will judge every home assistant by whether it can be tricked into spending money or leaking details. Kora's approval-before-purchase design is a safety feature worth saying out loud.",
+   "take": "The scammers bought AI too. Shocking. Every 'confirm before you pay' screen Kora has is now a selling point, not friction.",
+   "runtu": "If a webpage can boss my assistant around, it doesn't get my card. Ask me first, every time.",
+   "zh": {
+    "published": "11月27日",
+    "title": "黑五变成“AI 对 AI”：网页里藏的指令能把购物代理带偏",
+    "summary": "Tech Times UK 报道，藏在代理读取内容（比如网页）里的恶意指令，可能让它泄露信息或滥用已连接的工具。趋势科技 TrendLife 的 Lynette Owens 称之为“AI 对 AI 的战争”。建议是：限制代理权限，绝不分享一次性验证码，任何付款前都要人工批准。",
+    "relevance": "家庭会用一个标准衡量所有家用助手：它会不会被骗着花钱或泄露信息。Kora 的“先确认再购买”设计是值得大声说出来的安全功能。",
+    "take": "骗子也买了 AI，真意外。Kora 每一个“付款前确认”的页面，现在都是卖点，不是麻烦。",
+    "runtu": "网页都能指挥我的助手，那它就别想碰我的卡。每次都先问我。"
+   },
+   "id": "2026-11-28-06"
+  }
+ ]
+}
