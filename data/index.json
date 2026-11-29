@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-11-29",
+   "number": 35,
+   "headline": "UK restaurants hang up on AI bookers, AI shoppers convert 74% better, and a South African grocer puts an AI chef in the basket",
+   "brief": "Meta's Muse reached the UK this week, and restaurant owners say AI booking bots are pushing them back to the phone. Adobe says AI-referred shoppers converted 74% better on Thanksgiving. Woolworths South Africa is widening its AI recipe assistant that drops ingredients straight into the cart.",
+   "generated_at": "Daily run",
+   "item_count": 3,
+   "zh": {
+    "headline": "英国餐厅挂断 AI 订位电话，AI 导流的买家转化高 74%，南非超市把 AI 大厨塞进购物车",
+    "brief": "Meta 的 Muse 本周登陆英国，餐厅老板说 AI 订位机器人正把他们逼回电话订位。Adobe 称感恩节当天 AI 导流来的顾客转化率高 74%。南非 Woolworths 正在扩大 AI 菜谱助手的开放范围，食材可一键进购物车。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-11-28",
    "number": 34,
    "headline": "AI agents placed 0.4% of Black Friday orders, families trust them with groceries not TVs, and Skylight hides its subscription until February",

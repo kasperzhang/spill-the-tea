@@ -1,0 +1,104 @@
+{
+ "issue": {
+  "id": "2026-11-29",
+  "number": 35,
+  "headline": "UK restaurants hang up on AI bookers, AI shoppers convert 74% better, and a South African grocer puts an AI chef in the basket",
+  "brief": "Meta's Muse reached the UK this week, and restaurant owners say AI booking bots are pushing them back to the phone. Adobe says AI-referred shoppers converted 74% better on Thanksgiving. Woolworths South Africa is widening its AI recipe assistant that drops ingredients straight into the cart.",
+  "generated_at": "Daily run",
+  "item_count": 3,
+  "zh": {
+   "headline": "英国餐厅挂断 AI 订位电话，AI 导流的买家转化高 74%，南非超市把 AI 大厨塞进购物车",
+   "brief": "Meta 的 Muse 本周登陆英国，餐厅老板说 AI 订位机器人正把他们逼回电话订位。Adobe 称感恩节当天 AI 导流来的顾客转化率高 74%。南非 Woolworths 正在扩大 AI 菜谱助手的开放范围，食材可一键进购物车。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "The Guardian (via AOL)",
+   "url": "https://www.aol.co.uk/articles/told-never-call-again-ai-080034000.html",
+   "published": "Nov 28",
+   "title": "'I told it never to call again': UK restaurants turn against AI booking bots as Meta's Muse lands",
+   "summary": "Meta's Muse agent launched in the UK this week and can book restaurants and shop for users. Bouchon Racine's co-owner took a booking call that sounded human until he asked, and the voice said it was 'an AI booking process'. Resy has banned bot accounts that refreshed pages thousands of times to grab tables.",
+   "relevance": "Kora Plus places AI calls for reservations, so restaurant goodwill is part of the product. If owners start screening or refusing AI callers, Kora's calls need to say they are AI up front and behave like one polite guest.",
+   "take": "Muse arrived in London and the restaurants reached for the landline. Disclose in the first sentence, or ours gets the same dial tone.",
+   "runtu": "I just want a table for four on Friday without being on hold. If the restaurant knows it's a helper calling for a real family, I think most will still say yes.",
+   "deep_analysis": {
+    "what": "The Guardian reports UK restaurants returning to phone bookings as AI agents swamp online systems. A bot only admitted it was AI when Bouchon Racine's co-owner asked. Simpson's in the Strand's owner says AI is pushing him to go 'more analogue'. Resy has banned bot accounts in New York. The ICO says Meta agreed to a voluntary monitoring scheme for Muse.",
+    "impact": "Restaurants are learning to spot and resent AI callers, starting with the worst behaviour: undisclosed voices and table-grabbing bots. That backlash will not separate a polite family assistant from a scalper unless the assistant makes it obvious.",
+    "next": [
+     "Make Kora's calls state they are an AI assistant calling for a named family in the opening line.",
+     "Cap Kora to one call per request with no repeated redials or slot polling.",
+     "Track hang-ups and refusals by venue so the team sees early if restaurants start blocking AI callers."
+    ]
+   },
+   "zh": {
+    "published": "11月28日",
+    "title": "“我叫它别再打来”：Meta 的 Muse 登陆英国，餐厅开始抵制 AI 订位机器人",
+    "summary": "Meta 的 Muse 代理本周在英国上线，可以替用户订餐厅、购物。Bouchon Racine 的合伙人接到一通听起来像真人的订位电话，追问之下对方才承认是“AI 订位流程”。Resy 已封禁一批机器人账号，它们把订位页面刷新上千次来抢桌。",
+    "relevance": "Kora Plus 会用 AI 打电话订位，餐厅的好感本身就是产品的一部分。如果餐厅开始筛掉或拒接 AI 来电，Kora 的电话就得一开口说明是 AI，并且像一位有礼貌的客人。",
+    "take": "Muse 刚进伦敦，餐厅就把座机翻出来了。第一句话不亮明身份，我们也只能听忙音。",
+    "runtu": "我只想周五订个四人桌，不想在电话里干等。餐厅要是知道是帮一家人打来的助手，我觉得大多数还是会答应。",
+    "deep_analysis": {
+     "what": "《卫报》报道，AI 代理挤爆线上订位系统，英国餐厅正回到电话订位。Bouchon Racine 合伙人追问后，机器人才承认是 AI。Simpson's in the Strand 的老板说 AI 让他想“更传统一点”。Resy 在纽约封了机器人账号。英国信息专员办公室说 Meta 已同意对 Muse 进行自愿监测和报告。",
+     "impact": "餐厅正在学会识别并反感 AI 来电，起因是最糟的行为：不表明身份的声音和抢桌机器人。除非助手主动说清楚，这股反弹不会把礼貌的家庭助手和黄牛分开。",
+     "next": [
+      "让 Kora 的电话第一句就说明自己是替某个家庭打电话的 AI 助手。",
+      "每个请求只打一次，不重复拨打、不反复刷空位。",
+      "按餐厅记录挂断和拒绝，尽早发现餐厅是否开始屏蔽 AI 来电。"
+     ]
+    }
+   },
+   "date": "2026-11-29",
+   "id": "2026-11-29-01"
+  },
+  {
+   "rank": 2,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html",
+   "published": "Nov 28",
+   "title": "Adobe: AI traffic to US stores rose 162% on Thanksgiving, and those shoppers converted 74% better",
+   "summary": "Adobe says Thanksgiving online spending hit a record $7.1 billion, and AI-driven traffic to US retail sites rose 162% from last year. AI-referred shoppers converted 74% better and brought 92% more revenue per visit. Salesforce says shoppers using retailers' own AI agents spent 43% more per order.",
+   "relevance": "People who arrive through AI already know what they want, which is the moment Kora's shopping cards and Instacart ordering are built for. The gain is in finishing the purchase, not in more browsing.",
+   "take": "AI doesn't bring more shoppers so much as decided ones. Kora's job is to make the last tap easy, not to start a chat.",
+   "runtu": "When I know what I need, I want it in the cart and done. Show me the price and the delivery time, and let me say yes.",
+   "zh": {
+    "published": "11月28日",
+    "title": "Adobe：感恩节 AI 导流到美国零售网站的流量涨 162%，这些顾客转化率高 74%",
+    "summary": "Adobe 称感恩节网购创下 71 亿美元纪录，AI 导流到美国零售网站的流量比去年涨了 162%。AI 推荐来的顾客转化率高 74%，每次访问带来的收入多 92%。Salesforce 说，使用零售商自家 AI 代理的顾客每单多花 43%。",
+    "relevance": "从 AI 过来的人已经知道要买什么，Kora 的购物卡片和 Instacart 下单正是为这一刻设计的。价值在于帮人把单下完，而不是让人多逛。",
+    "take": "AI 带来的不是更多人，是想好了的人。Kora 要做的是让最后一下点得容易，别再开聊。",
+    "runtu": "我知道要买什么的时候，只想放进购物车就完事。告诉我价格和送达时间，让我点头就行。"
+   },
+   "date": "2026-11-29",
+   "id": "2026-11-29-02"
+  },
+  {
+   "rank": 3,
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "Bizcommunity",
+   "url": "https://bizcommunity.com/article/woolies-upgrades-app-and-delivery-network-as-online-food-sales-jump-24-184546a",
+   "published": "Nov 26",
+   "title": "Woolworths South Africa widens Woolies Chef, an AI assistant that turns its recipes into a basket",
+   "summary": "Woolworths South Africa says its AI food assistant, Woolies Chef, suggests meals from its TASTE recipe collection and adds a recipe's ingredients straight to the online basket. It is available to 110,000 customers and access is being widened. Online food sales grew 24.1% in the 19 weeks to Nov 8.",
+   "relevance": "Recipe-to-cart is becoming a standard grocer feature, even outside North America. Kora's edge has to be the family's own plan, from fridge photos and the calendar, not just a recipe button.",
+   "take": "Every grocer now has an AI chef who only shops at one store. Ours should cook for the family, not the shelf.",
+   "runtu": "A recipe that fills the cart is handy. But on a school night I need to know what fits before soccer, not what's on promo.",
+   "zh": {
+    "published": "11月26日",
+    "title": "南非 Woolworths 扩大 Woolies Chef：AI 助手把菜谱直接变成购物车",
+    "summary": "南非 Woolworths 称，旗下 AI 美食助手 Woolies Chef 会从 TASTE 菜谱库推荐餐食，并把一道菜的食材直接加进网购购物车。目前已向 11 万名顾客开放，范围还在扩大。截至 11 月 8 日的 19 周内，线上食品销售增长 24.1%。",
+    "relevance": "菜谱一键进购物车正在成为超市标配，北美以外也一样。Kora 的优势必须是这家人自己的计划，来自冰箱照片和日历，而不只是一个菜谱按钮。",
+    "take": "每家超市都有了只在自家店买菜的 AI 大厨。我们的大厨该为这一家人做饭，而不是为货架。",
+    "runtu": "菜谱能自动填购物车挺方便。可上学的晚上，我想知道的是足球课前来得及做什么，不是什么在打折。"
+   },
+   "date": "2026-11-29",
+   "id": "2026-11-29-03"
+  }
+ ]
+}
