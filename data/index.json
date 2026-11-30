@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-11-30",
+   "number": 36,
+   "headline": "Walmart lets Muse push the cart but keeps the wallet, Skylight drops to $239, and the Echo Show 15 goes for $230",
+   "brief": "A Cyber Monday issue. Walmart let Meta's Muse shop Black Friday through its own gateway, where Walmart picks the products and handles payment. Skylight and Amazon slashed family screen prices, a consumer advocate questioned Instacart's AI pricing, and a German test found Alexa+ shy about using its camera.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "沃尔玛让 Muse 推购物车但不交钱包，Skylight 降到 239 美元，Echo Show 15 只要 230 美元",
+    "brief": "网络星期一特刊。沃尔玛让 Meta 的 Muse 通过自家入口逛黑五，挑货和付款都由沃尔玛负责。Skylight 和亚马逊大幅降价家庭屏，一位消费者权益人士质疑 Instacart 的 AI 定价，德国一项测试发现 Alexa+ 对用摄像头相当拘谨。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-11-29",
    "number": 35,
    "headline": "UK restaurants hang up on AI bookers, AI shoppers convert 74% better, and a South African grocer puts an AI chef in the basket",

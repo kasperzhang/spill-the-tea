@@ -1,0 +1,150 @@
+{
+ "issue": {
+  "id": "2026-11-30",
+  "number": 36,
+  "headline": "Walmart lets Muse push the cart but keeps the wallet, Skylight drops to $239, and the Echo Show 15 goes for $230",
+  "brief": "A Cyber Monday issue. Walmart let Meta's Muse shop Black Friday through its own gateway, where Walmart picks the products and handles payment. Skylight and Amazon slashed family screen prices, a consumer advocate questioned Instacart's AI pricing, and a German test found Alexa+ shy about using its camera.",
+  "generated_at": "Daily run",
+  "item_count": 5,
+  "zh": {
+   "headline": "沃尔玛让 Muse 推购物车但不交钱包，Skylight 降到 239 美元，Echo Show 15 只要 230 美元",
+   "brief": "网络星期一特刊。沃尔玛让 Meta 的 Muse 通过自家入口逛黑五，挑货和付款都由沃尔玛负责。Skylight 和亚马逊大幅降价家庭屏，一位消费者权益人士质疑 Instacart 的 AI 定价，德国一项测试发现 Alexa+ 对用摄像头相当拘谨。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "topic": "agents",
+   "priority": "high",
+   "source": "Forbes (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-muse-black-friday-test-183443437.html",
+   "published": "Nov 29",
+   "title": "Walmart let Meta's Muse shop Black Friday, but Walmart picked the products and held the card",
+   "summary": "Walmart opened its Black Friday deals to Meta's Muse agent. Muse sends a shopping list to Walmart's Agent Gateway, and Walmart chooses the matching products. Shoppers set a spending limit and pay with a card saved in their Walmart account. Forter says Muse made 52% of agent orders on its network from Nov 21 to 27, while Amazon kept blocking Muse and eBay bans buy-for-me agents.",
+   "relevance": "Kora's meal plans hand a list to Instacart, which is the same pattern: the store, not the agent, decides what lands in the cart. As more retailers build gateways like Walmart's, Kora's value moves to the plan and the list, and the store keeps the last word.",
+   "take": "Muse got to push the cart; Walmart kept the steering wheel and the wallet. Agents are winning the list, not the checkout, so let's make Kora's list the best one in the house.",
+   "runtu": "I'm fine with the store picking the brand of milk. I just want the right price and a limit I set, so nobody surprises me at checkout.",
+   "deep_analysis": {
+    "what": "Walmart let Muse find deals, build carts and complete purchases through Walmart.com and Sam's Club. Walmart does the product matching, prices are Walmart.com prices, and payment uses a card in the shopper's Walmart account with a spending cap. Adobe counted $13.1B in US Black Friday online spending, up 11.1%, with AI-referred visits converting 68% better. Shopify says agent-sourced sales were 3.3 times last year's level, a figure not independently verified.",
+    "impact": "Big retailers are deciding the terms for outside agents one by one: Walmart opens a controlled gateway, Amazon blocks and pushes its own Alexa for Shopping, and eBay requires permission. The agent owns the conversation, while the retailer owns product choice and payment. For a family display, the scarce asset is a trusted shopping list, not checkout.",
+    "next": [
+     "Keep Kora's grocery handoff retailer-neutral so a second checkout such as Walmart's gateway can sit beside Instacart.",
+     "Show families a spending cap and a final review screen before any order leaves Kora.",
+     "Watch whether Amazon's talks with Meta reopen its store to outside agents, since that would change which checkouts families expect."
+    ]
+   },
+   "zh": {
+    "published": "11月29日",
+    "title": "沃尔玛让 Meta 的 Muse 逛黑五，但挑货和刷卡都由沃尔玛说了算",
+    "summary": "沃尔玛把黑五优惠向 Meta 的 Muse 代理开放。Muse 把购物清单发给沃尔玛的 Agent Gateway，选哪件商品由沃尔玛决定。顾客自己设消费上限，用存在沃尔玛账户里的卡付款。Forter 称 11 月 21 日至 27 日，其网络上 52% 的代理订单来自 Muse；亚马逊继续屏蔽 Muse，eBay 则禁止“代买”代理。",
+    "relevance": "Kora 的膳食计划把清单交给 Instacart，模式一样：购物车里放什么，由商店决定，不由代理决定。像沃尔玛这样的“代理入口”越多，Kora 的价值就越落在计划和清单上，最后一锤子仍归商店。",
+    "take": "Muse 推上了购物车，方向盘和钱包还攥在沃尔玛手里。代理赢的是清单，不是结账，那就把 Kora 的清单做成全家最靠谱的那张。",
+    "runtu": "牛奶买哪个牌子，商店挑我没意见。我只要价格对、上限是我定的，结账时别吓我一跳。",
+    "deep_analysis": {
+     "what": "沃尔玛允许 Muse 在 Walmart.com 和 Sam's Club 找优惠、建购物车并完成下单。商品匹配由沃尔玛做，价格按官网价，付款用顾客沃尔玛账户里的卡，并有消费上限。Adobe 统计美国黑五线上消费 131 亿美元，增长 11.1%，AI 导流访问的转化率高 68%。Shopify 称代理带来的销售是去年的 3.3 倍，但该数字未经独立核实。",
+     "impact": "大零售商正在逐个给外部代理定规矩：沃尔玛开一个受控入口，亚马逊屏蔽并主推自家 Alexa 购物，eBay 要求事先许可。对话归代理，选品和付款归零售商。对家庭屏来说，稀缺的是一张可信的购物清单，而不是结账。",
+     "next": [
+      "让 Kora 的买菜交接不绑定单一零售商，方便在 Instacart 旁边再接一个类似沃尔玛入口的结账渠道。",
+      "任何订单离开 Kora 之前，都给家庭显示消费上限和最终确认页。",
+      "关注亚马逊和 Meta 的谈判是否重新向外部代理开放，这会改变家庭对结账渠道的预期。"
+     ]
+    }
+   },
+   "date": "2026-11-30",
+   "rank": 1,
+   "id": "2026-11-30-01"
+  },
+  {
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "NBC Select",
+   "url": "https://www.nbcnews.com/select/shopping/amazon-cyber-monday-deals-2026-rcna611856",
+   "published": "Nov 30",
+   "title": "Skylight's Calendar is $239 on Amazon for Cyber Monday, cheaper than Skylight's own $249.99",
+   "summary": "NBC Select's Cyber Monday list puts the Skylight Calendar at $239 on Amazon, down from $299. Skylight's own site lists it at $249.99, down from $319.99. The calendar is one of the few family displays in the mainstream Cyber Monday roundups.",
+   "relevance": "Skylight is reaching gift shoppers through Amazon at about $240, which sets the price anchor families see when they compare Kora. Kora's 15-inch model starts at $399 CAD, so the extra AI features need to be obvious in a side-by-side.",
+   "take": "Skylight undercut itself by eleven dollars on Amazon. Cute. The real lesson: the family wall is now a Cyber Monday stocking stuffer, so Kora's 'why pay more' has to fit in one line.",
+   "runtu": "At that price a lot of families will just grab one for the holidays. Tell me in one sentence what Kora does that this one won't.",
+   "date": "2026-11-30",
+   "rank": 2,
+   "zh": {
+    "published": "11月30日",
+    "title": "网络星期一 Skylight 日历屏在亚马逊卖 239 美元，比官网的 249.99 美元还便宜",
+    "summary": "NBC Select 的网络星期一清单显示，Skylight Calendar 在亚马逊售价 239 美元，原价 299 美元。Skylight 官网标价 249.99 美元，原价 319.99 美元。这是少数进入主流网一促销榜单的家庭屏之一。",
+    "relevance": "Skylight 借亚马逊以约 240 美元触达送礼人群，这就成了家庭比较 Kora 时看到的价格锚点。Kora 15 寸版加币 399 元起，多出来的 AI 功能必须在并排对比时一眼看懂。",
+    "take": "Skylight 在亚马逊上把自己官网价砍了 11 美元，挺可爱。真正的教训是：家庭屏成了圣诞袜里的小礼物，Kora 的“为什么贵”得一句话说完。",
+    "runtu": "这个价，很多家庭过节随手就买一台了。用一句话告诉我，Kora 能做什么它做不到。"
+   },
+   "id": "2026-11-30-02"
+  },
+  {
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "9to5Toys",
+   "url": "https://9to5toys.com/2026/11/29/amazon-cyber-monday-deals-alexa-tablet-echo-time-show",
+   "published": "Nov 30",
+   "title": "Amazon's Cyber Monday puts every Echo Show on sale: the Show 15 is $230 and the Show 8 is $100",
+   "summary": "Amazon's Cyber Monday device deals cut the Echo Show 15 to $230 from $350, the Echo Show 8 to $100 from $200 and the Echo Show 11 to $155. The new Echo Show 16 is on pre-order with $100 off. Alexa tablets and the Alexa Photo Frame are discounted too.",
+   "relevance": "A wall-mountable 15-inch Echo Show at $230 is the closest big-screen rival to Kora's wall setup on price. Amazon is filling kitchens with Alexa screens this season, so Kora has to win on family organizing, not screen size.",
+   "take": "Amazon is pricing big screens like it is clearing a warehouse, and maybe it is. Kora won't win the price war; we win on the calendar a family actually keeps.",
+   "runtu": "A cheap screen on the wall is nice until nobody updates it. I'd pay more for one that keeps the whole week straight.",
+   "date": "2026-11-30",
+   "rank": 3,
+   "zh": {
+    "published": "11月30日",
+    "title": "亚马逊网一全线 Echo Show 降价：Show 15 只要 230 美元，Show 8 只要 100 美元",
+    "summary": "亚马逊网络星期一设备促销把 Echo Show 15 从 350 美元降到 230 美元，Echo Show 8 从 200 美元降到 100 美元，Echo Show 11 降到 155 美元。新款 Echo Show 16 预订立减 100 美元。Alexa 平板和 Alexa 相框也在打折。",
+    "relevance": "能上墙的 15 寸 Echo Show 卖 230 美元，是价格上最接近 Kora 壁挂方案的大屏对手。亚马逊这个季节正把 Alexa 屏铺进厨房，Kora 得靠家庭管理取胜，而不是屏幕尺寸。",
+    "take": "亚马逊给大屏定价像在清仓，说不定还真是。价格战 Kora 打不赢，我们赢在一家人真的会一直用的那本日历。",
+    "runtu": "墙上挂个便宜屏挺好，直到没人更新它。能把一整周理顺的那台，我愿意多花点钱。"
+   },
+   "id": "2026-11-30-03"
+  },
+  {
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "The Cool Down (via Yahoo News)",
+   "url": "https://yahoo.com/news/us/articles/instacart-uses-ai-test-most-090500345.html",
+   "published": "Nov 29",
+   "title": "A consumer advocate says Instacart's AI runs price experiments to find the most each shopper will pay",
+   "summary": "Lindsay Owens of the Groundwork Collaborative, author of a new book on pricing, points to Instacart's purchase of the AI pricing company Eversight. She says the tool lets companies 'run vast experiments on shoppers while they buy their groceries'. The article includes no response from Instacart.",
+   "relevance": "Instacart is where Kora's meal plans check out. If families start to doubt Instacart prices, some of that doubt lands on the Kora button that sends them there.",
+   "take": "Instacart's AI isn't just guessing what you want for dinner, critics say it's guessing what you'll pay for it. If we hand off the cart, we should at least show the receipt math.",
+   "runtu": "I compare prices on my phone already. If the app gives me a different price than my neighbour, I want to know before I order, not after.",
+   "date": "2026-11-30",
+   "rank": 4,
+   "zh": {
+    "published": "11月29日",
+    "title": "消费者权益人士称 Instacart 的 AI 在做价格实验，摸清每位顾客最多肯付多少",
+    "summary": "Groundwork Collaborative 的 Lindsay Owens 刚出了一本讲定价的书，她点名 Instacart 收购的 AI 定价公司 Eversight。她说这套工具让企业可以“在顾客买菜时对他们做大规模实验”。文章没有附上 Instacart 的回应。",
+    "relevance": "Instacart 是 Kora 膳食计划的结账平台。如果家庭开始怀疑 Instacart 的价格，这份怀疑也会落到把他们送过去的 Kora 按钮上。",
+    "take": "批评者说，Instacart 的 AI 不光猜你晚饭想吃什么，还在猜你肯掏多少钱。既然购物车是我们递过去的，至少把账算给用户看。",
+    "runtu": "我本来就会在手机上比价。要是 App 给我的价和邻居不一样，我想在下单前知道，而不是之后。"
+   },
+   "id": "2026-11-30-04"
+  },
+  {
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "ComputerBase",
+   "url": "https://computerbase.de/artikel/smart-home/echo-studio-home-kamera-echo-dot-test.100369",
+   "published": "Nov 29",
+   "title": "A German test of Amazon's camera Echo: Alexa+ spotted a board game but refused to look at a room",
+   "summary": "ComputerBase tested the Echo Studio with Home Camera and the new Echo Dot with Alexa+. The camera recognized a board game and a Blu-ray, but Alexa+ often had to be told to look and refused to judge a room, saying the camera was only for security. The new Echo Dot adds a Zigbee, Matter and Thread hub, and its standby power rose to about 2.4 to 2.8 watts.",
+   "relevance": "Amazon is teaching kitchen devices to see objects, which is close to Kora's fridge-photo meal planning. The test shows the hard part is knowing when the camera should look and when it should stay private.",
+   "take": "Alexa+ got eyes and then got shy about the living room. Camera AI at home lives or dies on one rule: say clearly when it's looking.",
+   "runtu": "I'd rather snap the fridge myself than have a camera in the kitchen deciding when to look. That's the trade I'm comfortable with.",
+   "date": "2026-11-30",
+   "rank": 5,
+   "zh": {
+    "published": "11月29日",
+    "title": "德国实测亚马逊带摄像头的 Echo：Alexa+ 认得出桌游，却不肯看一眼房间",
+    "summary": "ComputerBase 测试了带 Home 摄像头的 Echo Studio 和搭载 Alexa+ 的新款 Echo Dot。摄像头认出了桌游和蓝光碟，但 Alexa+ 常常要人提醒才去看，被问到房间整不整齐时还拒绝，说摄像头只用于安防。新 Echo Dot 加入了 Zigbee、Matter 和 Thread 中枢，待机功耗升到约 2.4 到 2.8 瓦。",
+    "relevance": "亚马逊在教厨房设备看懂物品，这和 Kora 拍冰箱做膳食计划很接近。测试说明难点在于：摄像头什么时候该看，什么时候该守住隐私。",
+    "take": "Alexa+ 长了眼睛，一到客厅就害羞了。家里的摄像头 AI 成败只看一条：看的时候说清楚。",
+    "runtu": "我宁可自己拍冰箱，也不想厨房里有个摄像头自己决定什么时候看。这个取舍我能接受。"
+   },
+   "id": "2026-11-30-05"
+  }
+ ]
+}
