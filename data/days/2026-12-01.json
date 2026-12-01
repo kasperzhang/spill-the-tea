@@ -1,0 +1,150 @@
+{
+ "issue": {
+  "id": "2026-12-01",
+  "number": 37,
+  "headline": "Meta's Muse misses the gift deadline, keeps 5 million daily users, and a quarter of agent shoppers got upsold",
+  "brief": "A slow Tuesday after Cyber Monday. Reuters gave Meta's Muse $200 for five family gifts, and store bot blockers left only two on time. Muse still reached 5.2 million daily users, while a survey says 27% of agent shoppers were sold something too pricey. Plus DoorDash keeps the Instacart app, and an Australian meal planner compares basket prices.",
+  "generated_at": "Daily run",
+  "item_count": 5,
+  "zh": {
+   "headline": "Meta 的 Muse 错过送礼期限，日活仍有 500 万，四分之一代理购物用户被推销买贵",
+   "brief": "网络星期一后的周二，消息不多。路透社给 Meta 的 Muse 200 美元买五份家人礼物，被商店的反机器人拦截后只有两份按时送到。Muse 日活仍达到 520 万，而调查显示 27% 的代理购物用户买到了太贵的东西。另外，DoorDash 将保留 Instacart 应用，一款澳洲膳食应用开始比较整篮价格。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "Crypto Briefing (citing Reuters)",
+   "url": "https://cryptobriefing.com/meta-muse-ai-retailer-blocks-holiday-test/",
+   "published": "Nov 30",
+   "title": "Reuters gave Meta's Muse $200 to buy five family gifts, and only two arrived on time",
+   "summary": "From Nov 9 to 20, Reuters asked Muse to buy gifts for five fictional family members with a $200 budget and a Nov 23 deadline. Retailer bot blockers kept stopping the agent, and only two items arrived in time. Amazon has blocked Muse since September.",
+   "relevance": "This is the first big test of an agent doing a real family errand end to end, and the failures came from stores, not the AI. Kora's meal plans and Kora Plus calls depend on the same handoff to outside businesses working.",
+   "take": "Meta built an agent that shops beautifully until it reaches a store. Kora should promise the list and the handoff, not the delivery date.",
+   "runtu": "My kids don't care how smart the agent is if the present shows up after the party. Tell me early when something fails, so I can just buy it myself.",
+   "deep_analysis": {
+    "what": "Reuters ran Muse from Nov 9 to 20 with a $200 budget to buy gifts for five fictional family members, due by Nov 23. Purchases that went through included a Lowe's pillow ($32.64), Dick's sneakers ($68) and Best Buy headphones ($33.73). Two items arrived on time. Major retailers repeatedly blocked the agent, and Amazon has blocked Muse since Sept 20-21.",
+    "impact": "The weak link in agent shopping is now access, not intelligence. Stores decide whether an agent gets in, and many say no. A family tool that quietly fails leaves a parent with a missed deadline and no warning.",
+    "next": [
+     "Show a clear status and a fallback whenever a Kora handoff (Instacart order, Kora Plus call) fails, so a parent can step in the same day.",
+     "Build on partners that invite agents in, such as Instacart and Walmart's gateway, instead of scraping stores that block bots.",
+     "Use 'it got done on time' as the success metric in Kora Plus marketing, not how many tasks the agent tried."
+    ]
+   },
+   "zh": {
+    "published": "11月30日",
+    "title": "路透社给 Meta 的 Muse 200 美元买五份家人礼物，只有两份准时到",
+    "summary": "11 月 9 日到 20 日，路透社让 Muse 用 200 美元预算给五位虚构的家人买礼物，截止 11 月 23 日。零售商的反机器人拦截一次次挡住它，最后只有两件按时送到。亚马逊从 9 月起就屏蔽了 Muse。",
+    "relevance": "这是 AI 代理第一次被完整测试一件真实的家庭差事，卡住它的是商店，不是 AI。Kora 的膳食计划和 Kora Plus 代打电话，同样要靠和外部商家的交接顺利完成。",
+    "take": "Meta 的代理逛得很漂亮，一到收银台就被请出去。Kora 该承诺的是清单和交接，别承诺送达日期。",
+    "runtu": "礼物要是派对结束才到，孩子才不管代理多聪明。办不成就早点告诉我，我自己去买。",
+    "deep_analysis": {
+     "what": "路透社 11 月 9 日到 20 日用 200 美元预算让 Muse 给五位虚构家人买礼物，要求 11 月 23 日前送到。成功下单的包括 Lowe's 枕头（32.64 美元）、Dick's 运动鞋（68 美元）和百思买耳机（33.73 美元），按时送到的只有两件。大型零售商多次拦截代理，亚马逊自 9 月 20 至 21 日起一直屏蔽 Muse。",
+     "impact": "代理购物的短板已经不是聪明程度，而是进不进得了门。商店决定放不放代理进来，很多选择不放。家庭工具如果悄悄失败，家长就会在毫无预警的情况下错过期限。",
+     "next": [
+      "Kora 的交接（Instacart 下单、Kora Plus 电话）一旦失败，要清楚显示状态并给出替代方案，让家长当天就能接手。",
+      "优先和欢迎代理的伙伴合作，比如 Instacart 和沃尔玛的代理入口，而不是去抓取屏蔽机器人的商店。",
+      "Kora Plus 的宣传用“按时办成”做成功标准，而不是代理尝试了多少任务。"
+     ]
+    }
+   },
+   "date": "2026-12-01",
+   "id": "2026-12-01-01"
+  },
+  {
+   "rank": 2,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/everyone-stopped-talking-about-metas-muse-ai-the-usage-data-tells-a-different-story-155853511.html",
+   "published": "Nov 30",
+   "title": "Muse hits 5.2 million daily users, and about four in ten are still coming back after two months",
+   "summary": "An Evercore ISI note says Muse reached 5.2 million daily active users in late November, up from 3.5 million at the start of the month. Daily downloads are around 600,000. About 40% of users still return two months in, and that share is still slowly falling.",
+   "relevance": "A general agent with millions of daily users sets what families expect an assistant to do. Its retention curve is also a useful benchmark for how sticky a household AI habit really is.",
+   "take": "Five million people a day, and six in ten gone by month two. Kora's family screen sits on the counter, which is retention Muse has to earn every morning.",
+   "runtu": "Lots of apps get downloaded in our house. The one we still open in February is the one that remembered swim practice.",
+   "zh": {
+    "published": "11月30日",
+    "title": "Muse 日活达到 520 万，两个月后约四成用户还在用",
+    "summary": "Evercore ISI 的报告称，Muse 11 月下旬日活达到 520 万，月初是 350 万。每日下载约 60 万。约 40% 的用户两个月后仍在使用，这个比例还在缓慢下降。",
+    "relevance": "一个日活数百万的通用代理，会决定家庭对助手的期待。它的留存曲线也能拿来衡量家庭 AI 习惯到底有多黏。",
+    "take": "每天五百万人来，两个月走掉六成。Kora 的屏就摆在台面上，这种留存 Muse 得每天早上重新争一次。",
+    "runtu": "我们家下载过的应用多了。到二月还在打开的，是那个记得游泳课的。"
+   },
+   "date": "2026-12-01",
+   "id": "2026-12-01-02"
+  },
+  {
+   "rank": 3,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/article/using-muse-chatgpts-dots-or-grok-bot-on-cyber-monday-how-to-let-an-ai-agent-shop-without-getting-burned-173553106.html",
+   "published": "Nov 29",
+   "title": "27% of agent shoppers say their AI bought something too expensive, and a Cyber Monday guide says keep it on 'Always ask'",
+   "summary": "A Salesforce survey cited by Yahoo found 12% of people have used Muse and 49% don't want an agent shopping for them. Among agent shoppers, 19% let one complete a purchase and 27% say it bought something too pricey. The guide tells readers to keep Muse on 'Always ask' and use single-use cards.",
+   "relevance": "Families want approval steps and spending caps before an agent touches money. That is the bar for any Kora feature that orders groceries or books on a family's behalf.",
+   "take": "One in four agent shoppers got upsold by their own robot. Approval screens are the feature, so Kora should make them look good.",
+   "runtu": "I'll let it fill the cart. I press the buy button, every time, with a limit I set.",
+   "zh": {
+    "published": "11月29日",
+    "title": "27% 的代理购物用户说 AI 买贵了，网络星期一指南建议设成“每次都问”",
+    "summary": "雅虎引用 Salesforce 调查称，12% 的人用过 Muse，49% 的人不想让代理替自己购物。用过代理购物的人里，19% 让它完成过付款，27% 说它买了太贵的东西。指南建议把 Muse 设成“每次都问”，并使用一次性卡号。",
+    "relevance": "家庭希望代理碰钱之前有确认步骤和消费上限。这也是 Kora 任何替家庭下单或预订的功能必须达到的门槛。",
+    "take": "四个代理购物用户里，有一个被自家机器人推销了。确认页面本身就是功能，Kora 得把它做得好看。",
+    "runtu": "购物车可以让它装。付款键每次都由我来按，上限也由我定。"
+   },
+   "date": "2026-12-01",
+   "id": "2026-12-01-03"
+  },
+  {
+   "rank": 4,
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/about-40-of-instacart-couriers-also-work-for-doordash-gridwise-data-show",
+   "published": "Nov 28",
+   "title": "About 40% of Instacart couriers also drive for DoorDash, and DoorDash says it will keep the Instacart app",
+   "summary": "Gridwise data for the third quarter show about 40% of Instacart delivery workers also work for DoorDash. Critics say the $17 billion deal could cut couriers' bargaining power, which DoorDash disputes. DoorDash plans to keep the Instacart app and brand rather than merge them.",
+   "relevance": "Kora's meal plans check out through Instacart. DoorDash keeping the Instacart app and brand means that handoff should stay stable while the deal waits for regulators.",
+   "take": "DoorDash is buying a company whose drivers it already half employs. Good news for Kora: the Instacart button stays put.",
+   "runtu": "Same driver, same groceries, so my Tuesday dinner barely changes. I'll watch the delivery fee.",
+   "zh": {
+    "published": "11月28日",
+    "title": "约四成 Instacart 配送员同时给 DoorDash 跑单，DoorDash 说会保留 Instacart 应用",
+    "summary": "Gridwise 第三季度数据显示，约 40% 的 Instacart 配送员也在为 DoorDash 工作。批评者认为这笔 170 亿美元的收购会削弱配送员的议价能力，DoorDash 否认。DoorDash 计划保留 Instacart 应用和品牌，不做合并。",
+    "relevance": "Kora 的膳食计划通过 Instacart 结账。DoorDash 保留 Instacart 应用和品牌，意味着在监管审查期间这条交接应该保持稳定。",
+    "take": "DoorDash 花大价钱买一家公司，结果对方一半司机本来就是自己人。对 Kora 是好消息：Instacart 按钮不用挪。",
+    "runtu": "同一个司机、同一批菜，我家周二的晚饭基本不变。我盯着的是配送费。"
+   },
+   "date": "2026-12-01",
+   "id": "2026-12-01-04"
+  },
+  {
+   "rank": 5,
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "AB Newswire via FinancialContent",
+   "url": "https://www.financialcontent.com/article/abnewswire-2026-11-30-flait-brings-meal-planning-workout-planning-and-grocery-budgeting-into-one-ai-app-for-australians",
+   "published": "Nov 30",
+   "title": "Flait checks your pantry before the shopping list, and prices the basket at three supermarkets",
+   "summary": "Flait, a new Sydney AI app, plans meals and workouts and builds a shopping list after checking what's already in the pantry. Scanning a receipt adds items to the pantry. It estimates basket totals at Woolworths, Coles and ALDI, and costs A$29.99 a month after a 7-day trial.",
+   "relevance": "Pantry check plus receipt scanning plus price comparison is close to Kora's fridge-photo and receipt features. Comparing basket cost across stores is a feature Kora does not have yet.",
+   "take": "A$29.99 a month to tell you that you already own rice. The three-store price check is the part worth stealing.",
+   "runtu": "Knowing which store is cheaper this week would actually save me money. A monthly fee to find out wouldn't.",
+   "zh": {
+    "published": "11月30日",
+    "title": "Flait 先查家里的储物柜再列清单，还帮你比三家超市的价",
+    "summary": "悉尼新应用 Flait 用 AI 规划饮食和健身，列购物清单前先看储物柜里已经有什么，扫小票就能把买到的东西加进库存。它会估算同一篮子在 Woolworths、Coles 和 ALDI 的总价，7 天试用后每月 29.99 澳元。",
+    "relevance": "查库存、扫小票、比价格，这套组合和 Kora 的拍冰箱、记小票很接近。跨店比较整篮价格，是 Kora 目前还没有的功能。",
+    "take": "每月 29.99 澳元，告诉你家里已经有米。三家比价这一块值得抄。",
+    "runtu": "知道这周哪家便宜，是真能省钱。为了知道这个还得每月交钱，就不划算了。"
+   },
+   "date": "2026-12-01",
+   "id": "2026-12-01-05"
+  }
+ ]
+}

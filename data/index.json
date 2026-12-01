@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-01",
+   "number": 37,
+   "headline": "Meta's Muse misses the gift deadline, keeps 5 million daily users, and a quarter of agent shoppers got upsold",
+   "brief": "A slow Tuesday after Cyber Monday. Reuters gave Meta's Muse $200 for five family gifts, and store bot blockers left only two on time. Muse still reached 5.2 million daily users, while a survey says 27% of agent shoppers were sold something too pricey. Plus DoorDash keeps the Instacart app, and an Australian meal planner compares basket prices.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "Meta 的 Muse 错过送礼期限，日活仍有 500 万，四分之一代理购物用户被推销买贵",
+    "brief": "网络星期一后的周二，消息不多。路透社给 Meta 的 Muse 200 美元买五份家人礼物，被商店的反机器人拦截后只有两份按时送到。Muse 日活仍达到 520 万，而调查显示 27% 的代理购物用户买到了太贵的东西。另外，DoorDash 将保留 Instacart 应用，一款澳洲膳食应用开始比较整篮价格。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-11-30",
    "number": 36,
    "headline": "Walmart lets Muse push the cart but keeps the wallet, Skylight drops to $239, and the Echo Show 15 goes for $230",
