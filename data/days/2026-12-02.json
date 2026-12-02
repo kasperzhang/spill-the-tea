@@ -1,0 +1,196 @@
+{
+ "issue": {
+  "id": "2026-12-02",
+  "number": 38,
+  "headline": "Google wants Search to make your calls, Apple's HomeView slips to February, and Meta's Muse gets a $299 keychain",
+  "brief": "A leaked Google roadmap would turn Search into a personal agent that shops, emails and calls businesses from 2027. Apple's HomeView is now 8 to 10 weeks out, so it misses Christmas. Meta puts Muse in a $299 Charm and gives the agent its own inbox, while Matter keeps spreading into security panels and garage doors.",
+  "generated_at": "Daily run",
+  "item_count": 7,
+  "zh": {
+   "headline": "Google 想让搜索替你打电话，苹果 HomeView 推迟到二月，Meta 的 Muse 有了 299 美元钥匙扣",
+   "brief": "泄露的 Google 路线图显示，2027 年起搜索要变成能购物、发邮件、给商家打电话的个人代理。苹果 HomeView 现在要等 8 到 10 周，赶不上圣诞节。Meta 推出 299 美元的 Muse Charm，还给代理配了专属邮箱；Matter 也在继续走进安防面板和车库门。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-02-01",
+   "date": "2026-12-02",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "The Decoder (via Business Insider)",
+   "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+   "published": "Dec 1",
+   "title": "Google reportedly plans to turn Search into a personal agent that shops, sends email and calls businesses, from 2027",
+   "summary": "Business Insider says an internal strategy shared by Search head Liz Reid would turn Google Search into a personal AI agent in 2027 and beyond. It could give advice, make plans, send emails, shop and call businesses. It would draw on far more personal context, with user consent, and Google declined to comment.",
+   "relevance": "Calling businesses and planning for a household is what Kora Plus sells. If the default search box on every family phone does this for free, Kora has to win on the shared family context and the screen in the kitchen, not on the call itself.",
+   "take": "Google is about to make 'call the dentist for me' a feature of the search bar, which turns ours from a product into a checkbox. Our moat is the fridge, the calendar and the five people who use it, so build there.",
+   "runtu": "My family won't ask the search bar to book swim class if it doesn't know who's free on Saturday. Whoever knows the whole house wins this one.",
+   "deep_analysis": {
+    "what": "A leaked Google Search roadmap, reported by Business Insider on Nov 30, plans to move Search 'from finding to doing' in 2027 and beyond. The agent would advise, plan, email, shop and call businesses. It would need Search, Gemini, Chrome, Android, Workspace, Drive and Wallet tightly linked, and much more personal context with consent.",
+    "impact": "AI phone calls and bookings could become a free default for billions of Android and Chrome users. That puts price pressure on Kora Plus and raises what families expect from any assistant. Google still has to prove the model pays like search ads, and privacy questions are open.",
+    "next": [
+     "Position Kora Plus calls around household context: who is free, which kid, which allergy, not just 'it can call'.",
+     "Track Gemini Tasks in Canada as the early version of this and compare call quality and disclosure with ours.",
+     "Make our privacy story concrete: what Kora knows about the family stays in the family account, with clear consent screens."
+    ]
+   },
+   "zh": {
+    "published": "12月1日",
+    "title": "据报道 Google 计划从 2027 年起把搜索变成能购物、发邮件、打电话给商家的个人代理",
+    "summary": "据 Business Insider 报道，搜索负责人 Liz Reid 分享的内部战略提出，2027 年起把 Google 搜索变成个人 AI 代理。它可以给建议、做计划、发邮件、购物，还能打电话给商家。它会在用户同意下调用更多个人信息，Google 拒绝置评。",
+    "relevance": "替家庭打电话、做安排，正是 Kora Plus 卖的东西。如果每台手机的搜索框都免费做到，Kora 就得靠全家共享的信息和厨房里的那块屏取胜，而不是靠打电话本身。",
+    "take": "Google 要把“帮我约牙医”做成搜索框的一个功能，这下我们的卖点变成了一个勾选项。护城河在冰箱、日历和那五口人，往那儿挖。",
+    "runtu": "搜索框不知道周六谁有空，我家就不会让它去约游泳课。谁懂这一家子，谁就赢。",
+    "deep_analysis": {
+     "what": "Business Insider 11 月 30 日披露的 Google 搜索路线图，计划在 2027 年及以后让搜索从“帮你找”变成“帮你做”。代理会给建议、做计划、发邮件、购物、给商家打电话。这需要把搜索、Gemini、Chrome、Android、Workspace、Drive 和 Wallet 紧密打通，并在用户同意下使用更多个人信息。",
+     "impact": "AI 打电话和预订可能成为数十亿 Android 和 Chrome 用户的免费默认功能。这会给 Kora Plus 的定价带来压力，也会抬高家庭对任何助手的期待。不过 Google 还得证明这种模式能像搜索广告一样赚钱，隐私问题也悬而未决。",
+     "next": [
+      "把 Kora Plus 的通话卖点放在家庭信息上：谁有空、哪个孩子、什么过敏，而不只是“能打电话”。",
+      "把加拿大的 Gemini Tasks 当作早期版本来盯，对比它和我们的通话质量与身份披露。",
+      "把隐私说清楚：Kora 知道的家庭信息只留在家庭账户里，授权页面一目了然。"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-02",
+   "date": "2026-12-02",
+   "rank": 2,
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "Apple World Today",
+   "url": "https://appleworld.today/2026/12/if-youre-just-now-ordering-a-homeview-you-probably-wont-get-it-for-christmas/",
+   "published": "Dec 1",
+   "title": "Apple's HomeView is backordered 8 to 10 weeks, with store pickup dates in mid-February",
+   "summary": "Citing 9to5Mac, Apple World Today says new HomeView orders now ship in 8 to 10 weeks, with in-store pickup quoted for Feb 19 to 22. The delay covers all four colours. HomeView is US$299, and the wall version needs a separately sold mount and power adapter, about $399 with Apple's $39 adapter.",
+   "relevance": "Families who wanted a kitchen hub under the tree can't get Apple's in time. That is a December window for Kora, which ships now in Canada and the US.",
+   "take": "Apple made a smart display people actually want, then forgot to make enough of them. Our holiday ad writes itself: 'arrives before the turkey leftovers do.'",
+   "runtu": "I'm not waiting until February for a calendar screen. If it shows up this month and works with our phones, that's the one going on the counter.",
+   "zh": {
+    "published": "12月1日",
+    "title": "苹果 HomeView 缺货 8 到 10 周，门店自提要等到 2 月中",
+    "summary": "Apple World Today 援引 9to5Mac 报道，现在下单 HomeView 要 8 到 10 周才发货，门店自提排到 2 月 19 日至 22 日。四种颜色都一样。HomeView 售价 299 美元，壁挂版的支架和电源要另买，加上苹果 39 美元的电源约 399 美元。",
+    "relevance": "想在圣诞节送家里一块厨房屏的家庭，买不到苹果的了。Kora 现在就能在加拿大和美国发货，12 月是个窗口。",
+    "take": "苹果终于做出了大家想要的智能屏，然后忘了多做几台。我们的节日广告现成：“比剩菜火鸡先到。”",
+    "runtu": "日历屏我可不想等到二月。这个月能到、能连我们的手机，那就摆上台面了。"
+   }
+  },
+  {
+   "id": "2026-12-02-03",
+   "date": "2026-12-02",
+   "rank": 3,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+   "published": "Dec 1",
+   "title": "Meta prices the Muse Charm at $299 with a year of free Verizon 5G",
+   "summary": "Meta's palm-sized Muse Charm costs $299 and comes with one year of free Verizon 5G in the US, ordered through the Muse app or website. It has a 2-inch OLED screen, two cameras, a fingerprint sensor and up to 24 hours of battery. Meta says the mic and cameras are user-activated and will not record on their own.",
+   "relevance": "Meta is now selling dedicated hardware for its family-friendly agent at almost the price of a Kora. It will test whether people buy a device just to talk to an agent, which is useful evidence for our own hardware pitch.",
+   "take": "Meta looked at the Humane Pin's grave and said 'but what if it had a Verizon plan.' Watch the return rate, not the launch hype, before we copy anything.",
+   "runtu": "Another gadget to charge every night is a hard sell in my house. A screen on the wall that everyone sees is easier than a keychain one person carries.",
+   "zh": {
+    "published": "12月1日",
+    "title": "Meta 把 Muse Charm 定价 299 美元，送一年 Verizon 5G",
+    "summary": "Meta 掌心大小的 Muse Charm 售价 299 美元，在美国附送一年免费 Verizon 5G，通过 Muse 应用或官网下单。它有 2 英寸 OLED 屏、两颗摄像头、指纹识别，续航最长 24 小时。Meta 说麦克风和摄像头要用户主动开启，不会自己录。",
+    "relevance": "Meta 开始为它的代理卖专门的硬件，价格接近一台 Kora。它会检验人们是否愿意为了和代理说话单买一个设备，这对我们的硬件故事是有用的参考。",
+    "take": "Meta 看了看 Humane Pin 的坟头，说：“要是配个 Verizon 套餐呢？”抄作业之前，先看退货率，别看发布会。",
+    "runtu": "每晚再多充一个小玩意儿，在我家不好卖。全家都能看到的墙上屏，比一个人揣着的钥匙扣好用。"
+   }
+  },
+  {
+   "id": "2026-12-02-04",
+   "date": "2026-12-02",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/4295a57a-03ed-442b-a641-65114734fc6b",
+   "published": "Nov 30",
+   "title": "Meta gives each Muse agent its own @muse.ai email address, and treats mail from strangers as untrusted",
+   "summary": "Muse Mail gives the agent its own address on @muse.ai, so it can send and receive mail without reading the user's whole inbox. Users verify their own email with a code, and messages from unknown senders are untrusted, so the agent won't follow them, reply or share user details. The address is permanent once chosen.",
+   "relevance": "Families forward school and camp emails all day. A separate agent inbox with clear trust rules is a pattern Kora could use for screenshot-to-calendar and forwarded invites.",
+   "take": "Meta shipped the one agent feature that is mostly about saying 'no' to strangers, which is exactly why it is smart. Steal the trust model, skip the permanent username regret.",
+   "runtu": "I'd love one address where I forward every school email and it lands on the calendar. Just don't let it reply to the PTA without asking me.",
+   "zh": {
+    "published": "11月30日",
+    "title": "Meta 给每个 Muse 代理一个 @muse.ai 邮箱，陌生人来信一律不信任",
+    "summary": "Muse Mail 给代理一个 @muse.ai 的专属邮箱，它可以收发邮件，而不用读用户的整个收件箱。用户要用验证码确认自己的邮箱；陌生发件人的邮件被视为不可信，代理不会照做、不会回复，也不会透露用户信息。地址一旦选定就不能改。",
+    "relevance": "家长每天都在转发学校和夏令营的邮件。一个有清楚信任规则的代理专属收件箱，正是 Kora 做截图转日历、转发邀请可以借鉴的模式。",
+    "take": "Meta 这次上线的功能，主要是学会对陌生人说“不”，所以才聪明。信任规则可以抄，永久用户名的后悔药就免了。",
+    "runtu": "要是有个地址，学校邮件一转发就进日历，我很想要。只是别没问我就去回家长会的邮件。"
+   }
+  },
+  {
+   "id": "2026-12-02-05",
+   "date": "2026-12-02",
+   "rank": 5,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "Stock Titan (Business Wire)",
+   "url": "https://www.stocktitan.net/news/NIQ/niq-and-similarweb-launch-agentic-commerce-measurement-linking-ai-2hxwroxp3to5.html",
+   "published": "Dec 2",
+   "title": "NIQ: 51% of US consumers now use AI tools to help them shop, up from 42% in May",
+   "summary": "NIQ and Similarweb launched a service that tracks which products AI recommends and how that links to traffic and online sales, using data from over 90 US e-retailers. NIQ's tracker says 51% of US consumers now use AI to inform shopping, up from 42% in May 2026.",
+   "relevance": "Half of shoppers already lean on AI to decide what to buy. Meal plans that turn into Instacart carts sit right in that habit.",
+   "take": "Half of America asks a chatbot before it buys, and now there's a company selling the scoreboard. Good news for our shopping launch, as long as we're the one doing the asking.",
+   "runtu": "I do ask AI what to buy, mostly for dinner ideas. If the list goes straight to the cart, that saves me a trip.",
+   "zh": {
+    "published": "12月2日",
+    "title": "NIQ：51% 的美国消费者购物时会用 AI，5 月时是 42%",
+    "summary": "NIQ 和 Similarweb 推出一项服务，追踪 AI 推荐了哪些商品、这些推荐和流量及线上销量有什么关系，数据来自 90 多家美国电商。NIQ 的追踪显示，51% 的美国消费者现在用 AI 帮助购物，2026 年 5 月时是 42%。",
+    "relevance": "一半购物者已经靠 AI 决定买什么。膳食计划直接变成 Instacart 购物车，正好接上这个习惯。",
+    "take": "半个美国买东西前先问聊天机器人，现在还有公司专门卖记分牌。对我们的购物功能是好消息，前提是被问的是我们。",
+    "runtu": "我确实会问 AI 买什么，多半是晚饭吃啥。清单能直接进购物车，就省我跑一趟。"
+   }
+  },
+  {
+   "id": "2026-12-02-06",
+   "date": "2026-12-02",
+   "rank": 6,
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "HomeKit News",
+   "url": "https://homekitnews.com/2026/12/02/alarm-com-introduces-matter-support-for-smart-lighting/",
+   "published": "Dec 2",
+   "title": "Alarm.com adds Matter lights for the first time, controllable from Apple, Google and Alexa too",
+   "summary": "Surety Home says Alarm.com customers can now add Matter lights, switches, dimmers and plugs in the app, with no installer. Thanks to Matter multi-admin, the same lights also work in Apple Home, Google Home and Alexa. It is Matter over Wi-Fi only, on IQ5 panels and hubs.",
+   "relevance": "Even the security-panel crowd now shares devices across ecosystems. Families will expect a kitchen display to see the same lights everyone else does.",
+   "take": "Alarm.com joined Matter about four years after the party started, and still left Thread at the door. The lesson is simple: multi-admin is table stakes now.",
+   "runtu": "One light, four apps, and somehow nobody turned it off. I just want the hallway on when the kids get home.",
+   "zh": {
+    "published": "12月2日",
+    "title": "Alarm.com 首次支持 Matter 灯具，还能在苹果、谷歌和 Alexa 里同时控制",
+    "summary": "Surety Home 表示，Alarm.com 用户现在可以在应用里自行添加 Matter 灯、开关、调光器和插座，不用上门安装。借助 Matter 多管理员功能，同一盏灯也能在 Apple Home、Google Home 和 Alexa 里用。目前只支持 Wi-Fi 版 Matter，限 IQ5 面板和网关。",
+    "relevance": "连安防面板都开始跨平台共享设备了。家庭会期待厨房屏也能看到别人都能控制的那几盏灯。",
+    "take": "Alarm.com 在 Matter 开派对四年后才进场，还把 Thread 留在了门外。结论很简单：多平台共管已经是基本功。",
+    "runtu": "一盏灯，四个应用，结果还是没人关。我只想孩子到家时走廊灯是亮的。"
+   }
+  },
+  {
+   "id": "2026-12-02-07",
+   "date": "2026-12-02",
+   "rank": 7,
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "Smart Home Centre",
+   "url": "https://yoursmarthomecentre.com/home-assistant-2026-12-matter-garage-doors-power-strips/",
+   "published": "Nov 30",
+   "title": "Home Assistant 2026.12 lands today with Matter garage doors, per-outlet power strips and a cloud rename",
+   "summary": "Home Assistant's last release of the year is due Dec 2. Garage doors, gates and roof windows using Matter 1.5 closure types show up as covers, and each labelled outlet on a Matter power strip gets its own device. Home Assistant Cloud is renamed Home Assistant Link.",
+   "relevance": "Matter keeps adding device types like garage doors. That is the kind of 'is the garage closed?' glance a family display could show at bedtime.",
+   "take": "The hobbyists got Matter garage doors before most big platforms did, as usual. Free roadmap from the people who read changelogs for fun.",
+   "runtu": "'Did we close the garage?' is asked in my house every single night. Put that answer on the screen and I'm happy.",
+   "zh": {
+    "published": "11月30日",
+    "title": "Home Assistant 2026.12 今天发布：支持 Matter 车库门、插排分孔控制，云服务改名",
+    "summary": "Home Assistant 今年最后一个版本定于 12 月 2 日发布。使用 Matter 1.5 开合类设备的车库门、大门和天窗会显示为可控的“遮盖”设备，Matter 插排上每个有标签的插孔都有独立设备。Home Assistant Cloud 改名为 Home Assistant Link。",
+    "relevance": "Matter 不断加入车库门这类设备。睡前看一眼“车库关了没”，正是家庭屏可以显示的东西。",
+    "take": "和往常一样，玩家社区比大平台先用上了 Matter 车库门。这是一份免费路线图，作者是把更新日志当消遣读的人。",
+    "runtu": "“车库关了吗？”我家每晚都要问一遍。屏幕上直接显示答案，我就满意了。"
+   }
+  }
+ ]
+}

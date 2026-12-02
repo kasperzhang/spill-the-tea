@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-02",
+   "number": 38,
+   "headline": "Google wants Search to make your calls, Apple's HomeView slips to February, and Meta's Muse gets a $299 keychain",
+   "brief": "A leaked Google roadmap would turn Search into a personal agent that shops, emails and calls businesses from 2027. Apple's HomeView is now 8 to 10 weeks out, so it misses Christmas. Meta puts Muse in a $299 Charm and gives the agent its own inbox, while Matter keeps spreading into security panels and garage doors.",
+   "generated_at": "Daily run",
+   "item_count": 7,
+   "zh": {
+    "headline": "Google 想让搜索替你打电话，苹果 HomeView 推迟到二月，Meta 的 Muse 有了 299 美元钥匙扣",
+    "brief": "泄露的 Google 路线图显示，2027 年起搜索要变成能购物、发邮件、给商家打电话的个人代理。苹果 HomeView 现在要等 8 到 10 周，赶不上圣诞节。Meta 推出 299 美元的 Muse Charm，还给代理配了专属邮箱；Matter 也在继续走进安防面板和车库门。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-01",
    "number": 37,
    "headline": "Meta's Muse misses the gift deadline, keeps 5 million daily users, and a quarter of agent shoppers got upsold",
