@@ -1,0 +1,196 @@
+{
+ "issue": {
+  "id": "2026-12-03",
+  "number": 39,
+  "headline": "OpenAI's Dots goes to every $20 Plus user, Siri learns screenshot-to-calendar, and Cozyla gets a Linus Tech Tips demo",
+  "brief": "OpenAI opened its Dots agent to all ChatGPT Plus users, putting a 24/7 agent in a $20 plan. Apple's iOS 27.3 lets Siri add a whole schedule to Calendar from a screenshot or a flyer, and Android's December update adds a family hub for parents. Cozyla showed up on Linus Tech Tips, DoorDash says AI-assisted grocery baskets are about 50% bigger, and HomeView is still fixing timers.",
+  "generated_at": "Daily run",
+  "item_count": 7,
+  "zh": {
+   "headline": "OpenAI 的 Dots 开放给所有 20 美元 Plus 用户，Siri 学会截图建日程，Cozyla 上了 Linus Tech Tips",
+   "brief": "OpenAI 把 Dots 代理开放给所有 ChatGPT Plus 用户，20 美元套餐里就有全天候代理。苹果 iOS 27.3 让 Siri 从截图或传单把整份日程加进日历，Android 12 月更新给家长加了家庭中心。Cozyla 上了 Linus Tech Tips，DoorDash 说 AI 辅助的买菜订单客单价高约 50%，HomeView 还在修计时器。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-03",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/",
+   "published": "Dec 2",
+   "title": "OpenAI opens its Dots agent to every $20 ChatGPT Plus user, and to Plus and Pro users in Europe",
+   "summary": "On Dec 2, OpenAI said its Dots agent is now open to ChatGPT Plus subscribers at $20 a month, plus Plus and Pro users in Europe who did not have it before. Dots runs on GPT-6 Astra, has its own cloud computer and can run 24/7. OpenAI says it remembers preferences, checks in before important actions, and asks for permission less often once you have given it.",
+   "relevance": "A 24/7 agent at $20 a month sets the price anchor for Kora Plus, whose AI phone calls do one slice of that job. Kora has to show why a family needs its agent on the kitchen wall when one already sits in their ChatGPT app.",
+   "take": "Three weeks from 'testing with some users' to 'everyone on Plus': OpenAI treats a beta like a pre-order. Kora Plus now competes with a $20 generalist, so sell the one thing Dots lacks: it knows whose soccer practice is at 5.",
+   "runtu": "A 24/7 agent sounds great until it books the wrong dentist. I'd pay for the one that already knows our week and asks before it calls.",
+   "deep_analysis": {
+    "what": "OpenAI widened Dots from a small Plus test to all ChatGPT Plus subscribers ($20 a month) and to European Plus and Pro users. It runs on GPT-6 Astra, works in its own cloud computer, connects to apps through OpenAI's plugin ecosystem, and is pitched as remembering preferences and checking in before important actions.",
+    "impact": "General-purpose agents are now a standard feature of a $20 chatbot plan, not a premium add-on. That squeezes any paid tier whose main pitch is 'an AI that does tasks for you', including Kora Plus. Kora's edge has to be context: the shared family calendar, the kids' schedules, the meal plan, and a screen everyone in the house can see.",
+    "next": [
+     "Compare Kora Plus AI calls with what Dots can do for a family this month, and note the gaps on both sides.",
+     "Make the 'checks with the family first' approval flow a visible part of every Kora Plus call.",
+     "Watch whether Dots adds phone calls or calendar write access, which would overlap Kora directly."
+    ]
+   },
+   "zh": {
+    "published": "12月2日",
+    "title": "OpenAI 把 Dots 代理开放给所有 20 美元的 ChatGPT Plus 用户，欧洲 Plus 和 Pro 用户也能用了",
+    "summary": "12 月 2 日，OpenAI 宣布 Dots 代理向所有每月 20 美元的 ChatGPT Plus 订阅者开放，之前没有权限的欧洲 Plus 和 Pro 用户也一并开放。Dots 基于 GPT-6 Astra，有自己的云端电脑，可以 24 小时运行。OpenAI 说它会记住偏好，重要操作前会先确认，已经授权过的事情会少问几次。",
+    "relevance": "每月 20 美元、全天候运行的代理，给 Kora Plus 定了价格锚点，而 Kora Plus 的 AI 电话只是其中一小块。Kora 得讲清楚：家长手机里已经有一个代理了，为什么厨房墙上还要一个。",
+    "take": "从“部分用户测试”到“Plus 全员开放”只用了三周，OpenAI 把内测当预售。Kora Plus 现在的对手是一个 20 美元的通才，那就卖它没有的东西：知道几点谁要去踢球。",
+    "runtu": "全天候代理听着不错，订错一次牙医就不香了。我愿意为那个已经知道我们这周安排、打电话前先问一声的付钱。",
+    "deep_analysis": {
+     "what": "OpenAI 把 Dots 从小范围 Plus 测试扩大到所有 ChatGPT Plus 订阅者（每月 20 美元），并开放给欧洲的 Plus 和 Pro 用户。它基于 GPT-6 Astra，在自己的云端电脑里工作，通过 OpenAI 插件生态连接应用，主打记住偏好、重要操作前先确认。",
+     "impact": "通用代理已经成了 20 美元聊天套餐里的标配，不再是高价附加功能。这会挤压所有以“AI 替你办事”为主要卖点的付费档，包括 Kora Plus。Kora 的优势只能是上下文：全家共享日历、孩子日程、膳食计划，还有一块全家都看得见的屏幕。",
+     "next": [
+      "对比 Kora Plus 的 AI 电话和 Dots 这个月能为一个家庭做的事，列出双方差距。",
+      "把“先和家人确认”的审批流程做成每次 Kora Plus 通话里看得见的一步。",
+      "关注 Dots 是否加入打电话或写入日历的能力，那会和 Kora 正面重叠。"
+     ]
+    }
+   },
+   "id": "2026-12-03-01"
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 2,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "TechFinancials",
+   "url": "https://techfinancials.co.za/2026/12/02/linus-tech-tips-showcases-cozyla-smart-digital-calendar-as-a-family-home-upgrade/",
+   "published": "Dec 2",
+   "title": "Cozyla's Calendar Plus 2 replaces a paper calendar on Linus Tech Tips, a channel with 16 million subscribers",
+   "summary": "A Linus Tech Tips episode from Nov 18 shows the Cozyla Calendar Plus 2 replacing a family's paper calendar for schedules, meal plans, grocery lists and routines. Cozyla now sells a 15.6-inch Neo, 24- and 32-inch wall models, a portable Calendar Plus Go and a kids' bedside device called Routie. It also has an AI family assistant, Cozyla Agent, and supports Google Play apps.",
+   "relevance": "Cozyla is matching Kora's sizes, including a 32-inch wall model, and buying reach with big tech creators. Kora's 32-inch display now has a direct rival with a famous YouTube demo.",
+   "take": "Cozyla has a screen in every size, a bedside gadget and a Times Square livestream with Shaq. Everything except a reason to pick it over the next one, which is exactly the gap Kora should fill with one sharp demo.",
+   "runtu": "Lots of screens means lots of places for the chore chart to go stale. I'd rather have one that the whole family actually checks.",
+   "zh": {
+    "published": "12月2日",
+    "title": "Linus Tech Tips 用 Cozyla Calendar Plus 2 换掉纸质日历，这个频道有 1600 万订阅",
+    "summary": "Linus Tech Tips 11 月 18 日的一期节目里，Cozyla Calendar Plus 2 取代了一家人的纸质日历，管日程、膳食计划、购物清单和作息。Cozyla 现在卖 15.6 英寸的 Neo、24 和 32 英寸壁挂款、便携的 Calendar Plus Go，还有给孩子放床头的 Routie。它还有 AI 家庭助手 Cozyla Agent，支持 Google Play 应用。",
+    "relevance": "Cozyla 的尺寸已经和 Kora 对齐，连 32 英寸壁挂款都有，还在花钱找大科技博主。Kora 的 32 英寸现在有了一个带着知名 YouTube 演示的直接对手。",
+    "take": "Cozyla 什么尺寸的屏都有，还有床头小设备，还跟奥尼尔在时代广场直播。唯独缺一个“为什么选它”的理由，这正是 Kora 该用一个狠演示补上的空。",
+    "runtu": "屏幕一多，家务表就多了几个没人看的地方。我更想要一块全家真会去看的。"
+   },
+   "id": "2026-12-03-02"
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 3,
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+   "published": "Nov 30",
+   "title": "iOS 27.3 lets Siri add several events at once from a schedule on your screen, or from a flyer seen by the camera",
+   "summary": "Apple Calendar is getting new Siri AI actions in iOS 27.3, expected in the first half of December. Siri can add several events at once from an on-screen schedule and edit events without opening the app, and Visual Intelligence can create an event from a flyer seen through the camera. It needs an iPhone 15 Pro or newer and is not available in the EU or to users under 13.",
+   "relevance": "This is Kora's screenshot-to-calendar feature, built into the iPhone for free. Kora's version has to win on landing events in the shared family calendar, assigned to the right person.",
+   "take": "Apple just shipped 'screenshot the school newsletter' as a Siri trick. Kora's answer can't be 'we did it first'; it has to be 'and then the whole family sees it'.",
+   "runtu": "If my phone adds the swim schedule, only my calendar gets it. The family still needs it on the fridge wall, with the right kid's name.",
+   "zh": {
+    "published": "11月30日",
+    "title": "iOS 27.3 里，Siri 能把屏幕上的日程一次加成多个事件，还能从相机看到的传单建日程",
+    "summary": "iOS 27.3 预计 12 月上半月推送，Apple 日历会获得新的 Siri AI 操作。Siri 能从屏幕上的日程一次添加多个事件，不打开应用也能改事件；视觉智能还能通过相机看到的传单直接建事件。需要 iPhone 15 Pro 或更新机型，欧盟用户和 13 岁以下用户用不了。",
+    "relevance": "这就是 Kora 的截图建日程功能，被 iPhone 免费内置了。Kora 的版本要赢在：事件直接进全家共享日历，并且分给对的人。",
+    "take": "苹果把“截图学校通知”做成了 Siri 的小把戏。Kora 不能回应“我们先做的”，只能回应“然后全家都看得到”。",
+    "runtu": "手机加的游泳课只进了我一个人的日历。全家还是需要它出现在冰箱旁的屏幕上，写着是哪个孩子。"
+   },
+   "id": "2026-12-03-03"
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 4,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "Android Central",
+   "url": "https://androidcentral.com/apps-software/android-os/androids-december-2026-drop-is-rolling-out-now-",
+   "published": "Dec 1",
+   "title": "Android's December Drop adds a Family Hub in settings and an AI chatbot for parents called Ask Family Link",
+   "summary": "Google's December Android update, rolling out from Dec 1, adds a revamped family space in settings. Parents can see shared subscriptions and Google One storage and jump to shared Calendar, YouTube and Password Manager. Ask Family Link is a new AI chatbot that answers parents' questions about a child's device settings and limits.",
+   "relevance": "Google is turning the Android phone into a family control center. Kora should make sure its Android app plugs into Google's family tools rather than looking like one more separate place to manage.",
+   "take": "Google has rebranded 'Settings' as a family hub, which is the most Google move possible. Still, a free family menu on every Android phone raises the bar for what Kora's app must do on day one.",
+   "runtu": "Seeing shared subscriptions in one place is actually useful. But it doesn't tell anyone who's picking up the kids at 3:15.",
+   "zh": {
+    "published": "12月1日",
+    "title": "Android 12 月更新在设置里加了“家庭中心”，还给家长上了 AI 聊天机器人 Ask Family Link",
+    "summary": "Google 12 月的 Android 更新从 12 月 1 日开始推送，设置里新增了改版的家庭空间。家长能看到共享订阅和 Google One 存储，一键跳转共享的日历、YouTube 和密码管理器。Ask Family Link 是新的 AI 聊天机器人，回答家长关于孩子设备设置和使用限制的问题。",
+    "relevance": "Google 正在把 Android 手机变成家庭控制中心。Kora 的安卓应用要接上 Google 的家庭工具，而不是看起来又多了一个要单独管理的地方。",
+    "take": "Google 把“设置”改名叫家庭中心，非常 Google。不过每台安卓手机都免费带了家庭菜单，Kora 应用第一天该做到的事又多了几样。",
+    "runtu": "把共享订阅放一起确实有用。但它不会告诉任何人三点一刻谁去接孩子。"
+   },
+   "id": "2026-12-03-04"
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 5,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "Blue Book Services",
+   "url": "https://www.bluebookservices.com/doordash-grocery-delivery-trends-report-shows-rise-of-ai/",
+   "published": "Dec 1",
+   "title": "DoorDash: 28% of grocery delivery shoppers used AI tools, and Ask DoorDash orders were about 50% bigger",
+   "summary": "DoorDash's 2026 grocery delivery report, based on July surveys of 1,000 US adults, found 28% used AI tools like ChatGPT or in-app recommendations for grocery shopping in the past six months. 51% said planned needs such as restocking basics were their top reason to order. Orders placed through Ask DoorDash had roughly 50% higher basket values than the same shoppers' other orders.",
+   "relevance": "Planned restocking is exactly what Kora's meal plan and Instacart ordering cover. The 50% basket lift is a number to use when pitching grocery partners on Kora's fridge-photo-to-cart flow.",
+   "take": "DoorDash discovered that an AI which suggests more items sells more items. Shocking. Kora should borrow the stat and skip the upsell habit.",
+   "runtu": "Half of us order groceries to restock basics, not for fun. Just remind me we're out of milk before Thursday.",
+   "zh": {
+    "published": "12月1日",
+    "title": "DoorDash：28% 的生鲜外卖用户用过 AI 工具，经 Ask DoorDash 下的单大约贵 50%",
+    "summary": "DoorDash 的 2026 生鲜外卖报告基于 7 月对 1000 名美国成年人的调查：28% 的人过去半年用过 ChatGPT 或应用内推荐等 AI 工具来买菜。51% 说下单的首要原因是补货这类计划内需求。同一批用户中，通过 Ask DoorDash 下的单，客单价比其他订单高约 50%。",
+    "relevance": "计划内补货正是 Kora 膳食计划加 Instacart 下单覆盖的场景。50% 的客单价提升，可以用在和生鲜伙伴谈 Kora“拍冰箱生成购物车”功能的时候。",
+    "take": "DoorDash 发现，会多推荐东西的 AI 能多卖东西。惊了。Kora 可以借这个数字，别学这个推销习惯。",
+    "runtu": "我们一半人下单是为了补货，不是为了逛。周四前提醒我牛奶没了就行。"
+   },
+   "id": "2026-12-03-05"
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 6,
+   "topic": "smarthome",
+   "priority": "watch",
+   "source": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/google-gemini-4-live-translate-launch.html",
+   "published": "Dec 2",
+   "title": "Google's Gemini 4 Live starts talking in 0.39 seconds, more than three times faster than the last version",
+   "summary": "Google launched Gemini 4 Live, a voice model that begins speaking in 0.39 seconds, over three times faster than Gemini 3.8 Live. It can watch a live camera or screen and speak up when the scene changes, and every audio stream carries a SynthID watermark. Gemini 4 Live Translate cuts the wait before a translation to under two seconds across 70+ languages.",
+   "relevance": "Families will compare 'Hey Kora' to voice assistants that answer in under half a second. Kora's voice response time is now a product spec to measure and publish internally.",
+   "take": "Google made its voice three times faster, mostly so the awkward pause before a wrong answer is shorter. Kora should still time 'Hey Kora' this week, because families notice lag before they notice IQ.",
+   "runtu": "Fast is nice, but in a loud kitchen I mostly need it to hear me over the blender. Get that right first.",
+   "zh": {
+    "published": "12月2日",
+    "title": "Google 的 Gemini 4 Live 0.39 秒就开口，比上一代快三倍多",
+    "summary": "Google 发布语音模型 Gemini 4 Live，0.39 秒开始说话，比 Gemini 3.8 Live 快三倍多。它能看实时相机或屏幕画面，场景变化时主动开口，每段音频都带 SynthID 水印。Gemini 4 Live Translate 把翻译开口前的等待缩短到两秒以内，支持 70 多种语言。",
+    "relevance": "家长会拿“Hey Kora”和半秒内就回答的语音助手比。Kora 的语音响应时间现在是一项要内部测量和公开的产品指标。",
+    "take": "Google 把语音提速三倍，主要是让说错之前的尴尬停顿短一点。Kora 这周还是该测一下“Hey Kora”的速度，因为家长先感觉到卡，后感觉到聪明。",
+    "runtu": "快是好事，但厨房里吵，我更需要它在搅拌机响的时候听得见我。先把这个做好。"
+   },
+   "id": "2026-12-03-06"
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 7,
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/02/homeview-software-27-2-2/",
+   "published": "Dec 2",
+   "title": "Apple ships HomeView 27.2.2, its second fix since launch, after owners reported Siri and timer problems",
+   "summary": "Apple released HomeView software 27.2.2 on Dec 2, the second update since launch, with only 'unspecified bug fixes' in its notes. Earlier, some owners reported problems with Siri, timers and music playback, including HomeViews that refused to set timers. It installs from Settings on the device or the Home app.",
+   "relevance": "Even Apple's sold-out kitchen screen is shipping fixes for timers, the most basic kitchen job. Reliability on simple tasks is a fair place for Kora to win reviews.",
+   "take": "Apple's surprise hit can't always set a timer, and the release notes say 'bug fixes' with a straight face. Kora's lesson: make the egg timer bulletproof before the AI gets clever.",
+   "runtu": "If the timer fails, the pasta boils over. That's the whole review in my house.",
+   "zh": {
+    "published": "12月2日",
+    "title": "苹果推送 HomeView 27.2.2，上市后第二次修复，此前有用户反映 Siri 和计时器出问题",
+    "summary": "苹果 12 月 2 日发布 HomeView 软件 27.2.2，这是上市后的第二次更新，说明里只有“未具体说明的错误修复”。此前有用户反映 Siri、计时器和音乐播放有问题，有的 HomeView 甚至拒绝设置计时器。可以在设备的设置里或通过“家庭”应用安装。",
+    "relevance": "连卖断货的苹果厨房屏都在修计时器这种最基础的厨房功能。简单任务上的可靠性，是 Kora 赢口碑的好地方。",
+    "take": "苹果的意外爆款有时连计时器都定不了，更新说明还一本正经地写“错误修复”。给 Kora 的教训：先把煮蛋计时器做到万无一失，再让 AI 耍聪明。",
+    "runtu": "计时器一失灵，面就煮糊了。在我家，这就是全部评价。"
+   },
+   "id": "2026-12-03-07"
+  }
+ ]
+}

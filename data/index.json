@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-03",
+   "number": 39,
+   "headline": "OpenAI's Dots goes to every $20 Plus user, Siri learns screenshot-to-calendar, and Cozyla gets a Linus Tech Tips demo",
+   "brief": "OpenAI opened its Dots agent to all ChatGPT Plus users, putting a 24/7 agent in a $20 plan. Apple's iOS 27.3 lets Siri add a whole schedule to Calendar from a screenshot or a flyer, and Android's December update adds a family hub for parents. Cozyla showed up on Linus Tech Tips, DoorDash says AI-assisted grocery baskets are about 50% bigger, and HomeView is still fixing timers.",
+   "generated_at": "Daily run",
+   "item_count": 7,
+   "zh": {
+    "headline": "OpenAI 的 Dots 开放给所有 20 美元 Plus 用户，Siri 学会截图建日程，Cozyla 上了 Linus Tech Tips",
+    "brief": "OpenAI 把 Dots 代理开放给所有 ChatGPT Plus 用户，20 美元套餐里就有全天候代理。苹果 iOS 27.3 让 Siri 从截图或传单把整份日程加进日历，Android 12 月更新给家长加了家庭中心。Cozyla 上了 Linus Tech Tips，DoorDash 说 AI 辅助的买菜订单客单价高约 50%，HomeView 还在修计时器。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-02",
    "number": 38,
    "headline": "Google wants Search to make your calls, Apple's HomeView slips to February, and Meta's Muse gets a $299 keychain",
