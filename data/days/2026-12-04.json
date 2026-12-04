@@ -1,0 +1,196 @@
+{
+ "issue": {
+  "id": "2026-12-04",
+  "number": 40,
+  "headline": "Senators take aim at DoorDash buying Instacart, DoorDash leaks addresses, and agent shopping is still tiny",
+  "brief": "Four US senators asked the Justice Department to review DoorDash's Instacart deal, the same week DoorDash disclosed a breach of names and delivery addresses. Agent orders grew fast on Shopify but totaled only about $20 million through Stripe Link over the long weekend. Muse won a $54 refund, Muse Charm hit stores without phone calls, and HomeView pickups slipped to February.",
+  "generated_at": "Daily run",
+  "item_count": 7,
+  "zh": {
+   "headline": "参议员盯上 DoorDash 收购 Instacart，DoorDash 泄露地址，代理购物规模仍然很小",
+   "brief": "四名美国参议员要求司法部审查 DoorDash 收购 Instacart，同一周 DoorDash 披露姓名和送货地址被盗。Shopify 上的代理订单增长很快，但长周末通过 Stripe Link 的总额只有约 2000 万美元。Muse 帮人拿回 54 美元退款，Muse Charm 进店却不能打电话，HomeView 自提推到了二月。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-04-01",
+   "date": "2026-12-04",
+   "rank": 1,
+   "topic": "grocery",
+   "priority": "high",
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/delivery/2026/senators-urge-justice-department-to-review-doordash-acquisition-of-instacart/",
+   "published": "Dec 3",
+   "title": "Four US senators ask the Justice Department to review DoorDash's purchase of Instacart",
+   "summary": "Senators Booker, Klobuchar, Welch and Blumenthal wrote to the DOJ asking it to review DoorDash's planned acquisition of Instacart, announced October 29. They say the merger would leave stores, shoppers and delivery workers with fewer options and give the combined company more power to raise fees and cut wages. DoorDash says it welcomes the chance to engage and pitches more than 50,000 new stores for Instacart customers and one membership instead of two.",
+   "relevance": "Instacart is the checkout behind Kora's meal-planning cart, so a long review keeps the partner's future roadmap and fees uncertain into 2027. It is a good moment to keep the grocery handoff flexible rather than tied to one delivery company.",
+   "take": "Four senators asking 'are you sure?' about a $17 billion grocery cart is the most bipartisan thing DoorDash has achieved all year. Regulators slow, partners freeze: build the Instacart handoff so a second retailer can plug in without a rewrite.",
+   "runtu": "My grocery bill already has two memberships in it, so one fee sounds nice until it goes up. This week nothing changes at checkout, so just keep the cart working.",
+   "deep_analysis": {
+    "what": "Four Democratic senators sent the Justice Department a letter asking it to review DoorDash's proposed acquisition of Instacart. Reuters had already reported on November 16 that the DOJ wants to look at the deal. The companies promise more stores (over 50,000 new ones on top of nearly 100,000) and a single DashPass and Instacart+ membership.",
+    "impact": "An antitrust review can stretch for months, and both companies tend to hold back big partner changes while it runs. For Kora, Instacart stays the cart partner for now, but its API terms, fees and product direction could shift once the merger closes or fails. Politicians are also now framing the deal around fees for shoppers, which is the same pain point Kora's families feel.",
+    "next": [
+     "Watch whether the DOJ opens a formal second request, which would signal a long review.",
+     "Ask the Instacart partner team whether developer terms or fees are expected to change if the deal closes.",
+     "Keep the shopping-list-to-cart step retailer-neutral so Kora can add a second grocery partner if needed."
+    ]
+   },
+   "zh": {
+    "published": "12月3日",
+    "title": "四名美国参议员要求司法部审查 DoorDash 收购 Instacart",
+    "summary": "参议员布克、克罗布彻、韦尔奇和布卢门撒尔致信司法部，要求审查 DoorDash 于 10 月 29 日宣布的 Instacart 收购案。他们认为合并会让商店、顾客和骑手的选择变少，还让合并后的公司更有能力涨费用、压工资。DoorDash 表示欢迎沟通，强调 Instacart 用户能多出 5 万多家商店，两份会员合成一份。",
+    "relevance": "Instacart 是 Kora 膳食计划购物车背后的结账通道，审查拖得越久，合作方 2027 年的路线和费用就越不确定。现在适合把购物环节做得更灵活，别绑死在一家配送公司上。",
+    "take": "四位参议员对一辆 170 亿美元的购物车问一句“你确定？”，这大概是 DoorDash 今年最跨党派的成就。监管一慢，合作方就冻住：把 Instacart 对接做成能随时插进第二家零售商的样子。",
+    "runtu": "我家买菜账单里已经有两份会员，合成一份听着不错，就怕之后涨价。这周结账没啥变化，购物车能用就行。",
+    "deep_analysis": {
+     "what": "四名民主党参议员致信司法部，要求审查 DoorDash 拟收购 Instacart 一案。路透社 11 月 16 日已报道司法部有意审查。两家公司承诺增加 5 万多家新商店（现有近 10 万家），并把 DashPass 和 Instacart+ 合成一份会员。",
+     "impact": "反垄断审查可能持续数月，期间两家公司通常会暂缓重大合作调整。对 Kora 来说，Instacart 暂时仍是购物车伙伴，但合并成败后，接口条款、费用和产品方向都可能变化。政客们也开始拿顾客要付的费用说事，这正是 Kora 家庭用户的痛点。",
+     "next": [
+      "关注司法部是否发出正式的“第二次信息请求”，那意味着审查会拖很久。",
+      "问问 Instacart 合作团队，如果交易完成，开发者条款或费用会不会变。",
+      "让“购物清单到购物车”这一步保持零售商中立，方便随时接入第二家买菜伙伴。"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-04-02",
+   "date": "2026-12-04",
+   "rank": 2,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "ThePCEnthusiast",
+   "url": "https://thepcenthusiast.com/doordash-data-breach-2026",
+   "published": "Dec 3",
+   "title": "DoorDash says attackers used automated AI tools to steal names, phone numbers and delivery addresses",
+   "summary": "DoorDash began notifying users on December 3 about unauthorized access found in November, with data taken between October 22 and November 25. Exposed data includes names, emails, phone numbers, delivery addresses and drop-off locations, but not passwords, full card numbers or bank details. DoorDash says the attackers used automated AI tools and has not said how many people were affected.",
+   "relevance": "Kora also stores family addresses, phone numbers and delivery preferences for grocery ordering. Parents will ask how that data is protected, and a clear, short answer is a selling point.",
+   "take": "DoorDash: now delivering your address to strangers, no tip required. Write the one-paragraph 'what Kora stores and why' page before a parent asks for it.",
+   "runtu": "A drop-off note can say 'side door, kids home after 3.' That is the part that worries me, so tell me plainly what you keep.",
+   "zh": {
+    "published": "12月3日",
+    "title": "DoorDash 称攻击者用自动化 AI 工具偷走了姓名、电话和送货地址",
+    "summary": "DoorDash 12 月 3 日开始通知用户：11 月发现系统遭未授权访问，数据在 10 月 22 日至 11 月 25 日间被窃。泄露内容包括姓名、邮箱、电话、送货地址和放货位置，不含密码、完整卡号和银行信息。DoorDash 说攻击者用了自动化 AI 工具，但没公布受影响人数。",
+    "relevance": "Kora 为了买菜也存着家庭地址、电话和配送偏好。家长一定会问这些数据怎么保护，一个清楚简短的回答本身就是卖点。",
+    "take": "DoorDash 新服务：把你家地址送给陌生人，还免小费。赶在家长开口前，先写好一段“Kora 存了什么、为什么存”。",
+    "runtu": "放货备注里可能写着“侧门，孩子三点后在家”，我最担心的就是这个。你们存了什么，直说就好。"
+   }
+  },
+  {
+   "id": "2026-12-04-03",
+   "date": "2026-12-04",
+   "rank": 3,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/11861deb-150d-44c4-86f6-be6ffd96eb34",
+   "published": "Dec 3",
+   "title": "Bank of America: AI-led orders on Shopify rose nearly 7x over Black Friday to Cyber Monday",
+   "summary": "Bank of America analysts found AI-led orders on Shopify grew nearly sevenfold year over year across the four-day weekend, with AI-led traffic up nearly sixfold. Shopify reported $18.1 billion in sales for the period, up 24%. Meta has said over a quarter of Muse's weekly users use it for deals and purchases, with average orders above $200.",
+   "relevance": "Kora's own backend now creates Shopify checkouts when a parent approves an order. Fast growth from a small base means stores are getting ready for agent buyers, which makes Kora's approve-then-buy flow easier to sell.",
+   "take": "Seven times bigger sounds huge until you remember seven times a rounding error is still a rounding error. Still, merchants are paving the road, so Kora's Shopify checkout is a lane worth keeping open.",
+   "runtu": "Families do buy more gifts in December, so I get it. I just want my approval before anything ships to my door.",
+   "zh": {
+    "published": "12月3日",
+    "title": "美银：黑五到网一期间，Shopify 上由 AI 带来的订单涨了近 7 倍",
+    "summary": "美国银行分析师发现，这个四天长周末里 Shopify 上 AI 引导的订单同比增长近 7 倍，AI 带来的流量增长近 6 倍。Shopify 公布这四天销售额 181 亿美元，增长 24%。Meta 此前说，超过四分之一的 Muse 周活用户用它找折扣和下单，平均订单超过 200 美元。",
+    "relevance": "Kora 后端现在会在家长批准订单后创建 Shopify 结账。基数小但增速快，说明商家正在为代理买家做准备，Kora 先批准再购买的流程会更好卖。",
+    "take": "七倍听起来吓人，可误差值乘七还是误差值。不过商家已经在修路了，Kora 的 Shopify 结账这条车道值得留着。",
+    "runtu": "十二月家里确实要买很多礼物，这我理解。我只要求东西寄到家门口之前先问过我。"
+   }
+  },
+  {
+   "id": "2026-12-04-04",
+   "date": "2026-12-04",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Z Media (citing The Verge and The New York Times)",
+   "url": "https://zmedia.co/news/metas-muse-shopping-agent-stumbles-at-walmart-as-agent-spending-stays/",
+   "published": "Dec 3",
+   "title": "Agents spent about $20 million through Stripe Link over the long weekend, against $48.6 billion online",
+   "summary": "Orders from agents using Stripe's Link wallet totaled about $20 million from Black Friday through Cyber Monday, per The New York Times, while Adobe estimates $48.6 billion was spent online. In The Verge's test of Meta's Muse at Walmart, one checkout ran 16 minutes and failed, and a later AirPods order was refused. Walmart has not said how it ranks products for agents or whether paid placements are included.",
+   "relevance": "Kora just added Stripe Link for parents, so this is the real size of the market Kora is entering. It also shows that a fast, finished checkout is still rare, which is where Kora can stand out.",
+   "take": "Sixteen minutes to fail a checkout is not an agent, it is a hold queue with ambition. Kora's bar is simple: finish the order faster than a parent could, or hand it back early.",
+   "runtu": "If it takes 16 minutes I could have done it myself during soccer practice. Make it quick or tell me to do it.",
+   "zh": {
+    "published": "12月3日",
+    "title": "长周末里代理通过 Stripe Link 只花了约 2000 万美元，而网购总额是 486 亿美元",
+    "summary": "据《纽约时报》，黑五到网一期间，使用 Stripe Link 钱包的代理订单合计约 2000 万美元，而 Adobe 估计同期网购总额为 486 亿美元。The Verge 测试 Meta 的 Muse 在沃尔玛下单，一次结账耗时 16 分钟后失败，之后的 AirPods 订单直接被拒。沃尔玛没说它怎么给代理排序商品，也没说有没有付费推荐位。",
+    "relevance": "Kora 刚给家长加上 Stripe Link，这就是 Kora 正在进入的市场的真实体量。它也说明快速又能完成的结账仍然少见，这正是 Kora 能脱颖而出的地方。",
+    "take": "花 16 分钟结账失败，那不叫代理，叫有梦想的排队等待。Kora 的标准很简单：比家长自己下单更快，不行就早点交还给人。",
+    "runtu": "16 分钟，我在孩子踢球那会儿自己就买完了。要么快，要么直接让我自己来。"
+   }
+  },
+  {
+   "id": "2026-12-04-05",
+   "date": "2026-12-04",
+   "rank": 5,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "Wisevoter (citing TokenPost)",
+   "url": "https://wisevoter.com/world/us/tx/houston/2026/12/04/meta-muse-ai-agent-houston-refund",
+   "published": "Dec 4",
+   "title": "Meta's Muse found a sale in a Houston man's inbox and helped win a $54.11 price-match refund",
+   "summary": "Muse scanned the user's email, found that dress shirts he bought had later gone on sale, and used that evidence for a price-match request. When the store said no, it suggested asking for a 'one-time courtesy exception', and he got the refund. He also says it canceled one subscription and renegotiated another, saving about $500 a year by his estimate.",
+   "relevance": "Receipt tracking is already a Kora feature, and this is the payoff families understand: money back. A 'price dropped after you bought it' alert from saved receipts would be an easy story to tell.",
+   "take": "Meta's best ad this month is a retiree getting $54 back on shirts, which tells you the killer app is nagging, not shopping. Kora already holds the receipts: turn them into refund reminders.",
+   "runtu": "Fifty-four dollars is a week of school lunches. That is the kind of help I would actually notice.",
+   "zh": {
+    "published": "12月4日",
+    "title": "Meta 的 Muse 在休斯敦一位用户的邮箱里发现降价，帮他拿回 54.11 美元保价退款",
+    "summary": "Muse 扫描了用户邮件，发现他买的衬衫后来打折了，并用这些证据申请保价。商店一开始拒绝，Muse 又建议他请求“一次性通融”，最后退款到手。他还说 Muse 取消了一个订阅、重谈了另一个，按他自己估算一年省约 500 美元。",
+    "relevance": "小票追踪本来就是 Kora 的功能，而“退钱”是家庭最能听懂的价值。基于已存小票做一个“买完降价了”的提醒，很好讲故事。",
+    "take": "Meta 这个月最好的广告，是一位退休老人拿回 54 美元衬衫钱，说明杀手级应用是“催”，不是“买”。Kora 手里早就有小票：把它们变成退款提醒。",
+    "runtu": "54 美元够孩子一周的午饭了。这种帮忙我是真能感觉到的。"
+   }
+  },
+  {
+   "id": "2026-12-04-06",
+   "date": "2026-12-04",
+   "rank": 6,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+   "published": "Dec 2",
+   "title": "Meta's $299 Muse Charm reaches Meta's stores, but it cannot make phone calls",
+   "summary": "The palm-sized Muse Charm went on sale December 1 through the Muse agent and was due in Meta's own US stores from December 3. Bloomberg's review found it could order food, shop and book a haircut, but few features go beyond the Muse phone app. It has no phone calls, video calls or phone notifications, and it is not sold in the EU.",
+   "relevance": "Meta's agent gadget skips voice calls, while Kora Plus already makes AI phone calls for reservations. That gap is worth naming in Kora's marketing while it lasts.",
+   "take": "A $299 agent pendant that cannot place a call is a very expensive way to avoid talking to a barber. Kora calls the restaurant: say so on the box.",
+   "runtu": "I already have one device in my pocket that nags me. I would rather the thing on the kitchen wall make the call.",
+   "zh": {
+    "published": "12月2日",
+    "title": "Meta 299 美元的 Muse Charm 进了 Meta 门店，但它打不了电话",
+    "summary": "巴掌大的 Muse Charm 12 月 1 日起通过 Muse 代理开售，12 月 3 日起进入 Meta 美国自营门店。彭博社评测发现它能点外卖、购物、约理发，但功能几乎没超出 Muse 手机 App。它不能打电话、视频通话，也不收手机通知，欧盟不卖。",
+    "relevance": "Meta 的代理硬件跳过了语音通话，而 Kora Plus 已经能用 AI 打电话订位。趁这个差距还在，值得在营销里点明。",
+    "take": "一个打不了电话的 299 美元代理吊坠，是逃避和理发师说话最贵的方式。Kora 会给餐厅打电话：直接印在包装盒上。",
+    "runtu": "我兜里已经有一个天天催我的设备了。打电话这事，还是交给厨房墙上那块屏吧。"
+   }
+  },
+  {
+   "id": "2026-12-04-07",
+   "date": "2026-12-04",
+   "rank": 7,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "MacDailyNews",
+   "url": "https://macdailynews.com/2026/12/03/apples-smart-home-christmas-crunch-homeview-pushed-to-february-2027-as-apple-tv-4k-supply-tightens/",
+   "published": "Dec 3",
+   "title": "HomeView store pickup slips to Feb 19–22, but the wall-mount version ships now without a power adapter or bracket",
+   "summary": "Apple's $299 HomeView shows 8 to 10 weeks for online orders in all four colors, with many Apple Store pickup windows of February 19 to 22. The wall-mounted configuration is in stock, but it ships without a power adapter or bracket, and a separate mount starts at $59.95. Apple has not commented on production volumes.",
+   "relevance": "Families who wanted an Apple display for the holidays will not get the countertop one in time, which leaves a December window for Kora. Kora's 15\" and 21\" ship ready to use, which is a fair contrast to a $59.95 mount sold separately.",
+   "take": "Apple's holiday miracle: a wall display you can buy today, as long as you also buy the wall part. Kora's December pitch writes itself: in stock, in the box, on the counter by Christmas.",
+   "runtu": "February is after the holidays, and I do not want a second trip for a bracket. I just want it working when it arrives.",
+   "zh": {
+    "published": "12月3日",
+    "title": "HomeView 门店自提推到 2 月 19 至 22 日，壁挂版现在能发货，但不带电源适配器和支架",
+    "summary": "苹果 299 美元的 HomeView 四种颜色网购都要等 8 到 10 周，许多门店的自提时间在 2 月 19 至 22 日。壁挂版有现货，但不附电源适配器和支架，单买支架 59.95 美元起。苹果没有透露产量。",
+    "relevance": "想在节日拿到苹果台式屏的家庭赶不上了，这给 Kora 留出了 12 月的窗口。Kora 15 英寸和 21 英寸开箱即用，正好对比那个要另买的 59.95 美元支架。",
+    "take": "苹果的节日奇迹：一块今天就能买的壁挂屏，前提是你再买个“壁挂”。Kora 的 12 月文案自己就写好了：有现货、配件齐、圣诞前上台面。",
+    "runtu": "二月都过完节了，我也不想为了一个支架再跑一趟。到家能直接用就行。"
+   }
+  }
+ ]
+}

@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-04",
+   "number": 40,
+   "headline": "Senators take aim at DoorDash buying Instacart, DoorDash leaks addresses, and agent shopping is still tiny",
+   "brief": "Four US senators asked the Justice Department to review DoorDash's Instacart deal, the same week DoorDash disclosed a breach of names and delivery addresses. Agent orders grew fast on Shopify but totaled only about $20 million through Stripe Link over the long weekend. Muse won a $54 refund, Muse Charm hit stores without phone calls, and HomeView pickups slipped to February.",
+   "generated_at": "Daily run",
+   "item_count": 7,
+   "zh": {
+    "headline": "参议员盯上 DoorDash 收购 Instacart，DoorDash 泄露地址，代理购物规模仍然很小",
+    "brief": "四名美国参议员要求司法部审查 DoorDash 收购 Instacart，同一周 DoorDash 披露姓名和送货地址被盗。Shopify 上的代理订单增长很快，但长周末通过 Stripe Link 的总额只有约 2000 万美元。Muse 帮人拿回 54 美元退款，Muse Charm 进店却不能打电话，HomeView 自提推到了二月。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-03",
    "number": 39,
    "headline": "OpenAI's Dots goes to every $20 Plus user, Siri learns screenshot-to-calendar, and Cozyla gets a Linus Tech Tips demo",
