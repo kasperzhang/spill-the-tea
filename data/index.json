@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-05",
+   "number": 41,
+   "headline": "Instacart puts ads in its AI cart, Skylight bakes a birthday cake, and parents sue Google over Gemini",
+   "brief": "Instacart starts testing sponsored products inside Clementine, its AI grocery assistant. Skylight ships small family touches like birthday stickers and timers on every screen. Meta hints at Muse home devices, while Google and Amazon both face pressure over AI and kids.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "Instacart 在 AI 购物车里放广告，Skylight 端出生日蛋糕，家长为 Gemini 起诉 Google",
+    "brief": "Instacart 开始在 AI 买菜助手 Clementine 里测试赞助商品。Skylight 上线生日贴纸、每屏可用的计时器等家庭小功能。Meta 暗示 Muse 将有家用设备，Google 和 Amazon 则都因 AI 与儿童问题承压。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-04",
    "number": 40,
    "headline": "Senators take aim at DoorDash buying Instacart, DoorDash leaks addresses, and agent shopping is still tiny",
