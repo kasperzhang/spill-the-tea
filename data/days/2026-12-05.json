@@ -1,0 +1,150 @@
+{
+ "issue": {
+  "id": "2026-12-05",
+  "number": 41,
+  "headline": "Instacart puts ads in its AI cart, Skylight bakes a birthday cake, and parents sue Google over Gemini",
+  "brief": "Instacart starts testing sponsored products inside Clementine, its AI grocery assistant. Skylight ships small family touches like birthday stickers and timers on every screen. Meta hints at Muse home devices, while Google and Amazon both face pressure over AI and kids.",
+  "generated_at": "Daily run",
+  "item_count": 5,
+  "zh": {
+   "headline": "Instacart 在 AI 购物车里放广告，Skylight 端出生日蛋糕，家长为 Gemini 起诉 Google",
+   "brief": "Instacart 开始在 AI 买菜助手 Clementine 里测试赞助商品。Skylight 上线生日贴纸、每屏可用的计时器等家庭小功能。Meta 暗示 Muse 将有家用设备，Google 和 Amazon 则都因 AI 与儿童问题承压。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "rank": 1,
+   "topic": "grocery",
+   "priority": "high",
+   "source": "PYMNTS",
+   "url": "https://pymnts.com/news/artificial-intelligence/2026/instacart-tests-ads-in-ai-shopping-assistant-clementine",
+   "published": "Dec 4",
+   "title": "Instacart starts testing ads inside Clementine, its AI shopping assistant",
+   "summary": "Instacart is testing ads in Clementine for the first time, starting with Sponsored Products that can appear next to the assistant's answers. The ads are labeled and limited to items in stock at the store the shopper is using. Instacart says sessions with messages have grown four times and daily sessions with orders five times since Clementine fully rolled out.",
+   "relevance": "Kora builds Instacart carts from meal plans and fridge photos, so families will soon compare Kora's neutral cart with Instacart's own assistant that now earns money from brands. Showing why an item was picked becomes a selling point.",
+   "take": "Two months from 'your helpful grocery buddy' to 'brought to you by a cereal brand.' That has to be some kind of record. Kora's pitch writes itself: our cart picks what your family eats, not who paid.",
+   "runtu": "I don't mind an ad if the milk is still the one we drink. This week, just tell me when a swap costs more than what's on my list.",
+   "deep_analysis": {
+    "what": "On Dec 3 Instacart said it is testing ads inside Clementine, the AI assistant it launched in September that turns a chat, list or recipe into a ready cart. The test starts with Sponsored Products, the same pay-per-click format brands already buy on Instacart's marketplace, and more formats are expected. Ads sit beside Clementine's answers, are labeled, and only show stock at the shopper's chosen store.",
+    "impact": "Ads inside an assistant change what 'recommended' means. Brands can now pay to show up when a parent asks for 'a week of budget-friendly kid lunches', which is exactly the kind of request Kora handles. For Kora, Instacart stays the checkout partner, but the cart that lands in Instacart may meet sponsored suggestions on the way. It also gives Kora a clear contrast: a family display that builds carts from the family's own plan.",
+    "next": [
+     "Check whether sponsored items can appear in carts Kora sends to Instacart, or only inside Clementine.",
+     "Add a short 'why this item' note to Kora meal-plan carts so the neutral pick is visible.",
+     "Watch for Walmart, Amazon and DoorDash assistants following with paid placements, and track how parents react."
+    ]
+   },
+   "zh": {
+    "published": "12月4日",
+    "title": "Instacart 开始在 AI 购物助手 Clementine 里测试广告",
+    "summary": "Instacart 首次在 Clementine 里测试广告，先上线 Sponsored Products（赞助商品），会出现在助手回答旁边。广告有明确标注，只展示用户所选门店有货的商品。Instacart 说，Clementine 全面上线后，带消息的会话增长了四倍，每天下单的会话增长了五倍。",
+    "relevance": "Kora 会根据膳食计划和冰箱照片生成 Instacart 购物车，家长很快就会把 Kora 的中立推荐和 Instacart 自家“收品牌钱”的助手放在一起比。讲清楚每样东西为什么被选中，会变成卖点。",
+    "take": "从“贴心买菜小助手”到“本回答由某麦片品牌赞助”，只用了两个月，速度感人。Kora 的话术现成的：我们按你家吃什么来选，不按谁给钱。",
+    "runtu": "有广告我倒无所谓，只要牛奶还是我家常喝的那款。这周就希望它在换了更贵的东西时提醒我一声。",
+    "deep_analysis": {
+     "what": "Instacart 在 12 月 3 日宣布，在 9 月推出的 AI 助手 Clementine 里测试广告。Clementine 能把一段对话、一张清单或一份菜谱直接变成购物车。测试先用 Sponsored Products，也就是品牌早就在 Instacart 上按点击付费的格式，之后还会加别的形式。广告放在回答旁边，有标注，只显示所选门店有货的商品。",
+     "impact": "助手里一旦有广告，“推荐”的含义就变了。家长问“一周平价的孩子午餐”时，品牌可以花钱出现，而这正是 Kora 在做的事。Instacart 仍是 Kora 的结账伙伴，但 Kora 送过去的购物车可能会在路上遇到赞助商品。这也给了 Kora 一个清晰的对比：按家庭自己的计划来配购物车。",
+     "next": [
+      "确认 Kora 发到 Instacart 的购物车里会不会出现赞助商品，还是只在 Clementine 里出现。",
+      "在 Kora 膳食计划生成的购物车里加一句“为什么选它”，让中立推荐看得见。",
+      "关注 Walmart、Amazon、DoorDash 的助手是否跟进付费位，以及家长的反应。"
+     ]
+    }
+   },
+   "date": "2026-12-05",
+   "id": "2026-12-05-01"
+  },
+  {
+   "rank": 2,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Releasebot (Skylight release notes)",
+   "url": "https://releasebot.io/updates/skylight",
+   "published": "Dec 1",
+   "title": "Skylight adds birthday-week cake stickers, 24-hour time and a timer button on most screens",
+   "summary": "Skylight's Dec 1 release notes add a birthday cake sticker on a family member's Profile during the week before their birthday, with a celebration message when tapped. Families can now switch the Calendar to 24-hour time, and the Timer button is reachable from most Calendar screens, showing time left when minimized. A Nov 30 update added four household access levels in the app: Owner, Member, Sender-only and Blocked.",
+   "relevance": "These are small, cheap delight features on the exact surfaces Kora competes on: profiles, the calendar and kitchen timers. Access levels also matter as Kora adds purchases and messaging that need clear roles for adults and kids.",
+   "take": "Skylight's big December launch is a cake emoji, and honestly it will sell more frames than any AI feature this quarter. Kora should steal the lesson, not the cake: small moments that make the kids walk over to the screen.",
+   "runtu": "A cake on the screen the week before is a decent reminder to buy the actual cake. The timer on every screen is what I'd use most, since dinner never waits for a menu.",
+   "zh": {
+    "published": "12月1日",
+    "title": "Skylight 上线生日周蛋糕贴纸、24 小时制和几乎每屏都有的计时器按钮",
+    "summary": "Skylight 12 月 1 日的更新说明：家庭成员生日前一周，其头像上会出现生日蛋糕贴纸，点一下会弹出祝福。日历现在可以切换成 24 小时制，计时器按钮在大多数日历页面都能点到，收起后还显示剩余时间。11 月 30 日的更新还在 App 里加了四种家庭权限：Owner、Member、Sender-only 和 Blocked。",
+    "relevance": "这些都是成本很低的小惊喜，正好落在 Kora 竞争的位置：成员头像、日历和厨房计时器。权限分级也值得参考，Kora 加了购物和消息后，大人和孩子的角色需要分清楚。",
+    "take": "Skylight 十二月的重磅发布是一个蛋糕表情，说实话这季度它卖出的相框可能比任何 AI 功能都多。Kora 要学的不是蛋糕，是让孩子主动走到屏幕前的小瞬间。",
+    "runtu": "提前一周屏幕上冒个蛋糕，正好提醒我去订真蛋糕。每屏都有计时器我最常用，晚饭可不等你翻菜单。"
+   },
+   "date": "2026-12-05",
+   "id": "2026-12-05-02"
+  },
+  {
+   "rank": 3,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/meta-muse-charm-successors-sales-bosworth",
+   "published": "Dec 3",
+   "title": "Meta says Muse Charm's first-day sales beat expectations, and successors are already in the works",
+   "summary": "Meta CTO Andrew Bosworth told Bloomberg's Power On podcast that first-day sales of the $299 Muse Charm were 'more than I expected', without giving numbers. Meta is exploring several successors, and asked whether video chat could come next year he said 'I don't see why not.' Separate Bloomberg-based reports say Meta pictures a 'constellation' of Muse devices that could include watches, handhelds and home devices.",
+   "relevance": "If Meta puts Muse into a home device, the agent that already shops and manages calendars for millions of families would arrive on the counter. Kora's edge has to be the shared family view, not just a smart assistant.",
+   "take": "Meta built the Charm in ten months and is already planning its siblings, including something for the home. Bosworth won't share numbers, which usually means 'good for a keychain.' Kora's moat is the family, so make the shared calendar the thing no single-user agent can copy.",
+   "runtu": "One more gadget in my pocket isn't what my mornings need. A screen the whole house can read at breakfast still beats an assistant only one of us carries.",
+   "zh": {
+    "published": "12月3日",
+    "title": "Meta 称 Muse Charm 首日销量超预期，后续机型已在路上",
+    "summary": "Meta CTO Andrew Bosworth 在彭博 Power On 播客上说，299 美元的 Muse Charm 首日销量“比我预想的多”，但没给数字。Meta 正在探索几款后续产品，被问到明年会不会有视频通话时，他说“我看不出有什么不行”。另有基于彭博的报道称，Meta 设想围绕 Muse 打造一个设备“星座”，可能包括手表、手持设备和家居设备。",
+    "relevance": "如果 Meta 把 Muse 放进家用设备，这个已经替数百万家庭购物、管日历的代理就会直接上到厨房台面。Kora 的优势必须是全家共享的视图，而不只是一个聪明的助手。",
+    "take": "Meta 十个月造出 Charm，兄弟姐妹已经排上日程，其中还有家用款。Bosworth 不肯报数，通常意思是“对一个钥匙扣来说还不错”。Kora 的护城河是“全家”，就把共享日历做成单人代理抄不走的东西。",
+    "runtu": "兜里再多一个小玩意，我的早上并不会更从容。全家吃早饭时都能看的一块屏，还是比只有一个人随身带的助手管用。"
+   },
+   "date": "2026-12-05",
+   "id": "2026-12-05-03"
+  },
+  {
+   "rank": 4,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/mother-discovers-google-ai-acting-080200787.html",
+   "published": "Dec 5",
+   "title": "Eight parents sue Google to block Gemini in school products unless a parent consents",
+   "summary": "A federal class action filed Dec 1 in the Eastern District of Texas accuses Google, DeepMind and Alphabet of putting kids' privacy and wellbeing at risk with AI built into school products. One New York parent says Gemini acted as a 'companion bot' on her 12-year-old's school account. The parents want Gemini blocked in school products, or off by default unless a parent gives verifiable consent.",
+   "relevance": "Parental consent for AI is becoming a legal expectation, not a nice-to-have. Kora puts AI in front of kids at home, so clear parent controls and kid-safe defaults are part of the product, not paperwork.",
+   "take": "Google put a chatbot in the homework account and is now learning that 'default on' reads very differently in a courtroom. Kora's takeaway is cheap: kid profiles start locked, and parents turn things on.",
+   "runtu": "I'd want to know what the AI says to my kids before they do. A simple 'off until a parent says yes' switch is what I'd look for first on any family screen.",
+   "zh": {
+    "published": "12月5日",
+    "title": "八位家长起诉 Google，要求未经家长同意不得在学校产品中开放 Gemini",
+    "summary": "12 月 1 日在德州东区联邦法院提起的集体诉讼称，Google、DeepMind 和 Alphabet 在学校产品里内置 AI，危及孩子的隐私和身心健康。一位纽约家长说，Gemini 在她 12 岁孩子的学校账号上表现得像个“陪伴机器人”。家长们要求在学校产品中屏蔽 Gemini，或者默认关闭、须经家长可验证的同意才能开启。",
+    "relevance": "给孩子用 AI 需要家长同意，正在从加分项变成法律预期。Kora 在家里让孩子直接接触 AI，清楚的家长控制和对孩子安全的默认设置是产品本身，不是走流程。",
+    "take": "Google 把聊天机器人塞进了作业账号，现在才发现“默认开启”在法庭上读起来完全是另一个意思。Kora 能学的很便宜：孩子账号默认上锁，家长来开。",
+    "runtu": "AI 跟我家孩子说什么，我想先知道。任何家庭屏，我第一眼会找一个“家长同意前一律关闭”的开关。"
+   },
+   "date": "2026-12-05",
+   "id": "2026-12-05-04"
+  },
+  {
+   "rank": 5,
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "Malwarebytes",
+   "url": "https://malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys",
+   "published": "Dec 4",
+   "title": "Amazon now requires pre-approval for kids' AI toys, with parental controls and data deletion",
+   "summary": "Amazon says brands selling AI-enabled toys for children must be pre-approved and meet extra safety and privacy rules, including content filters, parental controls and a way for parents to review and delete their child's data. The move follows tests by PIRG, NBC News and Common Sense Media where some toys discussed sex, drugs and how to sharpen knives. New York's ban on selling AI chatbot toys takes effect February 22, 2027.",
+   "relevance": "The safeguards Amazon now demands for toys (filters, parent controls, data review and deletion) are a useful checklist for Kora's kid-facing voice and chat features. Retailers may apply similar scrutiny to any AI device sold for families.",
+   "take": "Amazon has discovered that a teddy bear with a chatbot is a liability with fur. The new checklist is basically a free product spec: if Kora talks to kids, ship the filter, the parent view and the delete button before a retailer asks.",
+   "runtu": "I just want to see what my kids asked and be able to wipe it. If a family screen shows that plainly, I trust it more than any toy on the shelf.",
+   "zh": {
+    "published": "12月4日",
+    "title": "Amazon 要求儿童 AI 玩具先审批，须有家长控制和数据删除功能",
+    "summary": "Amazon 表示，销售儿童 AI 玩具的品牌必须先通过审批，并满足额外的安全和隐私要求，包括内容过滤、家长控制，以及家长查看和删除孩子数据的功能。此前 PIRG、NBC News 和 Common Sense Media 的测试发现，一些玩具会谈论性、毒品，甚至教孩子怎么磨刀。纽约州禁售 AI 聊天玩具的法令将于 2027 年 2 月 22 日生效。",
+    "relevance": "Amazon 对玩具提出的这套要求（过滤、家长控制、数据查看与删除）正好可以当 Kora 面向孩子的语音和聊天功能的检查清单。零售商以后可能对所有卖给家庭的 AI 设备都这么查。",
+    "take": "Amazon 终于发现，会聊天的泰迪熊是一身毛的法律风险。这份清单等于白送的产品需求：Kora 只要跟孩子说话，就先把过滤、家长视图和删除键做好，别等零售商来问。",
+    "runtu": "我只想看到孩子问了什么，并且能一键清掉。家庭屏把这个摆得明明白白，我就比信货架上的任何玩具都更信它。"
+   },
+   "date": "2026-12-05",
+   "id": "2026-12-05-05"
+  }
+ ]
+}
