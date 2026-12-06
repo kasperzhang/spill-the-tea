@@ -1,0 +1,127 @@
+{
+ "issue": {
+  "id": "2026-12-06",
+  "number": 42,
+  "headline": "Kroger's AI cart hits 2 million shoppers, Korea slams the door on agents, and free meal plans read your fridge",
+  "brief": "Kroger says more than 2 million customers have used its AI Shopping Assistant and it just launched an AI meal planner. In Korea, Coupang, NAVER and Korail start blocking outside AI agents. Little Lunches makes fridge-photo meal planning free, and ChatGPT passes 100 million paying users.",
+  "generated_at": "Daily run",
+  "item_count": 4,
+  "zh": {
+   "headline": "Kroger 的 AI 购物助手用户破 200 万，韩国平台集体拦截 AI 代理，免费膳食计划也会看冰箱了",
+   "brief": "Kroger 说已有超过 200 万顾客用过它的 AI 购物助手，本季度还上线了 AI 膳食计划助手。韩国的 Coupang、NAVER 和韩国铁道公社开始限制外部 AI 代理。Little Lunches 把拍冰箱做膳食计划变成免费功能，ChatGPT 付费用户突破 1 亿。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-06-01",
+   "date": "2026-12-06",
+   "rank": 1,
+   "topic": "grocery",
+   "priority": "high",
+   "source": "AIM Media House",
+   "url": "https://aimmediahouse.com/retail/krogers-ai-shopping-assistant-has-reached-2-million-customers",
+   "published": "Dec 4",
+   "title": "Kroger says more than 2 million customers have used its AI Shopping Assistant, and it just launched an AI meal planner",
+   "summary": "On its Dec 3 earnings call, Kroger said more than 2 million customers have used its AI Shopping Assistant, and that the tool drives bigger baskets, without giving a number. It also launched an AI Meal Planning Assistant this quarter. Adjusted e-commerce sales rose 16%, and more than 580,000 new households shopped online, while identical store sales without fuel rose just 0.1%.",
+   "relevance": "The biggest US grocer now has its own AI meal planner that sends families straight into its own cart. Kora's meal planning has to win on what a store app can't see: the family's calendar, the fridge and who is home for dinner.",
+   "take": "Two million users and 'bigger baskets,' with no number attached. Translation: the assistant is mostly a very polite upsell. Kora should show families the opposite stat: how much a plan saved them.",
+   "runtu": "A store's meal planner will always plan meals from that store. I want one that knows Tuesday is soccer and we need something done in 20 minutes.",
+   "deep_analysis": {
+    "what": "Kroger reported third-quarter results on Dec 3. Management said more than 2 million customers have used the Kroger AI Shopping Assistant and that usage drives bigger baskets. Kroger also launched an AI Meal Planning Assistant during the quarter that brings its meals together in one place. Adjusted e-commerce sales grew 16%, under-one-hour delivery made up half of that growth, and more than 580,000 new households shopped online. An analyst asked about agentic commerce on the call.",
+    "impact": "Meal planning is becoming a standard feature inside grocery apps, not a separate product. Kroger, Walmart and Instacart all now plan meals and fill carts, and each one points the family to its own shelves. That makes a neutral planner that sits on the kitchen wall more distinct, but it also raises the bar: families will expect plans, carts and fast delivery in one tap. Kroger is US only, so Canadian families are not affected yet.",
+    "next": [
+     "Try Kroger's AI Meal Planning Assistant and note what it asks a family before it plans.",
+     "Measure how many taps it takes in Kora to go from a weekly plan to a filled Instacart cart, and cut it.",
+     "Add a simple 'this week's plan saved you' number to Kora meal planning."
+    ]
+   },
+   "zh": {
+    "published": "12月4日",
+    "title": "Kroger 称已有超过 200 万顾客用过它的 AI 购物助手，本季度还上线了 AI 膳食计划助手",
+    "summary": "在 12 月 3 日的财报电话会上，Kroger 说已有超过 200 万顾客用过它的 AI 购物助手，并称它能让购物篮变大，但没有给出具体数字。本季度它还推出了 AI 膳食计划助手。调整后电商销售增长 16%，新增网购家庭超过 58 万户，而不含燃油的同店销售只增长了 0.1%。",
+    "relevance": "美国最大的连锁超市有了自己的 AI 膳食计划，直接把家庭带进自家购物车。Kora 的膳食计划要靠超市应用看不到的东西取胜：家庭日历、冰箱，以及谁在家吃晚饭。",
+    "take": "200 万用户，“购物篮更大”，就是不给数字。翻译一下：这个助手主要是一位很有礼貌的推销员。Kora 应该反着来，告诉家长计划帮他们省了多少。",
+    "runtu": "超市的膳食计划，永远只会用这家超市的货来排菜。我要的是知道周二有足球课、晚饭得 20 分钟搞定的那个。",
+    "deep_analysis": {
+     "what": "Kroger 于 12 月 3 日公布第三季度业绩。管理层说已有超过 200 万顾客用过 Kroger AI 购物助手，使用后购物篮会变大。本季度 Kroger 还上线了 AI 膳食计划助手，把自家的餐食方案集中在一处。调整后电商销售增长 16%，其中一半增长来自一小时内送达，新增网购家庭超过 58 万户。电话会上还有分析师专门问到了代理式购物。",
+     "impact": "膳食计划正在变成超市应用的标配，而不是一个单独的产品。Kroger、Walmart 和 Instacart 现在都能排菜、配购物车，而且都把家庭引向自家货架。这让挂在厨房墙上的中立规划工具更有辨识度，但门槛也更高了：家长会期待计划、购物车和快速送达一步到位。Kroger 只在美国经营，加拿大家庭暂时不受影响。",
+     "next": [
+      "试用 Kroger 的 AI 膳食计划助手，记下它在排菜前会问家庭哪些问题。",
+      "统计在 Kora 里从一周计划到填好 Instacart 购物车要点几下，并把步骤减少。",
+      "在 Kora 膳食计划里加一个简单的“本周计划帮你省了多少”数字。"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-06-02",
+   "date": "2026-12-06",
+   "rank": 2,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/05/from-wake-up-calls-to-dinner-bookings-how-far-can-ai-agents",
+   "published": "Dec 5",
+   "title": "Korea's AI agent Pickle jumps 17-fold in a month, and Coupang, NAVER and Korail start blocking it",
+   "summary": "Pickle, a Korean AI agent that calls restaurants, contacts customer service and shops for users, reached 576,559 monthly users in November, about 17 times October. NAVER restricted Pickle's login link on Dec 2, Coupang's new policy bars AI agents without prior approval from Dec 4, and Korail restricted its automated ticket booking. A Dec 1 government agency report says the rules on liability for agent transactions are unclear.",
+   "relevance": "Kora Plus makes AI phone calls for families, and this shows what happens when platforms decide agents are unwelcome. Working with businesses, and clearly saying who is calling, is safer than scraping around them.",
+   "take": "Seventeen-fold growth in a month, then every big platform in the country locks the door. Speed run. Kora's lesson: be the agent businesses invite in, not the one they block.",
+   "runtu": "If the train site blocks the bot, I'm back to booking it myself at night. I'd rather Kora just tell me plainly what it can and can't do for us.",
+   "zh": {
+    "published": "12月5日",
+    "title": "韩国 AI 代理 Pickle 一个月用户涨 17 倍，Coupang、NAVER 和韩国铁道公社开始拦截",
+    "summary": "Pickle 是一款韩国 AI 代理，能替用户给餐厅打电话、联系客服、找商品。11 月月活达到 576,559，约为 10 月的 17 倍。NAVER 从 12 月 2 日晚起限制 Pickle 的账号登录对接，Coupang 12 月 4 日生效的新政策禁止未经事先批准的 AI 代理访问，韩国铁道公社也限制了它的自动订票。12 月 1 日的一份政府机构报告说，AI 代理交易的责任认定标准还不清楚。",
+    "relevance": "Kora Plus 会替家庭打 AI 电话，这个故事说明平台一旦不欢迎代理会发生什么。和商家合作、清楚说明是谁在打电话，比绕过商家更稳妥。",
+    "take": "一个月涨 17 倍，然后全国大平台一起锁门，节奏堪称速通。Kora 该记住：做商家愿意请进门的代理，别做被拦在门外的那个。",
+    "runtu": "要是火车票网站把机器人挡了，我又得半夜自己抢票。我只希望 Kora 老实告诉我，它能帮我们做什么、不能做什么。"
+   }
+  },
+  {
+   "id": "2026-12-06-03",
+   "date": "2026-12-06",
+   "rank": 3,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "EIN Presswire",
+   "url": "https://signalnewsbinghamton.com/press-releases/153983/little-lunches-launches-ai-powered-family-nutrition-app-with-free-meal-plans/",
+   "published": "Dec 3",
+   "title": "Little Lunches makes AI family meal plans free, with fridge-photo recipes and Instacart and Walmart lists",
+   "summary": "Little Lunches, a bilingual family nutrition app, released a new AI version on iOS and Android and made its core meal planning free worldwide, with no credit card needed. Users can photograph fridge or pantry ingredients to get video recipes, plan weekly meals and school lunchbox menus, and send organized grocery lists to Instacart and Walmart. Premium adds more planning features and unlimited AI tools.",
+   "relevance": "Fridge photo to meal plan to Instacart is Kora's own flow, now offered free in an app. Kora has to show what a shared family screen adds: the plan sits next to the calendar and the whole family can see it.",
+   "take": "Fridge photos, lunchbox menus and an Instacart button, for free. Someone has been reading our feature list. Kora's answer is the wall: an app gets opened, a kitchen screen gets seen.",
+   "runtu": "Free is nice, but it's one more app on one phone. The plan only works in my house if the kids can see what's for dinner without asking me.",
+   "zh": {
+    "published": "12月3日",
+    "title": "Little Lunches 把 AI 家庭膳食计划改为免费，拍冰箱出菜谱，清单直连 Instacart 和 Walmart",
+    "summary": "双语家庭营养应用 Little Lunches 在 iOS 和 Android 上推出新的 AI 版本，核心膳食计划在全球免费，不用绑信用卡。用户可以拍下冰箱或储物柜里的食材，得到带视频的菜谱，规划每周餐食和学校午餐盒菜单，并把整理好的购物清单发到 Instacart 和 Walmart。付费版提供更多计划功能和不限次数的 AI 工具。",
+    "relevance": "拍冰箱、出计划、下单 Instacart，这正是 Kora 的流程，现在有应用免费提供了。Kora 要说清楚共享家庭屏多了什么：计划就挨着日历，全家都看得到。",
+    "take": "拍冰箱、午餐盒菜单、Instacart 按钮，全部免费。看来有人认真读过我们的功能表。Kora 的回答是那面墙：应用要人去打开，厨房的屏幕抬头就能看见。",
+    "runtu": "免费是好，可它又是一部手机上的又一个应用。在我家，孩子不用问我就知道晚饭吃什么，计划才算管用。"
+   }
+  },
+  {
+   "id": "2026-12-06-04",
+   "date": "2026-12-06",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "Mediasat",
+   "url": "https://mediasat.info/en/2026/12/04/chatgpt-tops-100-million-paid-users-as-openai-expands-dots-agents/",
+   "published": "Dec 4",
+   "title": "ChatGPT passes 100 million paying users, and Dots agents will soon get their own email addresses",
+   "summary": "OpenAI said at a Dec 2 briefing that more than 100 million people pay for ChatGPT across consumer and business plans, and that ChatGPT has more than 1.2 billion weekly users. Dots agents are now on the $20 Plus plan worldwide, with higher usage limits for now. OpenAI says each agent will soon get its own email address, and later take notes and answer questions in meetings.",
+   "relevance": "Many Kora parents already pay for ChatGPT, so Kora Plus is judged against a $20 assistant they have. Agents with their own email will start receiving school and activity mail, which is where family schedules come from.",
+   "take": "A hundred million people pay twenty dollars a month for a chatbot. Hard to argue families won't pay for AI. The question is whether they'll pay twice, so Kora Plus must do what ChatGPT can't: run the house, not just chat about it.",
+   "runtu": "We already pay for one AI. If a second one costs money, it had better save me real time on school forms and pickups, not just answer questions.",
+   "zh": {
+    "published": "12月4日",
+    "title": "ChatGPT 付费用户突破 1 亿，Dots 代理很快会有自己的邮箱地址",
+    "summary": "OpenAI 在 12 月 2 日的发布会上说，消费者和企业方案加起来，付费使用 ChatGPT 的人超过 1 亿，ChatGPT 每周用户超过 12 亿。Dots 代理已经在全球向每月 20 美元的 Plus 用户开放，目前还临时提高了使用额度。OpenAI 说每个代理很快会有自己的邮箱地址，之后还能在会议里做笔记、回答问题。",
+    "relevance": "很多 Kora 的家长已经在为 ChatGPT 付费，Kora Plus 会被拿来和这个 20 美元的助手比较。代理有了自己的邮箱，就会开始收学校和兴趣班的邮件，而家庭日程正是从这些邮件里来的。",
+    "take": "一亿人每月花 20 美元买一个聊天机器人，家庭愿不愿意为 AI 付钱已经不用争了。问题是愿不愿意付两次。Kora Plus 得做到 ChatGPT 做不到的事：把家管起来，而不只是陪你聊家事。",
+    "runtu": "我们已经在给一个 AI 付钱了。再付第二份，就得真帮我省下填学校表格和接送的时间，不只是回答问题。"
+   }
+  }
+ ]
+}
