@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-06",
+   "number": 42,
+   "headline": "Kroger's AI cart hits 2 million shoppers, Korea slams the door on agents, and free meal plans read your fridge",
+   "brief": "Kroger says more than 2 million customers have used its AI Shopping Assistant and it just launched an AI meal planner. In Korea, Coupang, NAVER and Korail start blocking outside AI agents. Little Lunches makes fridge-photo meal planning free, and ChatGPT passes 100 million paying users.",
+   "generated_at": "Daily run",
+   "item_count": 4,
+   "zh": {
+    "headline": "Kroger 的 AI 购物助手用户破 200 万，韩国平台集体拦截 AI 代理，免费膳食计划也会看冰箱了",
+    "brief": "Kroger 说已有超过 200 万顾客用过它的 AI 购物助手，本季度还上线了 AI 膳食计划助手。韩国的 Coupang、NAVER 和韩国铁道公社开始限制外部 AI 代理。Little Lunches 把拍冰箱做膳食计划变成免费功能，ChatGPT 付费用户突破 1 亿。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-05",
    "number": 41,
    "headline": "Instacart puts ads in its AI cart, Skylight bakes a birthday cake, and parents sue Google over Gemini",
