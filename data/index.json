@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-07",
+   "number": 43,
+   "headline": "Korea's AI callers forget to say they're bots, Apple may staple an agent to every app, and Muse slips into Europe",
+   "brief": "A slow Monday. In Korea, AI assistants are calling restaurants and vets without saying they are AI, and the law only protects the user, a warning for anyone making AI calls. Gurman says Apple may give each app its own agent for Siri, Meta's Muse quietly reached EU app stores, and Instacart's ExtraCart makes a second store stop free.",
+   "generated_at": "Daily run",
+   "item_count": 4,
+   "zh": {
+    "headline": "韩国 AI 来电忘了说自己是机器人，苹果可能给每个应用订个代理，Muse 悄悄进了欧洲",
+    "brief": "周一消息不多。韩国的 AI 助手给餐厅和宠物医院打电话却不说自己是 AI，而法律只保护用户，这给所有做 AI 电话的公司提了个醒。Gurman 说苹果可能让每个应用自带代理供 Siri 调用，Meta 的 Muse 悄悄上架欧盟应用商店，Instacart 的 ExtraCart 让第二家店免运费。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-06",
    "number": 42,
    "headline": "Kroger's AI cart hits 2 million shoppers, Korea slams the door on agents, and free meal plans read your fridge",

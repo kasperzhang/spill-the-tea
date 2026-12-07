@@ -1,0 +1,127 @@
+{
+ "issue": {
+  "id": "2026-12-07",
+  "number": 43,
+  "headline": "Korea's AI callers forget to say they're bots, Apple may staple an agent to every app, and Muse slips into Europe",
+  "brief": "A slow Monday. In Korea, AI assistants are calling restaurants and vets without saying they are AI, and the law only protects the user, a warning for anyone making AI calls. Gurman says Apple may give each app its own agent for Siri, Meta's Muse quietly reached EU app stores, and Instacart's ExtraCart makes a second store stop free.",
+  "generated_at": "Daily run",
+  "item_count": 4,
+  "zh": {
+   "headline": "韩国 AI 来电忘了说自己是机器人，苹果可能给每个应用订个代理，Muse 悄悄进了欧洲",
+   "brief": "周一消息不多。韩国的 AI 助手给餐厅和宠物医院打电话却不说自己是 AI，而法律只保护用户，这给所有做 AI 电话的公司提了个醒。Gurman 说苹果可能让每个应用自带代理供 Siri 调用，Meta 的 Muse 悄悄上架欧盟应用商店，Instacart 的 ExtraCart 让第二家店免运费。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-07-01",
+   "date": "2026-12-07",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881761",
+   "published": "Dec 7",
+   "title": "In Korea, AI assistants are calling restaurants and vets without saying they are AI, and the law lets them",
+   "summary": "SBS News reports that AI assistants now make reservation calls to restaurants and hospitals in Korea, and some never say they are AI. A Seoul animal hospital got a call from a regular 02 number that skipped any greeting and mentioned AI only at the end; the director called it \"a bit inhuman\" and set up his own AI receptionist. Korea's Basic Act on AI makes companies tell their users a voice is AI, but not the person who picks up.",
+   "relevance": "Kora Plus makes AI phone calls for families, and this is exactly how those calls lose goodwill. Saying \"I'm Kora, an AI calling for a family\" in the first sentence is cheap insurance before a regulator writes it for us.",
+   "take": "The bots learned to book a vet but not to say hello. Our edge is manners: disclose in the first breath and the business on the other end stays friendly.",
+   "runtu": "If a bot calls our vet pretending to be me, the vet stops trusting me, not the bot. Say it's AI up front and I'm fine with it.",
+   "deep_analysis": {
+    "what": "AI assistants in Korea place reservation and inquiry calls for users. Some hide that they are AI until the end of the call or never say it. Korea's Basic Act on AI, in force in 2026, only requires disclosure to the user, not the call recipient, so hiding it is legal. Experts quoted by SBS want the law changed to protect the people who answer.",
+    "impact": "Businesses are already reacting by putting their own AI on the phone, so bot-to-bot calls are becoming normal. Agents that hide what they are poison the line for every agent, including honest ones. For Kora Plus, the pickup rate and the tone of each call depend on businesses not feeling tricked.",
+    "next": [
+     "Check that every Kora Plus call script says it is an AI calling for a named family in the first sentence",
+     "Watch for Korea amending the AI Act, and for similar call-recipient disclosure rules in Canada and US states",
+     "Track whether businesses start routing disclosed AI calls to their own AI receptionists, and make sure Kora's calls work well bot-to-bot"
+    ]
+   },
+   "zh": {
+    "published": "12月7日",
+    "title": "韩国的 AI 助手给餐厅和宠物医院打电话却不说自己是 AI，法律还管不着",
+    "summary": "SBS 新闻报道，韩国的 AI 助手开始替人给餐厅和医院打预约电话，有些从头到尾不说自己是 AI。首尔一家宠物医院接到一个普通 02 号码的来电，没有问候也不自我介绍，只在最后提了一句 AI；院长说感觉“有点没人情味”，后来自己也上了 AI 接线员。韩国《人工智能基本法》只要求企业告诉自己的用户声音是 AI 生成的，并不要求告诉接电话的人。",
+    "relevance": "Kora Plus 就是替家庭打 AI 电话，这正是这类电话失去好感的方式。第一句话就说“我是 Kora，替一个家庭打电话的 AI”，成本很低，也省得等监管来替我们写规定。",
+    "take": "机器人学会了约兽医，却没学会说“你好”。我们能赢的就是礼貌：开口先报身份，电话那头才会客客气气。",
+    "runtu": "要是机器人冒充我给兽医打电话，兽医以后不信的是我，不是机器人。一开口就说是 AI，我没意见。",
+    "deep_analysis": {
+     "what": "韩国的 AI 助手替用户打预约和咨询电话，有的到最后才说自己是 AI，有的干脆不说。2026 年生效的《人工智能基本法》只要求对用户披露，不要求对接电话的一方披露，所以隐瞒并不违法。SBS 采访的专家希望修法保护接电话的人。",
+     "impact": "商家已经开始用自己的 AI 接电话，机器人打给机器人正在变成常态。隐瞒身份的代理会把所有代理的电话名声搞坏，包括老实的。对 Kora Plus 来说，接通率和通话气氛都取决于商家不觉得被骗。",
+     "next": [
+      "检查 Kora Plus 每通电话的开场白，第一句就说明是替某个家庭打电话的 AI",
+      "关注韩国是否修订 AI 法，以及加拿大和美国各州是否出现类似的对接听方披露规定",
+      "观察商家会不会把已披露的 AI 来电转给自家 AI 接线员，确保 Kora 的电话在机器人对机器人时也顺畅"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-07-02",
+   "date": "2026-12-07",
+   "rank": 2,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "ZeroHour (via The Verge)",
+   "url": "https://zerohour.day/item/7f70ff4c5990ef86a3ce84dfbe33d7d25724f0c7",
+   "published": "Dec 6",
+   "title": "Gurman: Apple may bundle an AI agent with each app for Siri to hook into, and he calls HomeView a 'legacy approach'",
+   "summary": "Bloomberg's Mark Gurman reports Apple is working to make Siri a fully agentic chatbot that works with third-party services. His latest reporting says Apple might bundle each app with its own AI agent that Siri can connect to, keeping the App Store model. He points to HomeView, an app grid mixing iOS, tvOS and CarPlay, as an example of the older approach. Apple has not confirmed any of it.",
+   "relevance": "If Siri starts calling app agents, Kora's iPhone app could become something Siri talks to on HomeView and iPhone, or something it routes around. It is worth knowing how to expose Kora's calendar and meal plans as an agent early.",
+   "take": "Apple's grand agent plan is apps with agents stapled on, which is still apps. Fine by us: make Kora's agent the one Siri calls when a family asks what's for dinner.",
+   "runtu": "I don't care whose agent it is. If I ask the kitchen screen about Thursday's practice and get the right answer, that's the win.",
+   "zh": {
+    "published": "12月6日",
+    "title": "Gurman：苹果可能给每个应用捆一个 AI 代理让 Siri 接入，还说 HomeView 是“老一套”",
+    "summary": "彭博社的 Mark Gurman 报道，苹果正想把 Siri 变成能对接第三方服务的完整代理型聊天机器人。他最新的说法是，苹果可能让每个应用自带一个 AI 代理，供 Siri 调用，继续沿用 App Store 模式。他拿 HomeView 举例，说它是把 iOS、tvOS 和 CarPlay 拼成应用网格的旧思路。苹果尚未证实。",
+    "relevance": "如果 Siri 开始调用应用里的代理，Kora 的 iPhone 应用可能成为 Siri 在 HomeView 和 iPhone 上对话的对象，也可能被绕过去。早点想清楚怎么把 Kora 的日历和膳食计划做成可被调用的代理，值得。",
+    "take": "苹果的宏大代理计划，就是给应用订上一个代理，说到底还是应用。对我们正好：让 Kora 成为全家问“今晚吃啥”时 Siri 去找的那个代理。",
+    "runtu": "谁家的代理我不在乎。我问厨房那块屏周四几点训练，答对了就行。"
+   }
+  },
+  {
+   "id": "2026-12-07-03",
+   "date": "2026-12-07",
+   "rank": 3,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
+   "published": "Dec 7",
+   "title": "Meta's Muse agent app shows up in EU app stores, two weeks after the UK",
+   "summary": "Meta's Muse personal agent app has appeared on the iOS App Store in the EU, spotted by TestingCatalog, without a formal announcement. Muse launched in the US in September and the UK on Nov 24. The European Commission said Meta told it about the release and that Muse is not a designated gatekeeper service under the Digital Markets Act. The $299 Muse Charm stays US-only.",
+   "relevance": "Muse keeps expanding country by country while Kora sells in Canada and the US, so the family agent space is getting crowded fast. Muse's quiet launches also show how much Meta wants to avoid regulator attention.",
+   "take": "Meta launched in Europe the way you sneak into a party: no announcement, just suddenly in the kitchen. Its reach is huge, but trust is still Kora's opening.",
+   "runtu": "A new app in another country doesn't change my week. Show me it won't buy the wrong gift and then we'll talk.",
+   "zh": {
+    "published": "12月7日",
+    "title": "Meta 的 Muse 代理应用悄悄上架欧盟应用商店，距英国上线才两周",
+    "summary": "TestingCatalog 发现，Meta 的 Muse 个人代理应用已出现在欧盟的 iOS App Store，Meta 并未正式宣布。Muse 9 月在美国上线，11 月 24 日到了英国。欧盟委员会表示 Meta 事先通报了这次发布，并称 Muse 目前不属于《数字市场法》指定的守门人服务。299 美元的 Muse Charm 仍只在美国卖。",
+    "relevance": "Muse 一个国家一个国家地扩张，而 Kora 在加拿大和美国销售，家庭代理这块地正在快速变挤。Muse 低调上线也说明 Meta 很想避开监管目光。",
+    "take": "Meta 进欧洲就像溜进派对：不打招呼，人已经在厨房了。它的覆盖面很大，但信任依然是 Kora 的突破口。",
+    "runtu": "别的国家多了个应用，我这周啥也没变。先证明它不会买错礼物，再说。"
+   }
+  },
+  {
+   "id": "2026-12-07-04",
+   "date": "2026-12-07",
+   "rank": 4,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/delivery/2026/instacart-courts-multi-store-shoppers-with-delivery-fee-free-second-orders/",
+   "published": "Dec 2",
+   "title": "Instacart's ExtraCart lets you add a second store within 30 minutes with no delivery fee or minimum",
+   "summary": "Instacart launched ExtraCart nationwide in the US: after one order, shoppers can order from a second store within 30 minutes with no delivery fee and no minimum. Instacart says 25% of active customers order from more than one retailer in the same week. Nearly 45% of early ExtraCart orders came within five minutes of the first order, and more than 80% within 15.",
+   "relevance": "A Kora meal plan often needs a grocery store plus a pharmacy or bulk store, and ExtraCart makes that second stop free. The article does not mention Canada, so check before promising it to Canadian families.",
+   "take": "Instacart found the second stop and took the fee off it, which is clever. Kora should split a meal plan across two stores before families even ask.",
+   "runtu": "Grocery store for dinner, then the drugstore for cough syrup, no extra fee. That's a real Sunday night win, if it reaches Canada.",
+   "zh": {
+    "published": "12月2日",
+    "title": "Instacart 推出 ExtraCart：30 分钟内再下第二家店的单，免配送费、无起送价",
+    "summary": "Instacart 在美国全国上线 ExtraCart：下完一单后，30 分钟内可以再从第二家店下单，免配送费、不设起送价。Instacart 说 25% 的活跃用户会在同一周从不止一家零售商下单。早期 ExtraCart 订单中近 45% 在第一单后五分钟内下，八成以上在 15 分钟内。",
+    "relevance": "Kora 的一份膳食计划常常需要一家超市，再加药房或量贩店，ExtraCart 让第二站免运费。文章没提加拿大，向加拿大家庭承诺前要先确认。",
+    "take": "Instacart 找到了“第二站”，还把运费免了，聪明。Kora 应该在家长开口之前，就把一份膳食计划拆到两家店。",
+    "runtu": "超市买晚饭，再去药房买止咳糖浆，不加运费。周日晚上真用得上，前提是加拿大也有。"
+   }
+  }
+ ]
+}
