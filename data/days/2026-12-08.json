@@ -1,0 +1,104 @@
+{
+ "issue": {
+  "id": "2026-12-08",
+  "number": 44,
+  "headline": "DoorDash lets Instinct's agent fill the cart by text, Meta's Muse heads for the dashboard and maybe HomeView, and a travel agent books from your phone",
+  "brief": "A slow Tuesday. DoorDash, soon to own Instacart, now takes orders from Instinct's texting agent, which can turn a screenshot of a grocery list or recipe into a cart. Meta put Muse on CarPlay, and MacRumors says the same chatbot apps are coming to Apple's HomeView. Mindtrip's new iPhone agent books travel from the user's own phone with Apple Pay and Face ID.",
+  "generated_at": "Daily run",
+  "item_count": 3,
+  "zh": {
+   "headline": "DoorDash 让 Instinct 代理发短信就能装满购物车，Meta 的 Muse 上了车载屏还盯着 HomeView，旅行代理直接在你手机上订票",
+   "brief": "周二消息不多。即将买下 Instacart 的 DoorDash 开始接受 Instinct 短信代理的订单，发一张购物清单或菜谱截图就能变成购物车。Meta 把 Muse 搬进了 CarPlay，MacRumors 称这类聊天应用也会登陆苹果 HomeView。Mindtrip 的新 iPhone 代理直接在用户自己的手机上订旅行，用 Apple Pay 加 Face ID 付款。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-08-01",
+   "date": "2026-12-08",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "published": "Dec 7",
+   "title": "DoorDash opens its door to Instinct's agent, which turns a texted grocery-list screenshot into a cart",
+   "summary": "Instinct users can now connect their DoorDash account once and then text the agent to order from restaurants, grocery stores and retail shops, without opening the DoorDash app. The agent can fill a cart from a screenshot of a grocery list or recipe, and pull a date and address from a party invite. TechCrunch notes DoorDash disclosed a November breach that Have I Been Pwned says hit more than 273 million customers.",
+   "relevance": "Screenshot-to-action and photo-to-grocery-order are Kora's own tricks, and the company doing them here is about to own Instacart, Kora's checkout. If DoorDash welcomes outside agents, Kora's meal plans could get a second, direct route to delivery.",
+   "take": "Six weeks ago DoorDash said outside agents had sent it a few hundred orders. Now it's rolling out the welcome mat for one. Translation: the door is open to partners, so Kora should knock before Instacart's new landlord picks favourites.",
+   "runtu": "Texting a photo of my list and getting groceries is nice. But after that breach, I want to know who holds my address before I link one more app.",
+   "deep_analysis": {
+    "what": "Instinct, an invite-only AI agent startup valued in the billions, announced on Dec 7 that users can link DoorDash and order by text. It reads screenshots of grocery lists and recipes to build carts, and uses details from other apps such as invites. The article gives no pricing, spending limits or regions.",
+    "impact": "DoorDash has blocked or downplayed outside agents for months while building its own AI reorder tools. A named partnership signals it will pick which agents get in, rather than letting all of them shop. Once the Instacart deal closes, that same gatekeeping could decide which family apps can send carts to Instacart. Kora's photo-to-cart pitch is no longer unique, so the edge moves to the family context around it: the shared calendar, chores and who is home for dinner.",
+    "next": [
+     "Ask Instacart and DoorDash partnership contacts whether there is an agent partner program, and what it takes to join",
+     "Check how fast Kora goes from a fridge photo or recipe screenshot to a filled cart, and compare it with Instinct's text flow",
+     "Watch for spending limits or approval steps in Instinct's DoorDash orders, and match or beat them in Kora's grocery flow"
+    ]
+   },
+   "zh": {
+    "published": "12月7日",
+    "title": "DoorDash 向 Instinct 代理敞开大门，发一张购物清单截图就能变成购物车",
+    "summary": "Instinct 用户现在只需把 DoorDash 账号绑定一次，之后发短信给代理，就能从餐厅、超市和零售店下单，不用打开 DoorDash 应用。代理能根据购物清单或菜谱截图装满购物车，还能从派对邀请里读出日期和地址。TechCrunch 提到，DoorDash 11 月披露了数据泄露，Have I Been Pwned 称受影响客户超过 2.73 亿。",
+    "relevance": "截图变行动、拍照变买菜订单，本来是 Kora 的拿手戏；而做这件事的公司马上就要成为 Kora 结账平台 Instacart 的新东家。如果 DoorDash 欢迎外部代理，Kora 的膳食计划也可能多一条直达配送的路。",
+    "take": "六周前 DoorDash 还说外部代理只带来几百单，现在已经给其中一家铺上红地毯了。翻译一下：门开了，但只对“合作伙伴”开。Kora 得赶在 Instacart 的新房东挑好亲信之前去敲门。",
+    "runtu": "发张清单照片就能把菜买回家，挺省事。可刚出了泄露的事，再绑一个应用之前，我得先知道我家地址到底在谁手里。",
+    "deep_analysis": {
+     "what": "估值数十亿美元、仍为邀请制的 AI 代理初创公司 Instinct 于 12 月 7 日宣布，用户可绑定 DoorDash 并通过短信下单。它能读取购物清单和菜谱截图来生成购物车，也会调用邀请函等其他应用里的信息。报道没有提到价格、消费上限或开放地区。",
+     "impact": "这几个月 DoorDash 一直在屏蔽或淡化外部代理，同时打造自家的 AI 回购工具。这次点名合作，说明它要亲自挑选哪些代理能进门，而不是谁都能来购物。等收购 Instacart 完成，同样的把关可能决定哪些家庭应用能把购物车送进 Instacart。拍照变购物车已不再是 Kora 独有，优势要转到它周边的家庭场景：共享日历、家务，以及今晚谁在家吃饭。",
+     "next": [
+      "联系 Instacart 和 DoorDash 的合作对接人，问清是否有代理合作计划、加入门槛是什么",
+      "实测 Kora 从冰箱照片或菜谱截图到装好购物车要多久，和 Instinct 的短信流程比一比",
+      "关注 Instinct 的 DoorDash 订单有没有消费上限或确认步骤，Kora 的买菜流程要做到同等或更好"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-08-02",
+   "date": "2026-12-08",
+   "rank": 2,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
+   "published": "Dec 7",
+   "title": "Meta's Muse arrives on CarPlay, and the same AI apps are headed for Apple's HomeView",
+   "summary": "Meta added CarPlay to its Muse app, so drivers can start a new chat or continue one synced from the iPhone. There is no wake word, so each chat starts with a tap, and Muse cannot control the car or the phone. MacRumors says the AI apps available on CarPlay are coming to HomeView, so Muse may soon be on Apple's home hub, though no timing was given.",
+   "relevance": "If ChatGPT, Claude and Muse all land on HomeView, Apple's $299 kitchen screen gets every big agent for free, and \"has an AI assistant\" stops being a reason to pick a family display. Kora has to win on what the family assistant knows about the household.",
+   "take": "Muse got a seat in the car but no keys, not even a wake word. Next stop is Apple's kitchen screen, so Kora's pitch can't be 'we have AI', it has to be 'we know your family'.",
+   "runtu": "On the school run I can't tap a screen to ask a question anyway. The kitchen is where I'd actually talk to it, so I'll wait and see what it does there.",
+   "zh": {
+    "published": "12月7日",
+    "title": "Meta 的 Muse 登上 CarPlay，同一批 AI 应用还要进苹果 HomeView",
+    "summary": "Meta 给 Muse 应用加上了 CarPlay 支持，开车时可以新开对话，也能接着 iPhone 上同步过来的聊天。没有唤醒词，每次都得先点一下，Muse 也不能控制车辆或手机。MacRumors 称 CarPlay 上的 AI 应用会登陆 HomeView，Muse 可能很快出现在苹果的家庭中枢上，但没有给出时间。",
+    "relevance": "如果 ChatGPT、Claude 和 Muse 都上了 HomeView，苹果这块 299 美元的厨房屏就白捡了所有大牌代理，“有 AI 助手”就不再是选家庭屏的理由。Kora 得靠家庭助手对这个家的了解取胜。",
+    "take": "Muse 在车里有了座位，却没拿到钥匙，连个唤醒词都没有。下一站是苹果的厨房屏，所以 Kora 不能再说“我们有 AI”，得说“我们懂你家”。",
+    "runtu": "送孩子上学的路上，我本来也腾不出手去点屏幕提问。真要跟它说话是在厨房，那就看它在厨房能帮上什么忙。"
+   }
+  },
+  {
+   "id": "2026-12-08-03",
+   "date": "2026-12-08",
+   "rank": 3,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "Skift",
+   "url": "https://skift.com/2026/12/02/mindtrips-new-ai-agent-books-like-a-traveler-not-a-bot/",
+   "published": "Dec 2",
+   "title": "Mindtrip's iPhone agent books travel from your own phone, pays with Apple Pay and Face ID, and solves CAPTCHAs",
+   "summary": "Mindtrip launched an AI agent inside its iOS app that books on travel sites using the phone's own browser, the traveler's password manager, and Apple Pay with Face ID. Because it runs on the user's iPhone and not in a data center, Mindtrip says it gets blocked far less, and its CEO says end-to-end bookings succeed more than 80% of the time across 80+ tested sites. Mindtrip earns no revenue from agent bookings yet.",
+   "relevance": "Websites block cloud agents, and Kora Plus books by phone call, which sidesteps that problem. An agent that runs on the parent's own phone and asks for Face ID before paying is another route for bookings that families may find easier to trust.",
+   "take": "Mindtrip's answer to bot blockers is to stop looking like a bot. Clever, and it hands the trust question to Face ID. Worth stealing: let the parent's phone approve the payment, and keep the agent out of the wallet.",
+   "runtu": "If my phone asks me for my face before anything gets paid, I can live with a robot booking the hotel. Surprise charges are what scare me.",
+   "zh": {
+    "published": "12月2日",
+    "title": "Mindtrip 的 iPhone 代理在你自己的手机上订旅行，用 Apple Pay 加 Face ID 付款，还会解验证码",
+    "summary": "Mindtrip 在 iOS 应用里推出 AI 代理，用手机自带的浏览器、用户的密码管理器以及 Apple Pay 加 Face ID 在旅游网站上下单。因为它跑在用户自己的 iPhone 上而不是数据中心，Mindtrip 说被拦截的情况少得多；CEO 称在测试过的 80 多个网站上，全流程预订成功率超过 80%。目前 Mindtrip 还没从代理预订里赚到钱。",
+    "relevance": "网站会拦云端代理，Kora Plus 用打电话来预订，正好绕开了这个问题。跑在家长自己手机上、付款前要刷脸的代理，是另一条预订路线，家庭可能更容易信任。",
+    "take": "Mindtrip 对付反机器人的办法，是干脆别长得像机器人。聪明，还顺手把信任问题甩给了 Face ID。值得抄：付款让家长的手机来批，代理别碰钱包。",
+    "runtu": "只要付钱前手机先让我刷一下脸，让机器人订酒店我能接受。我怕的是莫名其妙的扣款。"
+   }
+  }
+ ]
+}

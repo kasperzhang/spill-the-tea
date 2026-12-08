@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-08",
+   "number": 44,
+   "headline": "DoorDash lets Instinct's agent fill the cart by text, Meta's Muse heads for the dashboard and maybe HomeView, and a travel agent books from your phone",
+   "brief": "A slow Tuesday. DoorDash, soon to own Instacart, now takes orders from Instinct's texting agent, which can turn a screenshot of a grocery list or recipe into a cart. Meta put Muse on CarPlay, and MacRumors says the same chatbot apps are coming to Apple's HomeView. Mindtrip's new iPhone agent books travel from the user's own phone with Apple Pay and Face ID.",
+   "generated_at": "Daily run",
+   "item_count": 3,
+   "zh": {
+    "headline": "DoorDash 让 Instinct 代理发短信就能装满购物车，Meta 的 Muse 上了车载屏还盯着 HomeView，旅行代理直接在你手机上订票",
+    "brief": "周二消息不多。即将买下 Instacart 的 DoorDash 开始接受 Instinct 短信代理的订单，发一张购物清单或菜谱截图就能变成购物车。Meta 把 Muse 搬进了 CarPlay，MacRumors 称这类聊天应用也会登陆苹果 HomeView。Mindtrip 的新 iPhone 代理直接在用户自己的手机上订旅行，用 Apple Pay 加 Face ID 付款。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-07",
    "number": 43,
    "headline": "Korea's AI callers forget to say they're bots, Apple may staple an agent to every app, and Muse slips into Europe",
