@@ -1,0 +1,150 @@
+{
+ "issue": {
+  "id": "2026-12-09",
+  "number": 45,
+  "headline": "Nori ships a family agent that does almost everything Kora does, Brockman says free Muse is the weaker model, and Apple's robot HomeView aims for 2027",
+  "brief": "Nori launched SuperNori, an agent that plans meals, sends lists to Instacart, makes calls and buys with approval for $59.99 a year, and says 93% of its hub buyers pay. OpenAI's Brockman defended the $20 Dots against free Muse, and Greenlight cut its hub to $199 for its own members. Bloomberg says Apple's $1,000 robot HomeView is aiming for 2027.",
+  "generated_at": "Daily run",
+  "item_count": 5,
+  "zh": {
+   "headline": "Nori 推出几乎和 Kora 一样的家庭代理，Brockman 说免费的 Muse 模型更弱，苹果机械臂 HomeView 瞄准 2027",
+   "brief": "Nori 推出 SuperNori，能排菜单、把清单发到 Instacart、打电话，经同意还能下单，年费 59.99 美元，并称 93% 的硬件买家付费。OpenAI 的 Brockman 为 20 美元的 Dots 对阵免费 Muse 辩护，Greenlight 给自家会员把家庭屏降到 199 美元。彭博称苹果 1000 美元的机械臂 HomeView 瞄准 2027 年。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "rank": 1,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+   "published": "Dec 8",
+   "title": "Nori launches SuperNori, a family AI agent that plans meals, sends lists to Instacart, makes calls and buys with approval",
+   "summary": "Nori's new SuperNori agent lives on its 15.6-inch Family Hub and in its apps. It plans weekly meals around allergies, sends lists to grocery apps like Instacart, makes approved purchases, places calls such as restaurant bookings, reads school forms and bills from email, and turns photos into calendar events. It costs $59.99 a year, with calls, an AI browser and email drafting in add-ons or a $6.79 monthly bundle.",
+   "relevance": "This is nearly Kora's full feature list, from photo-to-calendar to AI phone calls, sold by a direct rival at a lower price. Nori also says 93% of its hub buyers pay for a subscription, which proves families will pay for this kind of help.",
+   "take": "Nori just read Kora's pitch deck out loud and priced it at $59.99. Cute. Kora's answer can't be 'we did it first'; it has to be 'ours actually gets the dinner booked'.",
+   "runtu": "I don't need a second family agent. I need the one I have to finish the dentist booking without me checking twice.",
+   "deep_analysis": {
+    "what": "SuperNori went live on Dec 8 for Nori Hub owners, in the hub and the mobile app. App-only users get it next month, and the hub is not required. Basic calendar, tasks and meal planning stay free. Nori says more than 200,000 families use its apps, about 10,000 hubs have sold since August, and over 93% of hub buyers pay. It runs on a mix of OpenAI and Google models, has its own cloud browser and email address, and can control lights and thermostats.",
+    "impact": "Kora now has a rival that matches it on meal plans, Instacart ordering, screenshot-to-calendar and AI calls, and splits the price so the headline number looks small. Nori's co-founder pitches it as built for shared family context, not one person, which is Kora's own argument against Muse and Instinct. Comparison shoppers will see two products saying the same thing.",
+    "next": [
+     "Build a side-by-side of Kora Plus vs SuperNori with add-ons included, since Nori's real price climbs once calls and browser are added.",
+     "Show proof, not claims: short clips of Kora finishing a real call or order on the Hub, start to end.",
+     "Watch whether Nori's app-only launch next month pulls families who don't want another screen, and test how Kora's free app stacks up."
+    ]
+   },
+   "zh": {
+    "published": "12月8日",
+    "title": "Nori 推出 SuperNori：家庭 AI 代理，能排菜单、把清单发到 Instacart、打电话，经同意还能下单",
+    "summary": "Nori 的新代理 SuperNori 装在它 15.6 英寸的家庭屏和应用里。它能按过敏情况排一周菜单，把购物清单发到 Instacart 等买菜应用，经同意后下单，替你打电话订餐厅，从邮件里读出学校表格和账单，还能把照片变成日程。年费 59.99 美元，打电话、AI 浏览器和写邮件要另买加购包，或每月 6.79 美元打包。",
+    "relevance": "从拍照建日程到 AI 打电话，这几乎就是 Kora 的功能清单，而且是直接对手用更低的价格在卖。Nori 还说 93% 的硬件买家付了订阅，说明家庭愿意为这种帮手掏钱。",
+    "take": "Nori 把 Kora 的路演稿念了一遍，标价 59.99。挺好。Kora 别回“我们先做的”，要回“我们真能把晚饭订上”。",
+    "runtu": "我家不缺第二个家庭代理，缺的是现在这个能把牙医预约一次办完，不用我再盯一遍。",
+    "deep_analysis": {
+     "what": "SuperNori 于 12 月 8 日向 Nori 硬件用户开放，屏上和手机应用都能用；只用应用的用户下个月开放，不强制买硬件。基础日历、任务和膳食计划仍免费。Nori 称有超过 20 万个家庭在用它的应用，8 月以来卖出约 1 万台，硬件买家中超 93% 付费。它混用 OpenAI 和谷歌的模型，自带云端浏览器和邮箱，能控制灯和温控器。",
+     "impact": "Kora 现在有了一个在膳食计划、Instacart 下单、截图建日程和 AI 打电话上全面对标的对手，而且把价格拆开，让标价看着很小。Nori 联合创始人强调它为全家共享的上下文而做，而不是为个人，这正是 Kora 用来对比 Muse 和 Instinct 的说法。比价的家长会看到两家在讲同一个故事。",
+     "next": [
+      "做一张 Kora Plus 对比 SuperNori 的价格表，把加购包算进去，Nori 加上打电话和浏览器后实际价格会上去。",
+      "拿证据说话：拍几段 Kora 在屏上从头到尾办完真实电话或订单的短视频。",
+      "盯住 Nori 下个月的纯应用版会不会吸走不想再买一块屏的家庭，并对比 Kora 的免费应用。"
+     ]
+    }
+   },
+   "date": "2026-12-09",
+   "id": "2026-12-09-01"
+  },
+  {
+   "rank": 2,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/08/openai-greg-brockman-meta-muse-free-dots-more-powerful-model-brainstorm-ai/",
+   "published": "Dec 8",
+   "title": "OpenAI's Brockman says $20 Dots beats free Muse because it runs on 'a much more powerful model'",
+   "summary": "At Fortune's Brainstorm AI, OpenAI president Greg Brockman pitched Dots, its always-on agent, as a $20-a-month subscription. Asked about Meta's free Muse, he said Dots is powered by a much more powerful model. He said users have told him Dots found refunds they were owed and caught a tax advisor's mistake.",
+   "relevance": "Agents are now fighting on price versus quality, and free is a real anchor. Kora Plus has to justify its fee with results families can see, like a booking done or money saved.",
+   "take": "When your rival is free, 'our model is bigger' is the sound of a sales team without a better line. Kora should pick the receipt over the spec sheet.",
+   "runtu": "I don't care whose model is bigger. If the free one books the swim lesson, that's the one my family keeps.",
+   "zh": {
+    "published": "12月8日",
+    "title": "OpenAI 的 Brockman：20 美元的 Dots 胜过免费的 Muse，因为用的是“强得多的模型”",
+    "summary": "在《财富》Brainstorm AI 大会上，OpenAI 总裁 Greg Brockman 推销全天候代理 Dots，说它是每月 20 美元的订阅。被问到 Meta 免费的 Muse 时，他说 Dots 用的是强得多的模型。他还说有用户反馈，Dots 帮他们找回了应退的钱，还揪出了税务顾问的错。",
+    "relevance": "代理之争已经变成价格对质量，而“免费”是很强的锚。Kora Plus 要收费，就得拿出家庭看得见的结果，比如订好了位、省下了钱。",
+    "take": "对手免费的时候说“我们模型更大”，听着就像销售没词了。Kora 该亮小票，不该亮参数表。",
+    "runtu": "谁的模型大我不关心。免费那个能把游泳课约上，我家就留它。"
+   },
+   "date": "2026-12-09",
+   "id": "2026-12-09-02"
+  },
+  {
+   "rank": 3,
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "Greenlight",
+   "url": "https://shop.greenlight.com/products/family-hub",
+   "published": "Dec 2",
+   "title": "Greenlight takes $100 off its 15.6-inch Family Hub through Dec 31, but only for families already on a paid Greenlight plan",
+   "summary": "Greenlight's holiday deal cuts the 15.6-inch Family Hub from $299 to $199 from Dec 2 to Dec 31. It only works through a personal link for families with an active Core, Max, Infinity or Family Shield plan, up to five hubs per account. The Family Hub+ tier, with the voice assistant, location sharing and crash detection, is $99 a year or $9.99 a month.",
+   "relevance": "Greenlight uses its existing banking families as a cheap sales channel, so it can undercut on hardware without public discounts. Kora competes for the same parents and has no built-in customer base to lean on.",
+   "take": "Greenlight's holiday sale has a velvet rope: members only. Smart, because the cheapest customer is the one already paying you. Kora should treat its app users the same way.",
+   "runtu": "If my kids' debit card app already knows us, a $199 wall screen is an easy yes. Loyalty discounts work on me too.",
+   "zh": {
+    "published": "12月2日",
+    "title": "Greenlight 15.6 英寸家庭屏减 100 美元到 12 月 31 日，但只限已在用 Greenlight 付费套餐的家庭",
+    "summary": "Greenlight 的节日优惠把 15.6 英寸 Family Hub 从 299 美元降到 199 美元，期限 12 月 2 日至 31 日。只能通过专属链接购买，限有效的 Core、Max、Infinity 或 Family Shield 套餐家庭，每个账户最多五台。带语音助手、位置共享和车祸检测的 Family Hub+ 年费 99 美元或每月 9.99 美元。",
+    "relevance": "Greenlight 拿现有的儿童理财家庭当便宜的销售渠道，不用公开打折就能在硬件上压价。Kora 抢的是同一批家长，却没有现成的用户盘可借力。",
+    "take": "Greenlight 的节日促销拉了条丝绒绳：会员专享。聪明，最便宜的客户就是已经在付钱的那位。Kora 对自家应用用户也该这么干。",
+    "runtu": "孩子的借记卡应用早就认识我们家，199 美元一块墙屏，很容易点头。老客折扣对我也管用。"
+   },
+   "date": "2026-12-09",
+   "id": "2026-12-09-03"
+  },
+  {
+   "rank": 4,
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "Digital Trends (citing Bloomberg)",
+   "url": "https://digitaltrends.com/home/apple-robotic-homeview-2027-launch",
+   "published": "Dec 8",
+   "title": "Bloomberg: Apple aims to ship a robotic-arm HomeView with a 9-inch screen before the end of 2027, possibly up to $1,000",
+   "summary": "Apple reportedly wants its HomeView with a moving arm on the market before the end of 2027, and has discussed a WWDC preview. It would have a 9-inch screen, up from 7 inches today, on an arm inspired by Pixar's desk lamp. Apple is considering a price of up to $1,000 and has not picked the AI models that will run it.",
+   "relevance": "A reported November slip to 2028 now looks less likely, so Apple's premium kitchen device may land within a year. At up to $1,000 it sits far above Kora's price, which keeps Kora's value story intact.",
+   "take": "Apple's answer to 'Siri isn't ready' is a lamp that nods at you. A $1,000 one. Kora's best move is to keep being the screen that already works at a third of the price.",
+   "runtu": "A screen that follows me around the kitchen sounds fun until I see the price. For $1,000 it should also do the dishes.",
+   "zh": {
+    "published": "12月8日",
+    "title": "彭博：苹果想在 2027 年底前推出带机械臂的 9 英寸 HomeView，售价可能高达 1000 美元",
+    "summary": "据报道，苹果希望带活动机械臂的 HomeView 在 2027 年底前上市，还讨论过在 WWDC 上预览。它的屏幕是 9 英寸，比现款 7 英寸大，机械臂灵感来自皮克斯的台灯。苹果考虑定价最高 1000 美元，用什么 AI 模型还没定。",
+    "relevance": "11 月有报道说要拖到 2028 年，现在看可能不会，苹果的高端厨房设备也许一年内就来。最高 1000 美元的价格远高于 Kora，Kora 的性价比说法依然站得住。",
+    "take": "苹果对“Siri 还没准备好”的回答，是一盏会点头的台灯。一千美元的那种。Kora 最好的打法，是继续当那块已经能用、价格三分之一的屏。",
+    "runtu": "一块跟着我在厨房转的屏，听着好玩，看到价格就不好玩了。一千美元，碗也得它洗。"
+   },
+   "date": "2026-12-09",
+   "id": "2026-12-09-04"
+  },
+  {
+   "rank": 5,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/meta-launches-muse-ember-1-1-at-half-the-cost-per-task/",
+   "published": "Dec 8",
+   "title": "Meta's Muse Ember 1.1 halves the cost per agent task, but its hallucination rate rose to 24%",
+   "summary": "Meta released Muse Ember 1.1, its smallest model for high-volume agent work, at about half the cost per task of version 1.0. It is free until Dec 15, then input drops to $0.07 per million tokens. Artificial Analysis found its hallucination rate rose from 17.4% to 24.2%.",
+   "relevance": "Cheaper small models lower the cost of always-on family assistants like Kora's. But a model that makes things up more often is risky for anything that quotes prices, dates or savings to a family.",
+   "take": "Half the price, a quarter more fiction. Great for summarizing a chore list, terrible for quoting a grocery bill. Kora should use it for chores, not checkout.",
+   "runtu": "Cheap is fine for reminders. If it gets the soccer time wrong, I'm the one standing in an empty field.",
+   "zh": {
+    "published": "12月8日",
+    "title": "Meta 的 Muse Ember 1.1 每项代理任务成本减半，但幻觉率升到 24%",
+    "summary": "Meta 发布 Muse Ember 1.1，这是它专干大量代理活的最小模型，每项任务成本约为 1.0 版的一半。12 月 15 日前免费，之后输入价降到每百万 token 0.07 美元。Artificial Analysis 测得它的幻觉率从 17.4% 升到 24.2%。",
+    "relevance": "便宜的小模型会拉低像 Kora 这样常驻家庭助手的成本。但更爱编东西的模型，用在给家庭报价格、报日期、报省钱的地方就有风险。",
+    "take": "价钱砍半，瞎编多了四分之一。总结家务清单很合适，报买菜账单很要命。Kora 拿它管家务，别管结账。",
+    "runtu": "提醒事项用便宜的没问题。要是把足球课时间说错，站在空球场上的是我。"
+   },
+   "date": "2026-12-09",
+   "id": "2026-12-09-05"
+  }
+ ]
+}

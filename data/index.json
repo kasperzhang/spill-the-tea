@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-09",
+   "number": 45,
+   "headline": "Nori ships a family agent that does almost everything Kora does, Brockman says free Muse is the weaker model, and Apple's robot HomeView aims for 2027",
+   "brief": "Nori launched SuperNori, an agent that plans meals, sends lists to Instacart, makes calls and buys with approval for $59.99 a year, and says 93% of its hub buyers pay. OpenAI's Brockman defended the $20 Dots against free Muse, and Greenlight cut its hub to $199 for its own members. Bloomberg says Apple's $1,000 robot HomeView is aiming for 2027.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "Nori 推出几乎和 Kora 一样的家庭代理，Brockman 说免费的 Muse 模型更弱，苹果机械臂 HomeView 瞄准 2027",
+    "brief": "Nori 推出 SuperNori，能排菜单、把清单发到 Instacart、打电话，经同意还能下单，年费 59.99 美元，并称 93% 的硬件买家付费。OpenAI 的 Brockman 为 20 美元的 Dots 对阵免费 Muse 辩护，Greenlight 给自家会员把家庭屏降到 199 美元。彭博称苹果 1000 美元的机械臂 HomeView 瞄准 2027 年。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-08",
    "number": 44,
    "headline": "DoorDash lets Instinct's agent fill the cart by text, Meta's Muse heads for the dashboard and maybe HomeView, and a travel agent books from your phone",
