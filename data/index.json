@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-10",
+   "number": 46,
+   "headline": "OpenAI's Dots learns to make phone calls, Gemini remembers the family dog, and Nori puts its hub on sale",
+   "brief": "OpenAI is testing phone calls for its Dots agent, the same job Kora Plus sells, and every Dot must say it is an AI. Google's Gemini for Home now remembers household details for Premium subscribers, Meta put Muse in Facebook and Messenger, and Nori and Amazon cut family screen prices for the holidays. Plus banks put AI agent losses on customers, and a survey says 56% would use free AI meal planning.",
+   "generated_at": "Daily run",
+   "item_count": 8,
+   "zh": {
+    "headline": "OpenAI 的 Dots 学会打电话，Gemini 记住了家里的狗，Nori 家庭屏开始打折",
+    "brief": "OpenAI 正在测试让 Dots 代理打电话，这正是 Kora Plus 卖的活，而且每个 Dot 都得说自己是 AI。谷歌 Gemini for Home 现在能为 Premium 用户记住家庭信息，Meta 把 Muse 放进了 Facebook 和 Messenger，Nori 和亚马逊为节日给家庭屏降价。另外，银行把 AI 代理的损失推给客户，一项调查称 56% 的人愿意用免费的 AI 膳食计划。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-09",
    "number": 45,
    "headline": "Nori ships a family agent that does almost everything Kora does, Brockman says free Muse is the weaker model, and Apple's robot HomeView aims for 2027",

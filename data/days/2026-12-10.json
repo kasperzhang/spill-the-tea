@@ -1,0 +1,219 @@
+{
+ "issue": {
+  "id": "2026-12-10",
+  "number": 46,
+  "headline": "OpenAI's Dots learns to make phone calls, Gemini remembers the family dog, and Nori puts its hub on sale",
+  "brief": "OpenAI is testing phone calls for its Dots agent, the same job Kora Plus sells, and every Dot must say it is an AI. Google's Gemini for Home now remembers household details for Premium subscribers, Meta put Muse in Facebook and Messenger, and Nori and Amazon cut family screen prices for the holidays. Plus banks put AI agent losses on customers, and a survey says 56% would use free AI meal planning.",
+  "generated_at": "Daily run",
+  "item_count": 8,
+  "zh": {
+   "headline": "OpenAI 的 Dots 学会打电话，Gemini 记住了家里的狗，Nori 家庭屏开始打折",
+   "brief": "OpenAI 正在测试让 Dots 代理打电话，这正是 Kora Plus 卖的活，而且每个 Dot 都得说自己是 AI。谷歌 Gemini for Home 现在能为 Premium 用户记住家庭信息，Meta 把 Muse 放进了 Facebook 和 Messenger，Nori 和亚马逊为节日给家庭屏降价。另外，银行把 AI 代理的损失推给客户，一项调查称 56% 的人愿意用免费的 AI 膳食计划。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-10",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "Startup Fortune (citing Bloomberg)",
+   "url": "https://startupfortune.com/openai-tests-chatgpts-dots-agent-placing-phone-calls-to-businesses-for-users/",
+   "published": "Dec 10",
+   "title": "OpenAI tests phone calls for ChatGPT's Dots agent, and every Dot must say it is an AI",
+   "summary": "Bloomberg reported on Dec 9 that OpenAI is letting a small group of users have their Dots agent place outbound calls. Dots lead Samir Ahmed confirmed it on X and said a Dot will always tell the person on the other end that it is an AI assistant. There is no price, launch date or wider rollout plan yet.",
+   "relevance": "AI phone calls are the headline feature of Kora Plus. If Dots gets calling inside the $20 ChatGPT Plus plan, families will compare Kora's calls with an agent they may already pay for.",
+   "take": "OpenAI wants your Dot to sit on hold for you. Adorable. Calling is becoming a checkbox, so Kora has to sell the family context around the call, not the dial tone.",
+   "runtu": "I don't care who dials. I care that the swim lesson gets moved and the calendar knows about it before pickup.",
+   "deep_analysis": {
+    "what": "The test lets Dots, the personal agent inside ChatGPT, call businesses for users. Bloomberg frames it around customer service, like long hold times and phone menus. Testers must be 18 or older and live outside the UK, EEA and Switzerland. Dots reached all ChatGPT Plus users on Dec 2, and OpenAI gave each Dot its own email address on Dec 8. OpenAI has not explained call approval, audio retention or how a business can verify a real Dot.",
+    "impact": "Google's Gemini, Meta's Muse and xAI's Grok Bot already make calls, and now OpenAI is joining them. AI calling is turning into a standard feature of general assistants, which squeezes the price families will pay for it on its own. The open questions OpenAI left (approval, recordings, verification) are the same ones that decide whether families and businesses trust these calls.",
+    "next": [
+     "Make Kora's call disclosure and approval flow visible and explain it in one line, since OpenAI has set 'always says it's an AI' as the baseline.",
+     "Lean on what a general agent lacks: Kora calls with the family calendar, kids' schedules and preferences already in hand, then writes the result back to the shared screen.",
+     "Watch Dots pricing and regions. Canada is not excluded from the test, so Canadian families could see it soon."
+    ]
+   },
+   "zh": {
+    "published": "12月10日",
+    "title": "OpenAI 测试让 ChatGPT 的 Dots 代理打电话，每个 Dot 都得先说自己是 AI",
+    "summary": "彭博 12 月 9 日报道，OpenAI 正让一小批用户的 Dots 代理对外拨打电话。Dots 负责人 Samir Ahmed 在 X 上确认，并说 Dot 会始终告诉对方自己是 AI 助手。目前还没有价格、上线日期或扩大范围的计划。",
+    "relevance": "AI 代打电话是 Kora Plus 的招牌功能。如果 Dots 把打电话塞进 20 美元的 ChatGPT Plus，家长就会拿 Kora 的电话去比一个他们可能已经在付钱的代理。",
+    "take": "OpenAI 想让你的 Dot 替你听等待音乐，挺贴心。打电话正在变成勾选项，Kora 要卖的是电话背后的家庭上下文，不是拨号音。",
+    "runtu": "谁拨号我不在乎，我在乎游泳课改了时间，接孩子前日历就已经知道。",
+    "deep_analysis": {
+     "what": "这次测试让 ChatGPT 里的个人代理 Dots 替用户给商家打电话。彭博把重点放在客服场景，比如长时间排队和电话菜单。测试者须年满 18 岁，且不在英国、欧洲经济区和瑞士。Dots 12 月 2 日已向所有 Plus 用户开放，12 月 8 日每个 Dot 又有了自己的邮箱。OpenAI 还没说明通话如何确认、录音是否保留、商家怎样验证来电是真的 Dot。",
+     "impact": "谷歌 Gemini、Meta 的 Muse 和 xAI 的 Grok Bot 已经能打电话，现在 OpenAI 也来了。AI 打电话正在变成通用助手的标配，单独为它付费的空间被压缩。OpenAI 没回答的那几个问题（确认、录音、验证）恰恰决定家庭和商家信不信这些电话。",
+     "next": [
+      "把 Kora 的 AI 身份声明和确认流程摆到明处，用一句话讲清楚，因为 OpenAI 已经把“永远说自己是 AI”定成了底线。",
+      "强调通用代理没有的东西：Kora 打电话时手里有全家日历、孩子日程和偏好，打完还能把结果写回共享屏。",
+      "盯住 Dots 的价格和地区。测试没有排除加拿大，加拿大家庭可能很快就能用上。"
+     ]
+    }
+   },
+   "id": "2026-12-10-01"
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 2,
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "AndroidGuys",
+   "url": "https://androidguys.com/news/nori-family-hubs-150-off-christmas-offer-ends-december-15/",
+   "published": "Dec 9",
+   "title": "Nori takes $150 off its Family Hub through Dec 15, with two free months of Nori AI Plus and a 60-day return window",
+   "summary": "Nori's Christmas promotion cuts $150 from the Family Hub and adds two extra months of Nori AI Plus at no cost. It also doubles the return window from 30 to 60 days and guarantees delivery before Christmas for eligible orders. The offer ends Dec 15.",
+   "relevance": "Nori is pushing hardware right after launching its SuperNori agent, and it is using free subscription months and a long return window to lower the risk of trying it. Kora is competing for the same holiday buyer.",
+   "take": "Nori launched an agent on Monday and a coupon on Tuesday. Subtle. A 60-day return window says 'try us at home', and that is the offer Kora should match.",
+   "runtu": "Two free months is nice, but I want to know what I pay in month three before it goes on the wall.",
+   "zh": {
+    "published": "12月9日",
+    "title": "Nori 家庭屏圣诞立减 150 美元，送两个月 Nori AI Plus，退货期延长到 60 天，12 月 15 日截止",
+    "summary": "Nori 的圣诞促销给家庭屏减 150 美元，再免费加两个月 Nori AI Plus。退货期从 30 天翻倍到 60 天，符合条件的订单保证圣诞前送达。活动 12 月 15 日结束。",
+    "relevance": "Nori 刚发布 SuperNori 代理就开始推硬件，用免费订阅月和长退货期降低尝试门槛。Kora 抢的是同一批节日买家。",
+    "take": "Nori 周一发代理，周二发优惠券，一点不含蓄。60 天退货等于在说“先搬回家试试”，这招 Kora 应该跟。",
+    "runtu": "送两个月挺好，可挂上墙之前，我想先知道第三个月要付多少。"
+   },
+   "id": "2026-12-10-02"
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 3,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/",
+   "published": "Dec 9",
+   "title": "Gemini for Home can now remember household details by voice, like the dog's name or where the flashlight is",
+   "summary": "Google's December Home update lets US Google Home Premium subscribers ask Gemini for Home to save and recall personal and household details. Premium Advanced users can also use that saved info to search camera history, such as whether the pet was seen. Nest thermostats in the US and Canada now show estimated savings and warn when the HVAC loses power.",
+   "relevance": "A home assistant that remembers family facts is part of Kora's 'one calm place' pitch. Google is putting that memory behind its Premium subscription, which shows how it plans to charge for household AI.",
+   "take": "Gemini finally remembers the dog's name. It only took a subscription. Kora should make family memory feel free and obvious, because Google just put a price tag on it.",
+   "runtu": "If it remembers which kid is allergic to what, that's worth something. The flashlight I can find myself.",
+   "zh": {
+    "published": "12月9日",
+    "title": "Gemini for Home 现在能用语音记住家里的事，比如狗叫什么、手电筒放哪",
+    "summary": "谷歌 12 月的 Home 更新让美国的 Google Home Premium 用户可以让 Gemini for Home 记住并调出个人和家庭信息。Premium Advanced 用户还能用这些信息搜索摄像头记录，比如宠物有没有出现过。美加的 Nest 温控器现在能显示省钱估算，暖通断电时也会提醒。",
+    "relevance": "能记住家庭信息的家居助手，正是 Kora“一个安心的地方”这套说法的一部分。谷歌把这种记忆放在 Premium 订阅后面，说明它打算这样为家庭 AI 收费。",
+    "take": "Gemini 终于记住了狗的名字，只要订阅就行。谷歌刚给家庭记忆贴了价签，Kora 应该让它显得免费又顺手。",
+    "runtu": "能记住哪个孩子对什么过敏，那才值钱。手电筒我自己找得到。"
+   },
+   "id": "2026-12-10-03"
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Digit",
+   "url": "https://www.digit.in/news/general/meta-brings-new-muse-ai-agent-to-facebook-and-messenger-here-is-what-it-can-do.html",
+   "published": "Dec 10",
+   "title": "Meta puts its Muse agent in Facebook and Messenger chats, and says it has over 10 million users in the US and Canada",
+   "summary": "Meta's chief AI officer Alexandr Wang announced on Dec 9 that Muse now works in Messenger on Facebook and in the Messenger app, after Instagram DMs and WhatsApp. Muse can book travel, build shopping lists and fill out forms, keeps working after the chat closes, and asks for approval before purchases or sending email. Meta says it has more than 10 million users in the US and Canada.",
+   "relevance": "Muse is now inside the apps many parents already use to coordinate family life, at no extra download. Kora's family agent has to earn a place next to an assistant that is already in the group's chat apps.",
+   "take": "Muse now lives in every Meta app your parents still open. Ten million users is real. Kora wins only where the chat app can't follow: the shared screen in the kitchen.",
+   "runtu": "Our family plans in Messenger anyway. If Muse can turn that thread into a grocery list, I'll try it tonight.",
+   "zh": {
+    "published": "12月10日",
+    "title": "Meta 把 Muse 代理放进 Facebook 和 Messenger，称美加用户超过 1000 万",
+    "summary": "Meta 首席 AI 官 Alexandr Wang 12 月 9 日宣布，继 Instagram 私信和 WhatsApp 之后，Muse 现在也能在 Facebook 里的 Messenger 和 Messenger 应用中使用。Muse 能订旅行、列购物清单、填网上表格，聊天关掉后还会继续干活，下单或发邮件前会先征求同意。Meta 称它在美国和加拿大有超过 1000 万用户。",
+    "relevance": "Muse 现在就在很多家长本来就用来协调家事的应用里，不用另装。Kora 的家庭代理得在一个已经进了群聊的助手旁边争到位置。",
+    "take": "Muse 现在住进了爸妈还会打开的每个 Meta 应用。1000 万用户是真本事。Kora 只能在聊天应用跟不进去的地方赢：厨房里那块全家共用的屏。",
+    "runtu": "我们家本来就在 Messenger 里商量事。要是 Muse 能把那串聊天变成购物清单，我今晚就试。"
+   },
+   "id": "2026-12-10-04"
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 5,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "Cord Cutters News",
+   "url": "https://cordcuttersnews.com/amazon-slashes-prices-on-five-echo-show-models-for-the-holidays-up-to-50-off/",
+   "published": "Dec 7",
+   "title": "Amazon cuts five Echo Shows for the holidays: the Show 8 is $99.99 and the Show 21 is $349.99",
+   "summary": "Amazon's holiday sale takes up to 50% off its Echo Show line. The Echo Show 8 is $99.99, the Show 11 is $154.99, the Show 15 is $229.99 and the 21-inch Show 21 is $349.99. A trade-in offer can take up to another 20% off select models.",
+   "relevance": "A 21-inch Echo Show for $349.99 sits right on top of Kora's 21-inch screen and starting price. Last-minute holiday shoppers will see these numbers next to Kora's.",
+   "take": "Amazon sells big screens at a loss and makes it back on everything you buy through them. Kora can't win that price war, so it has to win on what the screen does for the family.",
+   "runtu": "Cheap screen, sure. But I already have one tablet nobody charges. The question is whether the family actually looks at it.",
+   "zh": {
+    "published": "12月7日",
+    "title": "亚马逊五款 Echo Show 节日降价：Show 8 只要 99.99 美元，Show 21 只要 349.99 美元",
+    "summary": "亚马逊节日促销给 Echo Show 系列最高打五折。Echo Show 8 降到 99.99 美元，Show 11 为 154.99 美元，Show 15 为 229.99 美元，21 英寸的 Show 21 为 349.99 美元。以旧换新还能在部分型号上再省最多 20%。",
+    "relevance": "349.99 美元的 21 英寸 Echo Show 正好压在 Kora 21 英寸屏和起步价上。临时抱佛脚的节日买家会把这些价格和 Kora 放在一起看。",
+    "take": "亚马逊亏本卖大屏，再从你通过屏买的东西里赚回来。这场价格战 Kora 打不赢，只能赢在这块屏到底替家里干了什么。",
+    "runtu": "屏是便宜，可我家已经有一台没人充电的平板。关键是全家会不会真的去看它。"
+   },
+   "id": "2026-12-10-05"
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 6,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "The Star (Reuters)",
+   "url": "https://thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers",
+   "published": "Dec 7",
+   "title": "California is looking at bank terms that make customers solely responsible for what their AI agents do",
+   "summary": "Reuters reports that Wells Fargo, JPMorgan Chase, Bank of America and Citi have updated terms to put AI agent losses on customers. Wells Fargo says customers are 'solely responsible' and it won't investigate AI-related losses. California's consumer bureau, led by former CFPB director Rohit Chopra, is examining whether the terms are unfair.",
+   "relevance": "Kora Plus and Instacart ordering put an AI between families and their money. If banks push the risk onto parents, families will want clear limits and approvals before any agent spends for them.",
+   "take": "Banks love AI right up until it spends money. Then it's your fault. Kora should make 'nothing gets bought without a tap' a feature, not fine print.",
+   "runtu": "If the bank won't cover it, I want the screen to ask me every single time before it pays for anything.",
+   "zh": {
+    "published": "12月7日",
+    "title": "加州正在审查银行条款：AI 代理闯的祸全由客户负责",
+    "summary": "路透社报道，富国银行、摩根大通、美国银行和花旗都更新了条款，把 AI 代理造成的损失推给客户。富国银行称客户“全权负责”，且不调查与 AI 相关的损失。由前 CFPB 局长 Rohit Chopra 领导的加州消费者保护部门正在审查这些条款是否不公平。",
+    "relevance": "Kora Plus 和 Instacart 下单都让 AI 站在家庭和钱包之间。如果银行把风险推给家长，家庭会要求任何代理花钱前都有清楚的上限和确认。",
+    "take": "银行爱 AI，直到 AI 开始花钱，那时就成了你的错。Kora 应该把“不点确认什么都不买”做成卖点，而不是藏在条款里。",
+    "runtu": "银行不管的话，那这块屏每次付钱前都得先问我。"
+   },
+   "id": "2026-12-10-06"
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 7,
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "PR Newswire (NFRA)",
+   "url": "https://www.prnewswire.com/news-releases/whats-for-dinner-more-than-1-in-3-adults-are-turning-to-ai-for-grocery-decisions-302955940.html",
+   "published": "Dec 2",
+   "title": "37% of US adults used AI for a grocery decision in six months, and 56% would use free AI meal planning",
+   "summary": "A Morning Consult survey of 2,000 US adults for the National Frozen & Refrigerated Foods Association found 37% used AI for a grocery decision in the past six months, rising to 53% of Gen Z and 46% of Millennials. 56% said they would likely use AI to plan meals from their preferences and what they have on hand if it were free. Half named personal data use as a top concern.",
+   "relevance": "Planning meals from what's in the fridge is exactly Kora's meal feature, and more than half of adults say they'd use it. The survey also says 47% trust an AI pick more when it explains why, a cheap win for Kora's meal suggestions.",
+   "take": "Over half of America wants a free AI meal planner. Shocking, said nobody. The useful bit: show why a recipe was picked, and trust goes up.",
+   "runtu": "Tell me why it's suggesting tacos, like 'you have tortillas and it's a soccer night', and I'll listen.",
+   "zh": {
+    "published": "12月2日",
+    "title": "37% 的美国成年人半年内用 AI 做过买菜决定，56% 愿意用免费的 AI 膳食计划",
+    "summary": "Morning Consult 为美国冷冻冷藏食品协会调查了 2000 名美国成年人，发现 37% 在过去六个月用 AI 做过买菜相关决定，Z 世代为 53%，千禧一代为 46%。56% 表示，如果免费，他们可能会用 AI 根据偏好和家里现有食材规划膳食。一半的人把个人数据使用列为最大顾虑。",
+    "relevance": "根据冰箱里有什么来排菜，正是 Kora 的膳食功能，而一半以上的成年人说愿意用。调查还显示 47% 的人在 AI 解释推荐理由时更信任它，这对 Kora 的菜谱推荐是个低成本的加分项。",
+    "take": "一半多美国人想要免费的 AI 膳食计划，谁会意外呢。有用的是这一条：说明为什么推这道菜，信任就上去了。",
+    "runtu": "告诉我为什么推荐墨西哥卷饼，比如“家里有饼皮，今晚又有足球课”，我就听。"
+   },
+   "id": "2026-12-10-07"
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 8,
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "The Filing Fool (Instacart Form 425)",
+   "url": "https://www.thefilingfool.com/filing/0001193125-26-492022",
+   "published": "Dec 9",
+   "title": "Instacart tells shoppers the DoorDash deal may not close until late 2027 or the first half of 2028",
+   "summary": "In a Dec 9 filing summarized by The Filing Fool, Instacart told its shoppers the DoorDash acquisition is not expected to close until late 2027 or the first half of 2028. Until then the two companies operate independently, and the Dasher and Shopper apps stay separate for at least a year after closing. Closing still needs stockholder and regulatory approvals, including Canada's Competition Act review.",
+   "relevance": "Instacart is Kora's grocery checkout. A closing date as late as 2028 means Kora's current Instacart integration stays as it is for well over a year, with time to line up a second grocery route.",
+   "take": "The wedding is set for 2028, maybe. Kora gets a long engagement to find a backup grocery partner.",
+   "runtu": "Good. I don't want my grocery app changing in the middle of the school year.",
+   "zh": {
+    "published": "12月9日",
+    "title": "Instacart 告诉配送员：DoorDash 收购可能要到 2027 年底或 2028 年上半年才完成",
+    "summary": "据 The Filing Fool 对 12 月 9 日文件的摘要，Instacart 告诉配送员，DoorDash 收购预计要到 2027 年底或 2028 年上半年才能完成。在此之前两家独立运营，交割后 Dasher 和 Shopper 应用至少一年保持分开。交割仍需股东和监管批准，包括加拿大《竞争法》审查。",
+    "relevance": "Instacart 是 Kora 的买菜结账渠道。交割可能晚到 2028 年，意味着 Kora 现有的 Instacart 接入在一年多时间里保持不变，也有时间准备第二条买菜通道。",
+    "take": "婚礼定在 2028 年，大概吧。Kora 有个很长的订婚期，可以去找个备胎买菜伙伴。",
+    "runtu": "挺好，我不想学期中间买菜应用突然变样。"
+   },
+   "id": "2026-12-10-08"
+  }
+ ]
+}
