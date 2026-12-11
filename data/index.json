@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-11",
+   "number": 47,
+   "headline": "Alexa wants to leave the kitchen, Meta starts charging for Muse, and Siri learns to run your calendar",
+   "brief": "Amazon's devices chief says Alexa shopping has tripled and pocket-sized Alexa gadgets arrive in 2027. Meta is adding paid tiers and planned merchant fees to its Muse agent, which now tops the iPhone charts in all 27 EU countries. Siri in iOS 27.3 can create and move calendar events by voice, Kroger opens a dinner hub, and Apolosign pitches a calendar with no required subscription.",
+   "generated_at": "Daily run",
+   "item_count": 6,
+   "zh": {
+    "headline": "Alexa 想走出厨房，Meta 开始给 Muse 收费，Siri 学会管日历",
+    "brief": "亚马逊设备负责人说 Alexa 购物翻了三倍，能揣进口袋的 Alexa 设备 2027 年开始推出。Meta 要给 Muse 代理加付费档，还计划收商户费用，而 Muse 已登顶欧盟 27 国 iPhone 免费榜。iOS 27.3 里的 Siri 能用语音新建和改动日历事件，Kroger 上线晚餐专区，Apolosign 主打“无需订阅”的日历屏。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-10",
    "number": 46,
    "headline": "OpenAI's Dots learns to make phone calls, Gemini remembers the family dog, and Nori puts its hub on sale",

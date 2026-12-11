@@ -1,0 +1,173 @@
+{
+ "issue": {
+  "id": "2026-12-11",
+  "number": 47,
+  "headline": "Alexa wants to leave the kitchen, Meta starts charging for Muse, and Siri learns to run your calendar",
+  "brief": "Amazon's devices chief says Alexa shopping has tripled and pocket-sized Alexa gadgets arrive in 2027. Meta is adding paid tiers and planned merchant fees to its Muse agent, which now tops the iPhone charts in all 27 EU countries. Siri in iOS 27.3 can create and move calendar events by voice, Kroger opens a dinner hub, and Apolosign pitches a calendar with no required subscription.",
+  "generated_at": "Daily run",
+  "item_count": 6,
+  "zh": {
+   "headline": "Alexa 想走出厨房，Meta 开始给 Muse 收费，Siri 学会管日历",
+   "brief": "亚马逊设备负责人说 Alexa 购物翻了三倍，能揣进口袋的 Alexa 设备 2027 年开始推出。Meta 要给 Muse 代理加付费档，还计划收商户费用，而 Muse 已登顶欧盟 27 国 iPhone 免费榜。iOS 27.3 里的 Siri 能用语音新建和改动日历事件，Kroger 上线晚餐专区，Apolosign 主打“无需订阅”的日历屏。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-11",
+   "rank": 1,
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "PYMNTS (citing Bloomberg)",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-plans-mobile-devices-for-alexa-agent-starting-in-2027/",
+   "published": "Dec 10",
+   "title": "Amazon's Panos Panay says Alexa shopping has tripled, and pocket Alexa devices start in 2027",
+   "summary": "On Bloomberg's Power On podcast, Amazon devices chief Panos Panay said people now talk to Alexa two to three times more than before, and shopping through Alexa has tripled with higher order values. Amazon is testing several pocket-sized devices that start rolling out in 2027, would not confirm a phone, and is still considering glasses. A mobile Alexa would need deeper access to things like email and would become more proactive over three years.",
+   "relevance": "Alexa+ on the Echo Show is Kora's biggest big-tech rival, and Amazon is now claiming real usage and shopping growth. If Alexa follows parents out of the house, Kora's app has to carry the family brain on the go, not just the kitchen screen.",
+   "take": "Amazon says shopping through Alexa tripled, and the first thing it wants to do with that is put Alexa in your pocket and read your email. Ambition: unlimited. Kora's edge is being the one screen that is calm about it.",
+   "runtu": "A pocket Alexa that reads my email sounds like one more thing to charge and one more thing watching. This week I just need the soccer time on the fridge screen and on my phone, and nothing extra.",
+   "deep_analysis": {
+    "what": "Amazon's devices chief says Alexa engagement is up two to three times and Alexa shopping has tripled with bigger orders, based on his own claims. Amazon will start shipping mobile Alexa devices in 2027, is testing several pocket form factors, has not confirmed a phone and has not ruled out glasses. He framed home Alexa+ as quick actions for many household members, and mobile Alexa as more personal and more proactive, with access to email.",
+    "impact": "The home display is turning into one surface of a wider assistant that follows each person. That raises the bar for Kora: families will expect the calendar, lists and reminders to travel with them and act on their own. It also opens a privacy gap Kora can stand in, since Amazon openly says the mobile version needs deeper access to personal data.",
+    "next": [
+     "Make sure the Kora phone app covers the core jobs (calendar, lists, meal plan) as well as the counter screen does",
+     "Track Alexa+ shopping claims against Kora's Instacart flow: where do families actually finish a grocery order?",
+     "Write a clear, short privacy line for Kora that contrasts with assistants that ask to read your inbox"
+    ]
+   },
+   "zh": {
+    "published": "12月10日",
+    "title": "亚马逊 Panos Panay 称 Alexa 购物翻了三倍，口袋版 Alexa 设备 2027 年起推出",
+    "summary": "亚马逊设备负责人 Panos Panay 在彭博的 Power On 播客上说，大家和 Alexa 说话的次数比以前多了两到三倍，通过 Alexa 的购物翻了三倍，客单价也更高。亚马逊正在测试几款能揣进口袋的设备，2027 年开始推出；他没有确认会做手机，眼镜也还在考虑。移动版 Alexa 需要更深地读取邮件等个人信息，未来三年会变得更主动。",
+    "relevance": "Echo Show 上的 Alexa+ 是 Kora 在大厂里最大的对手，现在亚马逊拿出了使用量和购物增长的说法。如果 Alexa 跟着家长出门，Kora 的手机应用就得在外面也撑起全家的事，而不只是厨房那块屏。",
+    "take": "购物翻三倍之后，亚马逊的第一个念头是把 Alexa 塞进你口袋，顺便读你的邮件。野心：无上限。Kora 的机会就是做那块不添乱的屏。",
+    "runtu": "一个读我邮件的口袋 Alexa，听着就是又多一个要充电、又多一个盯着我的东西。这周我只想让冰箱屏和手机上都显示足球课几点，别的不用。",
+    "deep_analysis": {
+     "what": "亚马逊设备负责人称 Alexa 使用量涨了两到三倍，Alexa 购物翻三倍且客单价更高，这些是他本人的说法。亚马逊 2027 年开始推出移动版 Alexa 设备，正在测试多种口袋形态，没确认手机，也没排除眼镜。他把家里的 Alexa+ 定位为给全家人的快速操作，而移动版更个人、更主动，会读取邮件。",
+     "impact": "家里的屏幕正变成一个跟着每个人走的助手的其中一面。这抬高了 Kora 的门槛：家庭会希望日历、清单和提醒能跟着人走，还能自己办事。同时也留出一个隐私空当，亚马逊明说移动版需要更深的个人数据权限，Kora 可以站在另一边。",
+     "next": [
+      "确保 Kora 手机应用在日历、清单、膳食计划这些核心功能上和台面屏一样好用",
+      "对比 Alexa+ 的购物说法和 Kora 的 Instacart 流程：家庭到底在哪里完成买菜下单？",
+      "为 Kora 写一句简短清楚的隐私承诺，和要读你收件箱的助手形成对比"
+     ]
+    }
+   },
+   "id": "2026-12-11-01"
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 2,
+   "topic": "agents",
+   "priority": "high",
+   "source": "Semafor",
+   "url": "https://semafor.com/article/12/10/2026/meta-looks-to-small-businesses-at-it-plans-monetization-of-ai-agent-muse",
+   "published": "Dec 10",
+   "title": "Meta pushes Muse to small businesses, adds paid tiers, and plans merchant fees",
+   "summary": "Meta wants small businesses to use its Muse agent to help run their operations, and added seven more workplace tools such as Adobe and HubSpot. Basic access stays free, while paid tiers inside Meta One will offer more usage and up to 20 seats. Meta is planning merchant fees and has not ruled out ads in chat.",
+   "relevance": "Muse is the free agent Kora Plus is measured against. Once Meta charges merchants, the businesses Kora Plus calls may soon have their own Muse on the other end, and Muse's 'free' answers for families may start to carry paid placement.",
+   "take": "Free for you, fees for the shop, and ads 'not ruled out.' Classic Meta, now with an agent. Kora should say plainly who it works for.",
+   "runtu": "If the restaurant pays Meta, I want to know whose side the bot is on when it books my table. Tell me that and I'll pick the one that's on mine.",
+   "zh": {
+    "published": "12月10日",
+    "title": "Meta 把 Muse 推给小商家，加付费档，还计划收商户费用",
+    "summary": "Meta 希望小商家用 Muse 代理来打理生意，新接入了 Adobe、HubSpot 等七款办公工具。基础功能继续免费，付费档会并入 Meta One，提供更多用量和最多 20 个席位。Meta 正在规划商户费用，也没有排除在聊天里放广告。",
+    "relevance": "Muse 是 Kora Plus 被拿来比较的免费代理。Meta 一旦向商户收费，Kora Plus 打电话的那些商家，电话另一头可能也是 Muse；而 Muse 给家庭的“免费”推荐，也可能开始夹带付费位置。",
+    "take": "用户免费，商家交钱，广告“不排除”。经典 Meta，只是这回换成了代理。Kora 最好直说自己替谁干活。",
+    "runtu": "餐厅要是给 Meta 交了钱，我得知道替我订位的机器人到底站哪边。说清楚了，我就选站我这边的。"
+   },
+   "id": "2026-12-11-02"
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 3,
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/08/ios-27-3-gives-apples-calendar-app-convenient-new-advantage/",
+   "published": "Dec 8",
+   "title": "In iOS 27.3, Siri can create, move and delete calendar events and find when everyone is free",
+   "summary": "Apple says Siri in iOS 27.3 can create, update or delete Calendar events and check when you and other people are all free. It can also change an event's time, place, invitees and alerts, and propose a new time for an invite. iOS 27.3 is in beta and 'launching soon,' and Apple says third-party apps get similar Siri powers in 2027.",
+   "relevance": "Voice control of the family calendar is a core Kora job ('Hey Kora'). Every iPhone parent is about to get it from Siri for Apple Calendar, so Kora's voice needs to be faster and more family-aware than Siri, and ready to plug in when Apple opens this to other apps in 2027.",
+   "take": "Siri can finally move a dentist appointment by voice. Only took a decade. The bar for 'Hey Kora' just went up, so it better handle 'swap pickup with my partner' too.",
+   "runtu": "Moving one event by voice is nice. What I need is something that knows changing pickup also changes who drives, and tells the other parent.",
+   "zh": {
+    "published": "12月8日",
+    "title": "iOS 27.3 里的 Siri 能新建、改动和删除日历事件，还能查大家什么时候都有空",
+    "summary": "苹果称 iOS 27.3 的 Siri 可以新建、修改或删除日历事件，查你和其他人什么时候都有空。它还能改事件的时间、地点、受邀人和提醒，并给邀请提议新时间。iOS 27.3 正在测试，“即将推出”；苹果说第三方应用 2027 年也会获得类似的 Siri 能力。",
+    "relevance": "用语音管家庭日历正是 Kora 的核心功能之一（“Hey Kora”）。所有用 iPhone 的家长马上就能用 Siri 管苹果日历了，所以 Kora 的语音要比 Siri 更快、更懂家庭，并且在 2027 年苹果开放给其他应用时能接得上。",
+    "take": "Siri 终于能用嘴改牙医预约了，只花了十年。“Hey Kora”的门槛跟着涨了，最好连“这周接孩子换我另一半去”也能听懂。",
+    "runtu": "用语音改一个事件挺好。我需要的是它知道改了接孩子时间，谁开车也跟着变，还会告诉另一位家长。"
+   },
+   "id": "2026-12-11-03"
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 4,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "PR Newswire via StockTitan",
+   "url": "https://www.stocktitan.net/news/KR/between-holiday-celebrations-kroger-helps-answer-what-s-for-d45bsm799wj7.html",
+   "published": "Dec 9",
+   "title": "Kroger adds a Meals Hub tab with $20 dinner bundles and one-click recipe carts",
+   "summary": "Kroger added Meals Hub, a new tab in its apps including Fred Meyer, Ralphs and Fry's. It sorts dinners by how much prep time you have, offers complete meal bundles under $20 and mains and sides from $5, and lets shoppers add a recipe's ingredients to the cart in one click. Kroger also sells through DoorDash, Instacart and Uber Eats.",
+   "relevance": "Grocers are building their own 'what's for dinner' screens with one-click carts, the same job Kora's meal planner does before sending a list to Instacart. Kora's plan has to be easier than opening the grocer's app.",
+   "take": "Kroger's answer to 'what's for dinner' is 'whatever's in our $20 bundle.' Honest, at least. Kora wins if its plan starts from what the family likes, not what's on promo.",
+   "runtu": "A $20 pasta night on a Tuesday is a real win at my house. Just let me see it next to the week's schedule so I know which night it fits.",
+   "zh": {
+    "published": "12月9日",
+    "title": "Kroger 新增“膳食中心”标签页，20 美元晚餐套餐，菜谱一键加购",
+    "summary": "Kroger 在旗下应用（包括 Fred Meyer、Ralphs 和 Fry's）新增 Meals Hub 标签页。它按晚上有多少准备时间给晚饭分类，提供 20 美元以下的整餐套餐、5 美元起的主菜和配菜，菜谱食材可以一键加进购物车。Kroger 也在 DoorDash、Instacart 和 Uber Eats 上销售。",
+    "relevance": "超市正在自己做“今晚吃什么”页面加一键购物车，这和 Kora 的膳食计划把清单发到 Instacart 是同一件事。Kora 的计划必须比打开超市应用更省事。",
+    "take": "Kroger 对“今晚吃什么”的回答是：“吃我们 20 美元的套餐。”至少很诚实。Kora 要赢，就得从全家爱吃什么出发，而不是从促销出发。",
+    "runtu": "周二晚上来个 20 美元的意面套餐，在我家算大胜利。只要让我把它和这周的日程放一起看，知道哪天晚上合适。"
+   },
+   "id": "2026-12-11-04"
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 5,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/meta-muse-top-iphone-app-eu/",
+   "published": "Dec 10",
+   "title": "Meta's Muse becomes the top free iPhone app in all 27 EU countries within days of launch",
+   "summary": "Muse launched across the EU on Dec 7 on iOS, Android and the web, for users 18 and older. By Dec 9 it was No. 1 in 26 of 27 countries, and by Dec 10 it held the top free spot in every EU App Store. The EU launch requires user consent before sensitive actions like purchases or sending email.",
+   "relevance": "Families on both sides of the Atlantic are now trying a free general agent at scale. Kora's pitch has to explain what a family-specific helper does that a chart-topping free agent does not.",
+   "take": "Number one in 27 countries in three days. Meta's distribution is the product. Kora can't outrun that, so it has to out-focus it.",
+   "runtu": "Lots of people downloading it doesn't mean it knows when my kid's recital is. Show me it remembers that and I'll care.",
+   "zh": {
+    "published": "12月10日",
+    "title": "Meta 的 Muse 上线几天就登顶欧盟 27 国 iPhone 免费榜",
+    "summary": "Muse 于 12 月 7 日在欧盟同时上线 iOS、安卓和网页版，仅限 18 岁以上用户。到 12 月 9 日，它在 27 国中的 26 国排名第一；12 月 10 日拿下全部欧盟 App Store 免费榜首位。欧盟版在购物、发邮件等敏感操作前必须先征得用户同意。",
+    "relevance": "大西洋两岸的家庭都在大规模试用一个免费的通用代理。Kora 得讲清楚，一个专为家庭做的助手能做到哪些登顶免费榜的代理做不到的事。",
+    "take": "三天拿下 27 国榜首。Meta 的分发能力本身就是产品。Kora 跑不过它，只能比它更专注。",
+    "runtu": "下载的人多，不代表它知道我家孩子哪天汇报演出。它要是记得住，我才会在乎。"
+   },
+   "id": "2026-12-11-05"
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 6,
+   "topic": "competitors",
+   "priority": "fyi",
+   "source": "Apolosign press release",
+   "url": "https://lifestyle.middletownlifemagazine.com/story/886374/apolosign-rolls-out-christmas-themed-digital-calendar-update-and-kicks-off-holiday-sale-savings-up-to-50-on-selected-family-tech-gifts/",
+   "published": "Dec 10",
+   "title": "Apolosign adds a Christmas theme and greeting-card notes to its calendar, with up to 50% off through Dec 31",
+   "summary": "Apolosign's calendar update V2.1.1.15 adds a limited Christmas theme and Stickies that open like a sealed greeting card, which family members can send from the phone app. Its Digital Calendar covers shared schedules, chores, rewards and meal plans, and the company says core family features need no recurring subscription. Selected products are up to 50% off through Dec 31.",
+   "relevance": "Low-cost rivals keep leading with 'no subscription,' which puts pressure on Kora Plus pricing during the holidays. Small seasonal touches like card-style notes are cheap ways to make a family screen feel alive.",
+   "take": "Falling snow, a reindeer sleigh and 'no subscription' in bold. Apolosign is selling vibes and a missing invoice. Kora should match the vibes and explain the invoice.",
+   "runtu": "A note that opens like a card would make my kids actually walk over to the screen. That's worth copying before the holidays are over.",
+   "zh": {
+    "published": "12月10日",
+    "title": "Apolosign 给日历屏加上圣诞主题和贺卡式便签，12 月 31 日前最高五折",
+    "summary": "Apolosign 的日历更新 V2.1.1.15 加入限时圣诞主题，便签可以像封好的贺卡一样点开，家人能从手机应用远程发送。它的数字日历包括共享日程、家务、奖励和膳食计划，公司称核心家庭功能不需要持续订阅。部分产品到 12 月 31 日最高五折。",
+    "relevance": "低价对手一直拿“免订阅”打头阵，节日期间给 Kora Plus 的定价带来压力。贺卡式便签这种季节小心思，成本不高，却能让家庭屏显得有生气。",
+    "take": "飘雪、驯鹿雪橇，再加加粗的“免订阅”。Apolosign 卖的是氛围和一张不存在的账单。Kora 氛围要跟上，账单要讲清楚。",
+    "runtu": "像贺卡一样点开的便签，能让我家孩子主动走到屏幕前。趁节日还没过，值得学一下。"
+   },
+   "id": "2026-12-11-06"
+  }
+ ]
+}
