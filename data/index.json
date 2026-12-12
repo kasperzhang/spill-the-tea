@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-12",
+   "number": 48,
+   "headline": "Meta locks rival agents out of WhatsApp, and Apple lets ChatGPT onto its kitchen screen",
+   "brief": "Meta cuts the $10 billion Instinct agent off WhatsApp in most markets on Monday while its own Muse stays put. Apple's HomeView 27.3 opens its screen to ChatGPT, Claude and Gemini apps. Instacart says DashPass and Instacart+ will merge after the DoorDash deal, FreshDirect joins Instacart, and Hue doorbells land in Apple Home.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "Meta 把对手代理锁在 WhatsApp 门外，苹果让 ChatGPT 登上厨房屏",
+    "brief": "Meta 周一起在多数市场把估值 100 亿美元的 Instinct 踢出 WhatsApp，自家 Muse 原地不动。苹果 HomeView 27.3 向 ChatGPT、Claude 和 Gemini 应用开放屏幕。Instacart 说 DoorDash 交易完成后 DashPass 和 Instacart+ 将合并，FreshDirect 入驻 Instacart，Hue 门铃接入 Apple 家庭。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-11",
    "number": 47,
    "headline": "Alexa wants to leave the kitchen, Meta starts charging for Muse, and Siri learns to run your calendar",

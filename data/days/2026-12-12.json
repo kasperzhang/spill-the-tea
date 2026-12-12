@@ -1,0 +1,150 @@
+{
+ "issue": {
+  "id": "2026-12-12",
+  "number": 48,
+  "headline": "Meta locks rival agents out of WhatsApp, and Apple lets ChatGPT onto its kitchen screen",
+  "brief": "Meta cuts the $10 billion Instinct agent off WhatsApp in most markets on Monday while its own Muse stays put. Apple's HomeView 27.3 opens its screen to ChatGPT, Claude and Gemini apps. Instacart says DashPass and Instacart+ will merge after the DoorDash deal, FreshDirect joins Instacart, and Hue doorbells land in Apple Home.",
+  "generated_at": "Daily run",
+  "item_count": 5,
+  "zh": {
+   "headline": "Meta 把对手代理锁在 WhatsApp 门外，苹果让 ChatGPT 登上厨房屏",
+   "brief": "Meta 周一起在多数市场把估值 100 亿美元的 Instinct 踢出 WhatsApp，自家 Muse 原地不动。苹果 HomeView 27.3 向 ChatGPT、Claude 和 Gemini 应用开放屏幕。Instacart 说 DoorDash 交易完成后 DashPass 和 Instacart+ 将合并，FreshDirect 入驻 Instacart，Hue 门铃接入 Apple 家庭。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "topic": "agents",
+   "priority": "high",
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
+   "published": "Dec 11",
+   "title": "Meta cuts Instinct off WhatsApp in most markets on Dec 14, while its own Muse agent stays",
+   "summary": "Meta is removing Instinct, a $10 billion AI agent that books and runs errands by text or call, from WhatsApp in most markets on Monday, Dec 14. Meta says general-purpose AI assistants are not allowed on the WhatsApp Business API; Europe, Brazil and Turkey are exempt where regulators stepped in. Instinct is moving users to its new Android app, early iOS access, RCS, Telegram and Signal.",
+   "relevance": "Kora's agent features depend on channels we do not own, and this shows a platform can switch one off in 30 days. It argues for keeping the family relationship on the Kora display and app, with messaging apps as extras.",
+   "take": "Meta built a house, invited guests, then changed the locks once it moved its own Muse into the guest room. Lesson for Kora: never let someone else own the front door.",
+   "runtu": "My family never cared which chat app the helper lived in. We care that the dentist booking still happens on Monday, so whatever moves, keep the reminders working.",
+   "deep_analysis": {
+    "what": "Meta's rule against general-purpose AI assistants on the WhatsApp Business API has applied since Jan 15. Enforcement now reaches Instinct, which raised $1 billion at a $10 billion valuation in September and says it has millions of users. Twin, another agent startup, was given 30 days to shut down on WhatsApp in most of the world. Meta's own Muse is built into WhatsApp and is not affected; Sensor Tower estimates it at 35 million downloads and 6.9 million daily users. The UK's CMA opened an abuse-of-dominance investigation on Dec 9, and the European Commission ordered Meta in June to restore rival access in the EU.",
+    "impact": "Messaging apps are becoming walled gardens for AI agents. The big platforms (Meta, and Apple with its Messages for Business approvals) decide which agents reach users, and they now have their own agents to protect. Startups that grew inside someone else's chat app have to rebuild distribution fast. For a family product, losing a channel means lost reminders and broken habits, not just lost growth.",
+    "next": [
+     "Track whether the CMA imposes interim measures that restore UK access before the Dec 14 cutoff takes effect.",
+     "Audit every Kora feature that relies on a third-party messaging channel and make sure each has an in-app or SMS fallback.",
+     "Use 'your family's assistant lives on your own screen' as a trust message in marketing while agent startups scramble."
+    ]
+   },
+   "zh": {
+    "published": "12月11日",
+    "title": "Meta 12 月 14 日起在多数市场把 Instinct 踢出 WhatsApp，自家 Muse 照常留下",
+    "summary": "估值 100 亿美元的 AI 代理 Instinct 能通过短信或电话帮人订位、跑腿。Meta 将于 12 月 14 日周一起在多数市场把它移出 WhatsApp，理由是通用 AI 助手不得使用 WhatsApp Business API；欧洲、巴西和土耳其因监管介入暂不受影响。Instinct 正把用户迁到新出的安卓应用、iOS 抢先体验、RCS、Telegram 和 Signal。",
+    "relevance": "Kora 的代理功能也依赖不属于我们的渠道，这件事说明平台 30 天就能关门。家庭关系应该留在 Kora 屏和 App 上，聊天软件只当附加入口。",
+    "take": "Meta 盖好房子请客进门，等自家 Muse 住进客房就换了锁。给 Kora 的提醒：大门钥匙别交给别人。",
+    "runtu": "我们家从来不在乎小助手住在哪个聊天软件里，只在乎周一的牙医预约别黄。渠道怎么换都行，提醒得照常响。",
+    "deep_analysis": {
+     "what": "Meta 禁止通用 AI 助手使用 WhatsApp Business API 的规定从 1 月 15 日起生效，现在执行到了 Instinct 头上。Instinct 9 月以 100 亿美元估值融资 10 亿美元，自称有数百万用户。另一家代理公司 Twin 也被要求 30 天内在全球多数地区停止 WhatsApp 服务。Meta 自家的 Muse 内置在 WhatsApp 里，不受影响；据 Sensor Tower 估计，Muse 下载量已达 3500 万，日活 690 万。英国 CMA 12 月 9 日立案调查 Meta 是否滥用支配地位，欧盟委员会 6 月已要求 Meta 在欧盟恢复对手的接入。",
+     "impact": "聊天软件正在变成 AI 代理的围墙花园。大平台（Meta，以及审批 Messages for Business 的苹果）决定哪些代理能接触用户，而它们现在都有自家代理要护着。在别人聊天软件里长大的创业公司必须快速重建渠道。对家庭产品来说，丢掉一个渠道不只是增长受损，还意味着提醒断了、习惯散了。",
+     "next": [
+      "关注 CMA 是否在 12 月 14 日前出台临时措施，恢复英国的接入。",
+      "梳理 Kora 所有依赖第三方聊天渠道的功能，确保每个都有 App 内或短信兜底。",
+      "趁代理创业公司手忙脚乱，在营销里讲清楚“家里的助手住在自己的屏上”。"
+     ]
+    }
+   },
+   "date": "2026-12-12",
+   "rank": 1,
+   "id": "2026-12-12-01"
+  },
+  {
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/apple-homeview-27-3-chatgpt-claude-gemini-apps",
+   "published": "Dec 11",
+   "title": "Apple's HomeView 27.3 lets ChatGPT, Claude and Gemini run on its $299 kitchen screen",
+   "summary": "Apple released HomeView software 27.3 on Thursday, its first feature update since the smart display shipped. Voice chat apps on a paired iPhone running iOS 27.3, reportedly including ChatGPT, Claude and Gemini, now show up on the screen as separate apps beside Siri. The update also adds age-based Siri limits for kids in Family Sharing, multi-device Siri commands and a Soundscapes app.",
+   "relevance": "HomeView now offers families a choice of AI assistant on the counter, which raises the bar for what a $299 kitchen screen can do. Kora's edge has to be family workflows like calendar, meals and chores, not just a smart chatbot.",
+   "take": "Apple's answer to 'is Siri smart enough?' is to let the competition sit next to it. Humble, for Apple. Kora should sell the family plan, not the brain.",
+   "runtu": "Honestly, my kids will ask whichever app answers fastest. What I need from a kitchen screen is who has practice tonight and what's for dinner.",
+   "zh": {
+    "published": "12月11日",
+    "title": "苹果 HomeView 27.3 让 ChatGPT、Claude 和 Gemini 登上 299 美元的厨房屏",
+    "summary": "苹果周四发布 HomeView 27.3，这是这款智能屏上市后的第一次功能更新。配对 iPhone 升级到 iOS 27.3 后，手机里的语音对话应用（据报道包括 ChatGPT、Claude 和 Gemini）会作为独立应用出现在屏幕上，与 Siri 并列。更新还加入了按孩子年龄调整的 Siri 内容限制、一句话控制多个设备，以及 Soundscapes 环境音应用。",
+    "relevance": "HomeView 现在让家庭在台面上自选 AI 助手，299 美元厨房屏的门槛又抬高了。Kora 的优势要落在日历、膳食和家务这些家庭流程上，而不只是一个聪明的聊天机器人。",
+    "take": "“Siri 够不够聪明？”苹果的回答是：让对手坐到它旁边。对苹果来说，算谦虚了。Kora 该卖的是全家的安排，不是脑子。",
+    "runtu": "说实话，孩子们会问哪个应用答得最快就用哪个。我要厨房屏告诉我的，是今晚谁有训练、晚饭吃什么。"
+   },
+   "date": "2026-12-12",
+   "rank": 2,
+   "id": "2026-12-12-02"
+  },
+  {
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "Retail Brew",
+   "url": "https://www.retailbrew.com/stories/what-instacart-wants-retailers-to-know-ahead-of-proposed-doordash-acquisition",
+   "published": "Dec 9",
+   "title": "Instacart says retailers back the DoorDash deal, and DashPass and Instacart+ will become one membership",
+   "summary": "Instacart's chief commercial officer Ryan Hamburger says more than a dozen retail partners gave 'overwhelmingly positive' feedback on the roughly $17 billion DoorDash deal. The two companies will keep separate tech stacks, so retailers won't have to switch platforms, but will share logistics. DoorDash expects DashPass and Instacart+ to merge into one membership after closing, expected late 2027 or the first half of 2028.",
+   "relevance": "Kora's meal planning sends orders to Instacart, so a merged membership could change what our families pay and which perks they get. Separate tech stacks suggest our Instacart integration should keep working through the transition.",
+   "take": "'Separate tech stacks' is merger-speak for 'nothing changes until it does.' Kora gets about 18 months of calm. Use it to avoid depending on one cart.",
+   "runtu": "If two delivery memberships become one, that's one less bill for us. I just hope the price doesn't quietly go up on the way.",
+   "zh": {
+    "published": "12月9日",
+    "title": "Instacart 称零售商支持 DoorDash 收购，DashPass 和 Instacart+ 将合并成一个会员",
+    "summary": "Instacart 首席商务官 Ryan Hamburger 说，十多家零售合作伙伴对这笔约 170 亿美元的 DoorDash 交易反馈“极为正面”。两家公司会保留各自的技术系统，零售商不用换平台，但物流会共享。DoorDash 预计交易完成后 DashPass 和 Instacart+ 会合并为一个会员，交割预计在 2027 年底或 2028 年上半年。",
+    "relevance": "Kora 的膳食计划通过 Instacart 下单，会员合并可能改变我们用户的花费和权益。技术系统分开运行，说明过渡期内我们的 Instacart 对接应该能继续用。",
+    "take": "“技术系统保持独立”，翻译过来就是“一切照旧，直到不照旧”。Kora 还有大约 18 个月的平静期，用来别把鸡蛋放进一个购物车。",
+    "runtu": "两个外卖会员变一个，家里就少一笔账。只希望合并路上价格别悄悄涨了。"
+   },
+   "date": "2026-12-12",
+   "rank": 3,
+   "id": "2026-12-12-03"
+  },
+  {
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "Mass Market Retailers",
+   "url": "https://massmarketretailers.com/freshdirect-joins-instacart-marketplace",
+   "published": "Dec 9",
+   "title": "FreshDirect puts its full grocery range on Instacart in New York, with one-hour delivery and no markups",
+   "summary": "FreshDirect is now on Instacart across the greater New York City area, with same-day delivery in as little as an hour. Shoppers get its full range, from produce to prepared meals, with no product price markups, though delivery fees still apply. FreshDirect joins more than 2,200 retail banners on Instacart, which reaches nearly 100,000 stores in North America.",
+   "relevance": "Even online-first grocers are joining Instacart, which strengthens Instacart as the default checkout for Kora's meal-plan carts. More stores on one platform means more families can order a Kora meal plan from the store they already like.",
+   "take": "FreshDirect spent 25 years building its own delivery, then rented Instacart's storefront anyway. Gravity wins. Kora picked the right cart, for now.",
+   "runtu": "For New York families this just means one more store in the same app. Fewer apps on my phone is a win.",
+   "zh": {
+    "published": "12月9日",
+    "title": "FreshDirect 全品类登陆纽约 Instacart，一小时送达且不加价",
+    "summary": "FreshDirect 已在大纽约地区上线 Instacart，最快一小时当日送达。从生鲜到预制餐，全品类都能买，商品不加价，但配送费照收。FreshDirect 成为 Instacart 上 2200 多个零售品牌之一，Instacart 覆盖北美近 10 万家门店。",
+    "relevance": "连自建配送的线上超市都入驻 Instacart，Instacart 作为 Kora 膳食购物车默认结账渠道的地位更稳了。一个平台上的店越多，越多家庭能在自己常去的店下单 Kora 的膳食计划。",
+    "take": "FreshDirect 花了 25 年自建配送，最后还是租了 Instacart 的门面。引力赢了。Kora 选对了购物车，暂时。",
+    "runtu": "对纽约的家庭来说，就是同一个 App 里多了一家店。手机上少装一个应用，就是赚到。"
+   },
+   "date": "2026-12-12",
+   "rank": 4,
+   "id": "2026-12-12-04"
+  },
+  {
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "T3",
+   "url": "https://t3.com/home-living/smart-home/philips-hue-announces-its-biggest-update-in-months-bringing-two-major-improvements",
+   "published": "Dec 11",
+   "title": "Philips Hue 6.7.0 brings Hue cameras and doorbells into Apple Home",
+   "summary": "The Philips Hue app 6.7.0 lets Hue cameras and video doorbells show live video and activity alerts in Apple Home. Users can also apply a colour scene to a single light instead of a whole room. The update is out now on iOS and Android.",
+   "relevance": "Families increasingly expect to see the front door on whatever screen is nearest. A doorbell view is table stakes for kitchen displays that want to sit at the centre of the home.",
+   "take": "Hue now sells lights, cameras and doorbells, and hands the viewing to Apple. Kora's smart home tab stays behind a gate for now. Fine, but the door keeps ringing.",
+   "runtu": "Seeing who's at the door from the kitchen while I'm stirring the pot is genuinely useful. Lights that change one bulb at a time, less so.",
+   "zh": {
+    "published": "12月11日",
+    "title": "飞利浦 Hue 6.7.0 把 Hue 摄像头和门铃接入 Apple 家庭",
+    "summary": "飞利浦 Hue 应用 6.7.0 让 Hue 摄像头和可视门铃在 Apple 家庭里显示实时画面和动态提醒。用户还能把色彩场景只用在一盏灯上，而不是整个房间。更新已在 iOS 和安卓上线。",
+    "relevance": "家庭越来越希望在离自己最近的屏幕上看到门口。想当家庭中心的厨房屏，门铃画面已经是基本功。",
+    "take": "Hue 现在卖灯、卖摄像头、卖门铃，看画面的活儿交给苹果。Kora 的智能家居入口暂时还锁着，可以，但门铃一直在响。",
+    "runtu": "一边搅锅一边在厨房看清门口是谁，这个真有用。一次只换一个灯泡的颜色，就没那么要紧了。"
+   },
+   "date": "2026-12-12",
+   "rank": 5,
+   "id": "2026-12-12-05"
+  }
+ ]
+}
