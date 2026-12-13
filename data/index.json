@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-13",
+   "number": 49,
+   "headline": "Instinct packs for Signal before WhatsApp shuts the door, Skylight runs a last-minute sale, and 11,000 smart homes sit exposed",
+   "brief": "Meta's WhatsApp ban on general-purpose AI assistants starts Monday, so Instinct is moving users to texts, calls, RCS, Signal, Telegram and its own apps. Skylight takes up to $100 off calendars through Dec 20. Gemini for Home early access reaches six more countries on Dec 15, and a Home Assistant flaw leaves more than 11,000 Dutch homes needing a patch.",
+   "generated_at": "Daily run",
+   "item_count": 4,
+   "zh": {
+    "headline": "WhatsApp 关门前 Instinct 搬家去 Signal，Skylight 赶年末促销，1.1 万户智能家居门户大开",
+    "brief": "Meta 周一起禁止通用 AI 助手使用 WhatsApp 商业接口，Instinct 正把用户迁到电话、短信、RCS、Signal、Telegram 和自家 App。Skylight 日历降价最高 100 美元，到 12 月 20 日截止。Gemini for Home 抢先体验 12 月 15 日扩展到六个新国家；Home Assistant 漏洞让荷兰超过 1.1 万户家庭急需打补丁。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-12",
    "number": 48,
    "headline": "Meta locks rival agents out of WhatsApp, and Apple lets ChatGPT onto its kitchen screen",

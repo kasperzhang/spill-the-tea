@@ -1,0 +1,127 @@
+{
+ "issue": {
+  "id": "2026-12-13",
+  "number": 49,
+  "headline": "Instinct packs for Signal before WhatsApp shuts the door, Skylight runs a last-minute sale, and 11,000 smart homes sit exposed",
+  "brief": "Meta's WhatsApp ban on general-purpose AI assistants starts Monday, so Instinct is moving users to texts, calls, RCS, Signal, Telegram and its own apps. Skylight takes up to $100 off calendars through Dec 20. Gemini for Home early access reaches six more countries on Dec 15, and a Home Assistant flaw leaves more than 11,000 Dutch homes needing a patch.",
+  "generated_at": "Daily run",
+  "item_count": 4,
+  "zh": {
+   "headline": "WhatsApp 关门前 Instinct 搬家去 Signal，Skylight 赶年末促销，1.1 万户智能家居门户大开",
+   "brief": "Meta 周一起禁止通用 AI 助手使用 WhatsApp 商业接口，Instinct 正把用户迁到电话、短信、RCS、Signal、Telegram 和自家 App。Skylight 日历降价最高 100 美元，到 12 月 20 日截止。Gemini for Home 抢先体验 12 月 15 日扩展到六个新国家；Home Assistant 漏洞让荷兰超过 1.1 万户家庭急需打补丁。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-13-01",
+   "date": "2026-12-13",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "Bay Area Brief",
+   "url": "https://thebayareabrief.com/articles/meta-whatsapp-business-api-bans-general-purpose-ai-assistants-dec-14-2026-instinct-muse-europe-brazil-turkey-exempt",
+   "published": "Dec 12",
+   "title": "Meta's WhatsApp ban on AI assistants starts Monday, and Instinct moves users to calls, texts, RCS, Signal and Telegram",
+   "summary": "From Dec 14, Meta blocks general-purpose AI assistants from the WhatsApp Business API everywhere except Europe, Brazil and Turkey. Instinct says users can reach its agent by phone call, text, RCS, Signal or Telegram, and ongoing tasks will move to the channel each user picks. Meta's own Muse agent is not affected, and the UK's competition regulator is looking at whether Meta is abusing its market power.",
+   "relevance": "Any family feature that lives inside someone else's chat app can be switched off with a weekend's notice. Kora's own screen and app are the channels nobody else can close, which is worth saying out loud in marketing.",
+   "take": "Meta built a house, invited the neighbours over, then changed the locks once its own kid moved in. Moral for Kora: rent nothing you can't afford to lose by Monday.",
+   "runtu": "Before you cheer, check where your family's reminders actually live. If the dentist booking is sitting in a WhatsApp chat, move it today.",
+   "deep_analysis": {
+    "what": "Meta's rule says general-purpose AI assistants may not use the WhatsApp Business API. It takes effect Dec 14 in the US and most markets, with Europe, Brazil and Turkey exempt. Instinct is the first named casualty and has spread to phone, text, RCS, Signal, Telegram, an Android app and an early iPhone test app. A second agent company backed by Betaworks and Mozilla Ventures has been told to leave too. Meta's Muse stays on WhatsApp and Instagram.",
+    "impact": "Messaging apps were the easy front door for consumer agents, and that door now belongs to a competitor with its own agent. Startups are falling back to channels they control or that are open standards, like texts and RCS. For families, an agent that vanishes from a chat thread can take pending bookings and reminders with it. Hardware and first-party apps look safer, which helps a product like Kora that owns its screen and app.",
+    "next": [
+     "Watch whether the UK regulator, or the EU's existing probe, forces Meta to reopen WhatsApp to rival agents.",
+     "Check every Kora feature that depends on a third-party messaging channel, and make sure each one has a fallback we control.",
+     "Test SMS or RCS as a channel for Kora reminders and confirmations, since startups are treating them as the neutral option."
+    ]
+   },
+   "zh": {
+    "published": "12月12日",
+    "title": "Meta 周一起禁止 AI 助手用 WhatsApp，Instinct 把用户迁到电话、短信、RCS、Signal 和 Telegram",
+    "summary": "12 月 14 日起，Meta 禁止通用 AI 助手使用 WhatsApp 商业接口，欧洲、巴西和土耳其除外。Instinct 表示，用户可以通过电话、短信、RCS、Signal 或 Telegram 继续使用它的代理，进行中的任务会转到用户选定的渠道。Meta 自家的 Muse 不受影响，英国竞争监管机构正在调查 Meta 是否滥用市场地位。",
+    "relevance": "寄居在别人聊天软件里的家庭功能，人家一个周末就能关掉。Kora 自己的屏幕和 App 是谁也关不掉的渠道，这一点值得在宣传里讲清楚。",
+    "take": "Meta 先盖房请邻居来住，等自家孩子搬进来就换锁。给 Kora 的教训：周一就可能被收回的地方，别租。",
+    "runtu": "先别急着看热闹，看看家里的提醒都存在哪儿。要是牙医预约还躺在 WhatsApp 聊天里，今天就挪出来。",
+    "deep_analysis": {
+     "what": "Meta 的新规是：通用 AI 助手不得使用 WhatsApp 商业接口。12 月 14 日起在美国和大多数市场生效，欧洲、巴西和土耳其豁免。Instinct 是第一个被点名的，已经转向电话、短信、RCS、Signal、Telegram、安卓 App 和 iPhone 测试版。另一家由 Betaworks 和 Mozilla Ventures 投资的代理公司也被要求撤出。Meta 的 Muse 继续留在 WhatsApp 和 Instagram。",
+     "impact": "聊天软件曾是消费级代理最方便的入口，现在这个入口属于一个自己也做代理的对手。创业公司只能退回自己能掌控的渠道，或短信、RCS 这类开放标准。对家庭来说，代理从聊天里消失，可能连带丢掉没办完的预约和提醒。自有硬件和自家 App 显得更稳，这对拥有自己屏幕和 App 的 Kora 是利好。",
+     "next": [
+      "关注英国监管机构或欧盟现有调查是否会迫使 Meta 对竞争对手的代理重新开放 WhatsApp。",
+      "排查 Kora 所有依赖第三方聊天渠道的功能，确保每个都有我们自己能掌控的备用方案。",
+      "试试用短信或 RCS 发送 Kora 的提醒和确认，创业公司正把它们当作中立渠道。"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-13-02",
+   "date": "2026-12-13",
+   "rank": 2,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Skylight",
+   "url": "https://myskylight.com/",
+   "published": "Dec 13",
+   "title": "Skylight's Last-Minute Holiday Sale takes up to $100 off calendars through Dec 20",
+   "summary": "Skylight is running a Last-Minute Holiday Sale with up to $100 off calendars and up to $20 off frames, ending Dec 20 at 11:59 PM PST. Its bundle of a Calendar Max and two Buddies is advertised at $190 off. To get an order by Christmas, Skylight says to choose standard shipping and order by 7 AM PT on Dec 18.",
+   "relevance": "Skylight is still discounting in the final week before Christmas, so Kora's holiday pricing faces a fresh comparison right now. A clear Christmas delivery cutoff is a simple tactic Kora could copy on its own store.",
+   "take": "Black Friday, Cyber Monday, and now Last-Minute Monday-through-Sunday. At this point Skylight's list price is a rumour. Our move: publish a Christmas cutoff date and actually hit it.",
+   "runtu": "For a parent shopping this week, the only question is whether it shows up before the 25th. Whoever answers that on the first screen gets my money.",
+   "zh": {
+    "published": "12月13日",
+    "title": "Skylight 推出「最后一刻节日促销」，日历最高减 100 美元，到 12 月 20 日",
+    "summary": "Skylight 正在做「最后一刻节日促销」，日历最高减 100 美元，相框最高减 20 美元，12 月 20 日太平洋时间晚 11:59 结束。Calendar Max 加两个 Buddy 的套装标注减 190 美元。Skylight 说，想在圣诞节前收到，要选标准配送，并在 12 月 18 日太平洋时间早 7 点前下单。",
+    "relevance": "圣诞前最后一周 Skylight 还在打折，Kora 的节日定价此刻又多了一个对比对象。明确写出圣诞送达截止时间，是 Kora 官网可以直接照搬的简单做法。",
+    "take": "黑五、网一，现在又来个「最后一刻」。Skylight 的原价基本成了传说。我们该做的：公布圣诞截单日，并且真的送到。",
+    "runtu": "这周还在买礼物的家长只关心一件事：25 号前能不能到。谁在首页就回答这个问题，我就跟谁买。"
+   }
+  },
+  {
+   "id": "2026-12-13-03",
+   "date": "2026-12-13",
+   "rank": 3,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "NeoTeo",
+   "url": "https://www.neoteo.com/en/gemini-for-home-december-update-early-access-expands-dec-15",
+   "published": "Dec 9",
+   "title": "Gemini for Home early access reaches six more countries on Dec 15, adding Korean, Portuguese and Traditional Chinese",
+   "summary": "Google says Gemini for Home early access starts rolling out on Dec 15 to Brazil, Colombia, India, Singapore, South Korea and Taiwan, continuing over the following weeks. Korean, Portuguese and Traditional Chinese join the supported languages. In the US, Google Home Premium subscribers are also getting voice-saved household details over the coming weeks.",
+   "relevance": "Google is pushing its home assistant into more languages fast, which raises what multilingual families expect from any voice on the kitchen counter. Kora's \"Hey Kora\" voice will be compared against that bar in Canadian homes that speak more than one language.",
+   "take": "Google adds three languages in one update and still calls it early access. Note for Kora: language support is a feature families notice on day one.",
+   "runtu": "In a lot of homes, grandma runs the kitchen and doesn't speak English. A screen she can talk to in her own language matters more than another timer.",
+   "zh": {
+    "published": "12月9日",
+    "title": "Gemini for Home 抢先体验 12 月 15 日扩展到六个新国家，新增韩语、葡萄牙语和繁体中文",
+    "summary": "Google 表示，Gemini for Home 抢先体验将从 12 月 15 日起陆续开放给巴西、哥伦比亚、印度、新加坡、韩国和台湾，未来几周逐步推进。新增支持韩语、葡萄牙语和繁体中文。在美国，Google Home Premium 订阅用户也将在未来几周可以用语音记下家中的各种信息。",
+    "relevance": "Google 正快速把家庭助手推向更多语言，这会抬高多语言家庭对厨房台面上任何语音助手的期待。在说不止一种语言的加拿大家庭里，「Hey Kora」会被拿来和这个标准比较。",
+    "take": "Google 一次更新加三种语言，还只叫「抢先体验」。给 Kora 的提醒：语言支持是家庭第一天就会注意到的功能。",
+    "runtu": "很多家里，掌勺的是不太会说英语的奶奶。能用她自己的语言说话的屏幕，比多一个计时器有用得多。"
+   }
+  },
+  {
+   "id": "2026-12-13-04",
+   "date": "2026-12-13",
+   "rank": 4,
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "NL Times",
+   "url": "https://nltimes.nl/2026/12/13/11000-dutch-smart-homes-vulnerable-hacking-security-flaw",
+   "published": "Dec 13",
+   "title": "A Home Assistant flaw leaves more than 11,000 Dutch smart homes needing an urgent patch",
+   "summary": "More than 11,000 Dutch homes, about a quarter of the roughly 41,000 that use Home Assistant, run a version with a flaw that could let attackers unlock doors or disable alarms. Home Assistant says it has seen no exploitation and urges users to install version 2026.12.2. It has temporarily switched off its paid remote-access service, Home Assistant Link, until users update.",
+   "relevance": "A family display sits next to locks, cameras and calendars, so one security story can shape how parents feel about every connected screen. Fast, visible updates are part of what Kora sells.",
+   "take": "Open source, open doors. Home Assistant handled it well by pulling its own paid service, which is the grown-up move. For Kora: decide now who flips our kill switch, before we need one.",
+   "runtu": "Most parents won't read a patch note. If the device updates itself overnight and tells me in one line, that's the security I'll actually use.",
+   "zh": {
+    "published": "12月13日",
+    "title": "Home Assistant 漏洞让荷兰超过 1.1 万户智能家居急需打补丁",
+    "summary": "荷兰约 4.1 万户使用 Home Assistant 的家庭中，超过 1.1 万户（约四分之一）运行着有漏洞的版本，攻击者可能借此开门锁或关闭警报。Home Assistant 表示尚未发现被利用的情况，并敦促用户安装 2026.12.2 版本。在用户更新之前，它暂时关闭了付费远程访问服务 Home Assistant Link。",
+    "relevance": "家庭屏和门锁、摄像头、日历放在一起，一条安全新闻就可能影响家长对所有联网屏幕的看法。快速、看得见的更新本身就是 Kora 的卖点之一。",
+    "take": "开源，门也开了。Home Assistant 主动关掉自家付费服务，处理得很成熟。给 Kora 的建议：现在就定好谁来按紧急停用开关，别等用得上时再找人。",
+    "runtu": "大多数家长不会看更新说明。设备半夜自己更新好，第二天用一句话告诉我，这才是我真会用的安全。"
+   }
+  }
+ ]
+}
