@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-14",
+   "number": 50,
+   "headline": "WhatsApp locks out Instinct today, Muse trips Meta's own alarms in Taiwan, and Skylight's Buddy opens a star shop",
+   "brief": "A slow Monday. Meta's WhatsApp block on the Instinct agent takes effect today, as Instinct moves to its own Android app and RCS and the UK opens a probe into Meta. Muse users in Taiwan report forced password resets, Skylight's kids' Buddy adds a star-powered outfit shop and streaks, HomeView code hints at a security camera, and Flait sells AI meal plans in Canada.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "WhatsApp 今天把 Instinct 关在门外，Muse 在台湾触发 Meta 自家警报，Skylight 的 Buddy 开了星星商店",
+    "brief": "周一消息不多。Meta 在 WhatsApp 屏蔽 Instinct 代理今天生效，Instinct 转向自家 Android 应用和 RCS，英国也对 Meta 立案调查。台湾的 Muse 用户反映被迫反复改密码，Skylight 儿童设备 Buddy 上线星星换装商店和连续打卡，HomeView 代码暗示将支持安防摄像头，Flait 在加拿大卖起 AI 膳食计划。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-13",
    "number": 49,
    "headline": "Instinct packs for Signal before WhatsApp shuts the door, Skylight runs a last-minute sale, and 11,000 smart homes sit exposed",

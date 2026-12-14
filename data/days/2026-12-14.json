@@ -1,0 +1,150 @@
+{
+ "issue": {
+  "id": "2026-12-14",
+  "number": 50,
+  "headline": "WhatsApp locks out Instinct today, Muse trips Meta's own alarms in Taiwan, and Skylight's Buddy opens a star shop",
+  "brief": "A slow Monday. Meta's WhatsApp block on the Instinct agent takes effect today, as Instinct moves to its own Android app and RCS and the UK opens a probe into Meta. Muse users in Taiwan report forced password resets, Skylight's kids' Buddy adds a star-powered outfit shop and streaks, HomeView code hints at a security camera, and Flait sells AI meal plans in Canada.",
+  "generated_at": "Daily run",
+  "item_count": 5,
+  "zh": {
+   "headline": "WhatsApp 今天把 Instinct 关在门外，Muse 在台湾触发 Meta 自家警报，Skylight 的 Buddy 开了星星商店",
+   "brief": "周一消息不多。Meta 在 WhatsApp 屏蔽 Instinct 代理今天生效，Instinct 转向自家 Android 应用和 RCS，英国也对 Meta 立案调查。台湾的 Muse 用户反映被迫反复改密码，Skylight 儿童设备 Buddy 上线星星换装商店和连续打卡，HomeView 代码暗示将支持安防摄像头，Flait 在加拿大卖起 AI 膳食计划。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-14",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "published": "Dec 10",
+   "title": "WhatsApp shuts out Instinct today, so it ships its own Android app while the UK opens a probe into Meta",
+   "summary": "From today, Dec 14, Meta blocks the Instinct agent on WhatsApp everywhere except Europe, Brazil and Turkey. Instinct released an Android app, opened an iOS test, and launched RCS texting in the US, alongside Telegram and Signal. The UK's competition regulator opened an investigation on Dec 9 and says it is minded to force Meta to let rival agents back in while it looks.",
+   "relevance": "Kora's agent lives in its own app and on its own screen, not inside someone else's chat app. Today shows why that matters: a platform owner can switch off a rival agent overnight while its own Muse stays front and centre.",
+   "take": "Instinct built its house on Meta's lawn and is now surprised by the fence. Own your front door, Kora: the app and the screen on the counter are the only channels nobody can revoke.",
+   "runtu": "Fair, but my family lives in WhatsApp, not in another app. If Kora wants to be where the plans happen, it still has to show up where we already talk.",
+   "deep_analysis": {
+    "what": "Meta's WhatsApp Business rules bar general-purpose AI assistants, and enforcement against Instinct starts today in most markets. Instinct says users keep their memory, connected accounts and tasks, and can move to its Android app, an iOS test, US RCS, Telegram or Signal. CEO Noah Shinn told Bloomberg the agent has millions of users and is free, and that Instinct could take a 20% to 30% cut of purchases. Twin, another agent, got 30 days to leave. The UK CMA opened a formal case on Dec 9 and may impose interim measures restoring the old terms; the European Commission already has its own.",
+    "impact": "Chat apps are becoming walled gardens for agents, and the owner's agent wins by default. Meta's Muse has more than 35 million downloads and 6.9 million daily users per Sensor Tower, and it sits inside WhatsApp with no competition. For Kora, sharing plans into family group chats is a growth channel, but building core features on top of WhatsApp is now a clear platform risk. The upside: a dedicated family app plus a home screen is exactly the channel Meta cannot pull.",
+    "next": [
+     "Audit any Kora feature that relies on WhatsApp or Messenger and keep it to sharing links, not running the agent",
+     "Push RCS and iMessage-friendly share flows for invites, chores and grocery lists",
+     "Watch the CMA interim-measures decision, which could reopen WhatsApp to agents in the UK and set a precedent"
+    ]
+   },
+   "zh": {
+    "published": "12月10日",
+    "title": "Instinct 今天被踢出 WhatsApp，自家 Android 应用连夜上线，英国监管开查 Meta",
+    "summary": "从今天（12 月 14 日）起，Meta 在欧洲、巴西和土耳其以外的市场屏蔽 Instinct 代理。Instinct 发布了 Android 应用，开放 iOS 测试，并在美国上线 RCS 短信，同时保留 Telegram 和 Signal。英国竞争与市场管理局 12 月 9 日立案调查，并表示倾向于在调查期间先让对手代理回到 WhatsApp。",
+    "relevance": "Kora 的代理住在自己的应用和自己的屏幕上，不寄居在别人的聊天软件里。今天的事说明了原因：平台方一夜之间就能关掉对手的代理，自家的 Muse 却稳坐 C 位。",
+    "take": "Instinct 把房子盖在 Meta 的草坪上，现在才发现人家要砌围墙。Kora 记住：自己的 App 和厨房台面上那块屏，才是谁也收不走的大门。",
+    "runtu": "道理是对的，可我们一家人天天在 WhatsApp 里商量事。Kora 想管家里的安排，还是得去我们本来聊天的地方露个脸。",
+    "deep_analysis": {
+     "what": "Meta 的 WhatsApp 商业规则禁止通用 AI 助手接入，对 Instinct 的执行今天在多数市场生效。Instinct 说用户的记忆、已连接账户和进行中的任务都会保留，可以转到 Android 应用、iOS 测试版、美国 RCS、Telegram 或 Signal。CEO Noah Shinn 对彭博说用户有“数百万”，服务免费，未来可能从交易中抽成 20% 到 30%。另一家代理 Twin 被限 30 天内撤出。英国 CMA 12 月 9 日正式立案，可能下达临时措施恢复旧条款；欧盟委员会早已有自己的临时措施。",
+     "impact": "聊天软件正在变成代理的围墙花园，平台自家的代理默认胜出。据 Sensor Tower，Meta 的 Muse 下载量超过 3500 万、日活 690 万，而且在 WhatsApp 里没有对手。对 Kora 来说，把安排分享到家庭群是增长渠道，但把核心功能建在 WhatsApp 上已是明确的平台风险。好消息是：独立的家庭 App 加一块家里的屏，正是 Meta 拔不掉的渠道。",
+     "next": [
+      "排查 Kora 里依赖 WhatsApp 或 Messenger 的功能，只保留分享链接，不在上面跑代理",
+      "加强适配 RCS 和 iMessage 的分享流程，用于邀请、家务和购物清单",
+      "关注 CMA 的临时措施决定，它可能让英国的 WhatsApp 重新向代理开放，并形成先例"
+     ]
+    }
+   },
+   "id": "2026-12-14-01"
+  },
+  {
+   "date": "2026-12-14",
+   "rank": 2,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "unwire.hk",
+   "url": "https://unwire.hk/2026/12/11/meta-muse-taiwan-account-lockout-password-resets/tech-secure/",
+   "published": "Dec 11",
+   "title": "Muse reaches Taiwan, and users report forced password resets and locked Instagram and Facebook accounts",
+   "summary": "Meta's Muse agent opened in Taiwan on Dec 10, and users on Threads soon reported repeated identity checks across Instagram, Facebook and Threads. One user said they had to change a password four times in a day, and others were locked out. Meta had not responded at publication, and the outlet stresses these are individual reports.",
+   "relevance": "An agent that connects to email, calendars and social accounts can set off security alarms on the very accounts it touches. Kora connects to family calendars and Instacart, so smooth, clearly explained account linking is part of trust.",
+   "take": "Meta's own agent tripping Meta's own security is a special kind of self-own. Kora's lesson is cheap: say exactly what each connection can see before the parent taps 'allow'.",
+   "runtu": "This is why I hesitate to link my main email to anything. Show me a simple list of what you can see and a one-tap way to disconnect, and I'll relax.",
+   "zh": {
+    "published": "12月11日",
+    "title": "Muse 登陆台湾，用户反映被反复要求改密码，Instagram 和 Facebook 账号遭锁",
+    "summary": "Meta 的 Muse 代理 12 月 10 日在台湾上线，随后有 Threads 用户反映 Instagram、Facebook 和 Threads 账号被反复要求验证身份。有人说一天被迫改了四次密码，也有人账号被锁。截至发稿 Meta 未回应，媒体也强调这些只是个别用户的反映。",
+    "relevance": "能连邮箱、日历和社交账号的代理，可能会在它碰到的账号上触发安全警报。Kora 要连家庭日历和 Instacart，账号授权顺不顺、讲不讲得清楚，本身就是信任的一部分。",
+    "take": "Meta 自家的代理被 Meta 自家的安全系统当成贼，这种乌龙也算独一份。Kora 能学的很便宜：家长点“允许”之前，把每个连接能看到什么说清楚。",
+    "runtu": "所以我一直不敢把主邮箱连到任何东西上。给我一张简单清单写明你能看什么，再给个一键断开，我就放心了。"
+   },
+   "id": "2026-12-14-02"
+  },
+  {
+   "date": "2026-12-14",
+   "rank": 3,
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "Releasebot (Skylight release notes)",
+   "url": "https://releasebot.io/updates/skylight",
+   "published": "Dec 7",
+   "title": "Skylight's Buddy gets a star-powered accessory shop, claimable chores and routine streaks",
+   "summary": "Skylight's Buddy, its kids' routine device, now lets kids spend stars on outfits in an accessory shop and claim chores from an Up For Grabs list. Routines with habit tracking now show a streak counter, and limited-time holiday outfits arrived on Dec 7.",
+   "relevance": "Kora's chores and reward shop compete head-on with this. Skylight is putting the motivation loop (stars, streaks, dress-up) on a separate kids' device, while Kora keeps it on the family screen and phone.",
+   "take": "Skylight is selling kids a Tamagotchi with a chore chart attached. Cute, and annoyingly smart: Kora's reward shop needs a streak before the January resolution crowd arrives.",
+   "runtu": "Honestly, my kids would do the dishes to buy their buddy a winter hat. If Kora adds streaks, keep it free, because I'm not buying a second gadget.",
+   "zh": {
+    "published": "12月7日",
+    "title": "Skylight 的 Buddy 上线星星兑换的装扮商店、可认领家务和打卡连续天数",
+    "summary": "Skylight 给孩子用的日常习惯设备 Buddy 现在可以用星星在装扮商店里换衣服，还能从“谁来领”列表里认领家务。开启习惯追踪的日常任务会显示连续打卡天数，12 月 7 日还上了限时节日服装。",
+    "relevance": "这和 Kora 的家务加奖励商店正面竞争。Skylight 把激励机制（星星、连续打卡、换装）放在一台单独的儿童设备上，Kora 则放在家庭屏和手机上。",
+    "take": "Skylight 卖给孩子的是一只挂着家务表的电子宠物。可爱，而且聪明得让人不爽：Kora 的奖励商店得在一月“新年计划”人群到来前加上连续打卡。",
+    "runtu": "说实话，我家孩子为了给小伙伴买顶冬帽，真会去洗碗。Kora 要是加打卡，就别收钱，我可不想再买一台设备。"
+   },
+   "id": "2026-12-14-03"
+  },
+  {
+   "date": "2026-12-14",
+   "rank": 4,
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/",
+   "published": "Dec 10",
+   "title": "HomeView 27.3 hints Apple's kitchen screen will double as a home security camera",
+   "summary": "A leaker found that HomeView software 27.3 adds settings text in seven regions for using the built-in camera as a HomeKit security camera. Earlier code described four modes, from Off to Stream & Allow Recording, with indicators, notifications for home members and limits on remote activation. Nothing is switched on yet.",
+   "relevance": "A kitchen screen that watches the kitchen raises the privacy bar for every family display. Kora has to be clear about what its camera and microphone do, and when.",
+   "take": "Apple wants the kitchen screen to keep an eye on the kids and the cookies. Kora's counter: no secret features, just a camera that says plainly when it's on.",
+   "runtu": "A camera in the kitchen is handy when the kids get home alone. But I want a light I can see from the stove, and nobody watching from an office.",
+   "zh": {
+    "published": "12月10日",
+    "title": "HomeView 27.3 透露：苹果厨房屏将兼做家庭安防摄像头",
+    "summary": "有爆料人发现，HomeView 27.3 系统为七个地区加入了设置文字，用于把内置摄像头当作 HomeKit 安防摄像头。此前的代码写了从“关闭”到“串流并允许录像”的四种模式，带指示灯、家庭成员通知和远程开启限制。功能目前还没开放。",
+    "relevance": "一块会盯着厨房的屏，会抬高所有家庭屏在隐私上的门槛。Kora 必须讲清楚自己的摄像头和麦克风做什么、什么时候在工作。",
+    "take": "苹果想让厨房屏顺便看着孩子和饼干罐。Kora 的回应：不搞隐藏功能，摄像头开没开，一眼就能看明白。",
+    "runtu": "孩子放学自己回家时，厨房有个摄像头挺方便。但我要在灶台边就能看到指示灯，也别有陌生人在办公室里看着。"
+   },
+   "id": "2026-12-14-04"
+  },
+  {
+   "date": "2026-12-14",
+   "rank": 5,
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "openPR",
+   "url": "https://www.openpr.com/news/4709853/flait-launches-its-app-for-meals-training-recovery-and-grocery",
+   "published": "Dec 8",
+   "title": "Flait brings AI meal plans priced at the nearest Kroger to the US and Canada, at CA$26.99 a month",
+   "summary": "Flait plans a week of meals around diet, allergens, budget and cooking effort, then builds a grocery list. In the US the list is priced at the user's nearest Kroger. Canada gets its own site with Canadian prices at CA$26.99 a month or CA$159 a year, but no named Canadian grocer.",
+   "relevance": "Another paid AI meal planner is courting Canadian households, and the hook is seeing the week's grocery cost before checkout. Kora's fridge-photo planning plus Instacart can answer with a price estimate of its own.",
+   "take": "Twenty-seven Canadian dollars a month to be told what's for dinner, with no Canadian grocer attached. Kora's opening: show the weekly basket total and let Instacart do the shopping.",
+   "runtu": "What I want to know on Sunday night is what this week's food will cost. Whoever puts that number on the fridge screen gets my attention.",
+   "zh": {
+    "published": "12月8日",
+    "title": "Flait 把 AI 膳食计划带到美加，按最近的 Kroger 报价，加拿大每月 26.99 加元",
+    "summary": "Flait 根据饮食习惯、过敏原、预算和做饭难度排出一周菜单，再生成购物清单。在美国，清单按用户最近的 Kroger 门店报价。加拿大有单独网站，用加元定价，每月 26.99 加元或每年 159 加元，但没说接入哪家加拿大超市。",
+    "relevance": "又一款付费 AI 膳食计划在争取加拿大家庭，卖点是下单前就能看到一周买菜要花多少。Kora 的拍冰箱排菜单加 Instacart，也可以拿出自己的价格估算。",
+    "take": "每月 27 加元告诉你晚饭吃什么，却连一家加拿大超市都没接。Kora 的机会：把一周购物篮总价亮出来，剩下的交给 Instacart。",
+    "runtu": "周日晚上我最想知道的是这周吃饭要花多少钱。谁把这个数字放到冰箱旁的屏上，谁就能吸引我。"
+   },
+   "id": "2026-12-14-05"
+  }
+ ]
+}
