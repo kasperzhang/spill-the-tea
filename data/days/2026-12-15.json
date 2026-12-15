@@ -1,0 +1,104 @@
+{
+ "issue": {
+  "id": "2026-12-15",
+  "number": 51,
+  "headline": "Google makes AI phone calls free in Canada, Meta's Muse goes dark with Instagram, and a $200 photo frame learns your calendar",
+  "brief": "A slow Tuesday. Google launched a free Gemini agent that can call local businesses in Canada and flag calendar clashes from Gmail. Meta's apps and its Muse agent went down for about five hours, and AmivoFrame turned a gift photo frame into a Gemini-voiced family calendar.",
+  "generated_at": "Daily run",
+  "item_count": 3,
+  "zh": {
+   "headline": "谷歌在加拿大免费替你打电话，Meta 的 Muse 跟着 Instagram 一起断线，200 美元的相框学会了排日程",
+   "brief": "周二消息不多。谷歌推出免费的 Gemini 代理，在加拿大能给本地商家打电话，还会从 Gmail 里揪出日程冲突。Meta 旗下应用和 Muse 代理宕机约五小时，AmivoFrame 则把礼品相框变成了 Gemini 语音家庭日历。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-15",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "MobileSyrup",
+   "url": "https://mobilesyrup.com/2026/12/14/google-gemini-agent-canada-can-call-local-businesses/",
+   "published": "Dec 14",
+   "title": "Google's free Gemini agent lands in Canada and can phone local businesses for you",
+   "summary": "Google launched a Gemini agent on Dec 14 at no cost, in a new Agent tab on Android, iOS, web and macOS. In Canada it can call local businesses to book appointments or check store stock, in English only and not in Quebec. It also reads Gmail and Google Calendar, flags things like double bookings and late fees, and asks you to confirm actions like sending a message.",
+   "relevance": "Free AI calls to businesses and calendar clash alerts now reach Canadian families at no cost, which is the heart of what Kora Plus charges for. Kora has to show why a shared family screen beats a free agent living in one parent's phone.",
+   "take": "Google just made 'it calls the dentist for you' free in Canada, so that line is now a feature, not a pitch. Sell the whole household, not the dial tone.",
+   "runtu": "Free is nice, but it lives in one parent's Gmail. A booked dentist slot doesn't help if the rest of us never see it on the kitchen screen.",
+   "deep_analysis": {
+    "what": "Gemini agent is one ongoing conversation in a new Agent tab. It summarizes top priorities, schedule conflicts and key updates from Gmail and Google Calendar, can add deadlines to Calendar and draft Gmail replies, and stays quiet unless something needs attention. With permission it signs in to sites through Google Password Manager. In Canada it calls local businesses to book appointments or check availability, in English and outside Quebec. Users can watch progress live and must confirm actions like sending a message by voice or one tap. The rollout began Dec 14 and ramps up over the coming days, also in the US, Australia and South Korea.",
+    "impact": "The price is the hard part. A Canadian parent can now get conflict alerts and business calls for nothing. But Gemini works from one person's Google account, not a family's mix of Google, Apple and Outlook calendars, and it has no shared screen on the counter where everyone sees the result.",
+    "next": [
+     "Try Gemini agent on a Canadian account this week: book a haircut and check store stock, then compare success and speed with Kora Plus calls.",
+     "Rewrite Kora Plus copy around the family: calls that land on the shared calendar everyone sees, not in one person's phone.",
+     "Watch for Gemini agent reaching Google's home displays, and for calling in French and Quebec."
+    ]
+   },
+   "zh": {
+    "published": "12月14日",
+    "title": "谷歌免费 Gemini 代理登陆加拿大，能替你给本地商家打电话",
+    "summary": "谷歌 12 月 14 日推出 Gemini 代理，不收费，入口是安卓、iOS、网页和 macOS 上新增的“Agent”标签。在加拿大，它能给本地商家打电话预约或查库存，但只支持英语，魁北克不在范围内。它还会读 Gmail 和谷歌日历，提醒撞车的日程和滞纳金，发消息这类操作要你先确认。",
+    "relevance": "给商家打电话、提醒日程冲突，这些现在加拿大家庭免费就能用，而这正是 Kora Plus 收费的核心。Kora 得讲清楚：一块全家共用的屏，凭什么比躺在某个家长手机里的免费代理强。",
+    "take": "谷歌把“替你给牙医打电话”在加拿大做成了免费，这句话从卖点降级成了标配。别卖拨号音，卖一家人。",
+    "runtu": "免费是好，可它只住在一个家长的 Gmail 里。牙医约好了，全家在厨房那块屏上看不到，等于没约。",
+    "deep_analysis": {
+     "what": "Gemini 代理是“Agent”标签里一条持续的对话。它会从 Gmail 和谷歌日历汇总要事、日程冲突和重要更新，能把截止日期加进日历、起草 Gmail 回复，没事时不打扰。经你同意，它能用谷歌密码管理器登录网站。在加拿大，它能给本地商家打电话预约或查库存，限英语、不含魁北克。用户可以实时看进度，发消息等操作需语音或一键确认。12 月 14 日开始推送，未来几天逐步放量，美国、澳大利亚和韩国同步上线。",
+     "impact": "最难对付的是价格。加拿大家长现在零成本就能拿到冲突提醒和代打电话。但 Gemini 只看一个人的谷歌账户，管不了一家人混用的谷歌、苹果和 Outlook 日历，也没有一块放在台面上、人人都看得到结果的屏。",
+     "next": [
+      "本周用加拿大账号实测 Gemini 代理：约一次理发、查一次门店库存，和 Kora Plus 的电话比成功率和速度。",
+      "围绕“全家”重写 Kora Plus 文案：电话打完，结果落在人人都看得到的共享日历上，而不是某个人的手机里。",
+      "盯紧 Gemini 代理会不会上谷歌自家的智能屏，以及何时支持法语和魁北克。"
+     ]
+    }
+   },
+   "id": "2026-12-15-01"
+  },
+  {
+   "date": "2026-12-15",
+   "rank": 2,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "BBN Times",
+   "url": "https://www.bbntimes.com/technology/meta-outage-resolved-after-global-disruption-hits-facebook-instagram-whatsapp-and-ai-agent-muse",
+   "published": "Dec 14",
+   "title": "A five-hour Meta outage took Muse down along with Instagram, Facebook and WhatsApp",
+   "summary": "Meta's apps and its Muse AI agent went down shortly before 4 a.m. GMT on Dec 14, late Sunday night in Eastern time, with full service back before 10 a.m. GMT. Users in the UK, US, Australia and India were hit, and WhatsApp business tools and ads were disrupted too. Meta blamed a 'technical issue' and has not shared a cause.",
+   "relevance": "When an agent shares plumbing with a social network, one bad night takes out both the chat and the errands. Kora's calendar and reminders should keep showing on the counter even when a cloud partner has a bad day.",
+   "take": "Muse wants to run your life, and it went dark with Instagram like a teen's phone at bedtime. Single points of failure are something to sell against.",
+   "runtu": "Sunday night is when we set up the week. If the school-run reminder lives in a chat app, I still want it on the screen when the app is down.",
+   "zh": {
+    "published": "12月14日",
+    "title": "Meta 宕机约五小时，Muse 跟着 Instagram、Facebook 和 WhatsApp 一起掉线",
+    "summary": "12 月 14 日格林尼治时间凌晨 4 点前，Meta 旗下应用和 Muse AI 代理集体宕机，对应美东周日深夜，上午 10 点前全面恢复。英国、美国、澳大利亚和印度都受影响，WhatsApp 商业接口和广告工具也被波及。Meta 只说是“技术问题”，没有公布原因。",
+    "relevance": "代理和社交网络共用一套底层，一晚出事，聊天和跑腿一起停。Kora 的日历和提醒应该做到：云端合作方出问题时，台面上的屏照样显示。",
+    "take": "Muse 号称要替你打理生活，结果跟 Instagram 一起断网，像熄灯后被没收手机的青少年。单点故障，正好拿来当对比卖点。",
+    "runtu": "周日晚上正是我们排下周日程的时候。接送提醒要是只存在聊天软件里，软件挂了，屏上也得照样能看到。"
+   },
+   "id": "2026-12-15-02"
+  },
+  {
+   "date": "2026-12-15",
+   "rank": 3,
+   "topic": "competitors",
+   "priority": "fyi",
+   "source": "GlobeNewswire via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/amivoframe-launches-voice-managed-ai-130000165.html",
+   "published": "Dec 11",
+   "title": "AmivoFrame turns a sub-$200 gift photo frame into a Gemini-voiced family calendar",
+   "summary": "AmivoFrame added an AI Family Calendar to its 10.1-inch smart photo frame, with voice control powered by Gemini. It syncs with Google Calendar and Outlook, checks conflicts, and shows countdowns for birthdays and trips, and it comes with the Amivo Plus membership. A physical switch turns off all AI features.",
+   "relevance": "Cheap photo frames are becoming voice calendars, which pulls the low end of family displays under Kora's $399 CAD starting price. The hardware AI off switch is a privacy idea worth borrowing.",
+   "take": "A grandparent gift frame now does voice calendars, so 'it has a calendar' officially costs under $200. Kora's edge is meals, chores and calls, so lead with those.",
+   "runtu": "Grandma will love the photos. Whether it knows about Thursday's piano lesson depends on who keeps it updated, and that's usually me.",
+   "zh": {
+    "published": "12月11日",
+    "title": "AmivoFrame 把不到 200 美元的礼品相框变成了 Gemini 语音家庭日历",
+    "summary": "AmivoFrame 给 10.1 英寸智能相框加上 AI 家庭日历，语音控制由 Gemini 驱动。它能同步谷歌日历和 Outlook、检查冲突，还有生日和出行倒计时，随 Amivo Plus 会员提供。机身有一个实体开关，可关掉全部 AI 功能。",
+    "relevance": "便宜的相框正在变成语音日历，把家庭屏的低端市场压到 Kora 399 加元起价以下。实体 AI 开关这个隐私设计值得借鉴。",
+    "take": "送爷爷奶奶的相框都能语音排日程了，“有日历”这件事正式跌破 200 美元。Kora 的护城河是膳食、家务和代打电话，主打这些。",
+    "runtu": "照片老人家肯定喜欢。至于它知不知道周四有钢琴课，得看谁去更新，一般都是我。"
+   },
+   "id": "2026-12-15-03"
+  }
+ ]
+}

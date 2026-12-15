@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-15",
+   "number": 51,
+   "headline": "Google makes AI phone calls free in Canada, Meta's Muse goes dark with Instagram, and a $200 photo frame learns your calendar",
+   "brief": "A slow Tuesday. Google launched a free Gemini agent that can call local businesses in Canada and flag calendar clashes from Gmail. Meta's apps and its Muse agent went down for about five hours, and AmivoFrame turned a gift photo frame into a Gemini-voiced family calendar.",
+   "generated_at": "Daily run",
+   "item_count": 3,
+   "zh": {
+    "headline": "谷歌在加拿大免费替你打电话，Meta 的 Muse 跟着 Instagram 一起断线，200 美元的相框学会了排日程",
+    "brief": "周二消息不多。谷歌推出免费的 Gemini 代理，在加拿大能给本地商家打电话，还会从 Gmail 里揪出日程冲突。Meta 旗下应用和 Muse 代理宕机约五小时，AmivoFrame 则把礼品相框变成了 Gemini 语音家庭日历。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-14",
    "number": 50,
    "headline": "WhatsApp locks out Instinct today, Muse trips Meta's own alarms in Taiwan, and Skylight's Buddy opens a star shop",
