@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-16",
+   "number": 52,
+   "headline": "Amazon's Echo Show 16 ships with a family organizer mode, Skylight makes Plus free until February, and Muse lands in India",
+   "brief": "Amazon's $499.99 Echo Show 16 goes on sale today with a family organizer home screen and launch-day discounts. Skylight cut the Calendar 2 to $269.99 and made Plus free until Feb 1. Meta took Muse to India, and lawmakers pressed DoorDash on grocery prices after the Instacart deal.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "亚马逊 Echo Show 16 带着家庭管家模式开卖，Skylight 会员免费到二月，Muse 登陆印度",
+    "brief": "亚马逊 499.99 美元的 Echo Show 16 今天开卖，首页可设为家庭管家，首发就打折。Skylight 把 Calendar 2 降到 269.99 美元，Plus 免费用到 2 月 1 日。Meta 把 Muse 带到印度，议员们则追问 DoorDash 收购 Instacart 后菜价会不会涨。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-15",
    "number": 51,
    "headline": "Google makes AI phone calls free in Canada, Meta's Muse goes dark with Instagram, and a $200 photo frame learns your calendar",
