@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-17",
+   "number": 53,
+   "headline": "Google makes Gemini for Home talk less, Alexa moves into your photo library, and Muse puts on glasses",
+   "brief": "Gemini for Home gets a concise answer style and bigger visual answers on smart displays. Alexa arrives in the Amazon Photos app to search and recap family pictures. Meta put Muse on its AI glasses and shipped new image and video models on a quiet day for family displays.",
+   "generated_at": "Daily run",
+   "item_count": 4,
+   "zh": {
+    "headline": "谷歌让 Gemini for Home 少说两句，Alexa 搬进你的相册，Muse 戴上了眼镜",
+    "brief": "Gemini for Home 新增简洁回答风格，智能屏的可视化答案变大。Alexa 进驻 Amazon Photos 应用，能搜索和回顾家庭照片。家庭屏赛道今天比较安静，Meta 则把 Muse 放上 AI 眼镜，并发布了新的图像和视频模型。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-16",
    "number": 52,
    "headline": "Amazon's Echo Show 16 ships with a family organizer mode, Skylight makes Plus free until February, and Muse lands in India",

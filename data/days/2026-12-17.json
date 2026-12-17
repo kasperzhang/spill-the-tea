@@ -1,0 +1,127 @@
+{
+ "issue": {
+  "id": "2026-12-17",
+  "number": 53,
+  "headline": "Google makes Gemini for Home talk less, Alexa moves into your photo library, and Muse puts on glasses",
+  "brief": "Gemini for Home gets a concise answer style and bigger visual answers on smart displays. Alexa arrives in the Amazon Photos app to search and recap family pictures. Meta put Muse on its AI glasses and shipped new image and video models on a quiet day for family displays.",
+  "generated_at": "Daily run",
+  "item_count": 4,
+  "zh": {
+   "headline": "谷歌让 Gemini for Home 少说两句，Alexa 搬进你的相册，Muse 戴上了眼镜",
+   "brief": "Gemini for Home 新增简洁回答风格，智能屏的可视化答案变大。Alexa 进驻 Amazon Photos 应用，能搜索和回顾家庭照片。家庭屏赛道今天比较安静，Meta 则把 Muse 放上 AI 眼镜，并发布了新的图像和视频模型。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-17-01",
+   "date": "2026-12-17",
+   "rank": 1,
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
+   "published": "Dec 16",
+   "title": "Gemini for Home adds a 'concise' answer style, and Nest smart displays get bigger, richer visual answers",
+   "summary": "Google's December 16 Home release notes add a concise response style that keeps Gemini's answers brief, next to the existing Default style, in a new 'Response style and voice' menu. In the coming weeks, smart displays get full-screen images with short captions, rows of tappable image tiles, stock cards and live sports scores. An English Santa voice is rolling out now, and Santa Tracker arrives December 24.",
+   "relevance": "Google is tuning its kitchen screen for quick glances and less talking, which is exactly how families use a counter display. Kora's voice answers and visual cards will be judged against this new bar.",
+   "take": "Google spent a year making Gemini smarter, then added a button to make it talk less. Lesson for Kora: the best feature is a shorter answer.",
+   "runtu": "At 7:30 am I want one sentence, not a lecture. If Kora can tell me the soccer time in five words, that wins my morning.",
+   "deep_analysis": {
+    "what": "Gemini for Home now has two response styles, Default and Concise, in a new settings menu in the Google Home app, rolling out now. Smart displays will show bigger visual answers in the coming weeks: full-screen images, image tile rows you can tap or pick by voice, stock prices and sports scores and schedules. A seasonal Santa voice is live in English on speakers and displays.",
+    "impact": "Short spoken answers plus a rich screen card is becoming the standard pattern for home displays. Families comparing Kora with a Nest Hub will notice if Kora talks too long or shows plain text where Google shows a picture. The Santa voice also shows Google using seasonal personality to keep families engaged on shared screens.",
+    "next": [
+     "Audit Hey Kora answers for length and add a brief mode, or make brief the default on the Hub.",
+     "Pair spoken answers with a visual card for common family questions: weather, game times, recipes.",
+     "Plan a light seasonal moment for the Hub next holiday, since Google and Amazon both use them to build habit."
+    ]
+   },
+   "zh": {
+    "published": "12月16日",
+    "title": "Gemini for Home 新增“简洁”回答风格，Nest 智能屏的可视化答案更大更丰富",
+    "summary": "谷歌 12 月 16 日的 Home 更新说明里，新增了“简洁”回答风格，让 Gemini 说话短而直接，原有的“默认”风格保留，两者都放在新的“回答风格和语音”菜单里。接下来几周，智能屏会出现带简短说明的全屏图片、可点选的图片格子、股票卡片和实时比分。英文圣诞老人语音已开始推送，12 月 24 日上线圣诞老人追踪。",
+    "relevance": "谷歌在把厨房屏往“一眼就懂、少说废话”的方向调，这正是家庭用台面屏的方式。Kora 的语音回答和可视化卡片，会被拿来跟这个新标准比。",
+    "take": "谷歌花一年让 Gemini 变聪明，结果加了个按钮让它少说两句。给 Kora 的启示：最好的功能，是更短的回答。",
+    "runtu": "早上七点半我只要一句话，不要讲座。Kora 能用五个字告诉我球赛几点，早上就赢了。",
+    "deep_analysis": {
+     "what": "Gemini for Home 现在有“默认”和“简洁”两种回答风格，设置在 Google Home 应用的新菜单里，正在推送。未来几周智能屏会显示更大的可视化答案：全屏图片、可点选或语音选择的图片格子、股价和体育比分赛程。英文圣诞老人语音已在音箱和屏幕上线。",
+     "impact": "“语音简短加屏幕卡片”正在成为家庭屏的标准做法。家长拿 Kora 和 Nest Hub 比时，会注意到 Kora 是不是话太多，或者谷歌给图、Kora 只给文字。圣诞语音也说明谷歌在用节日个性留住家庭用户。",
+     "next": [
+      "检查 Hey Kora 的回答长度，加一个简短模式，或者在 Hub 上默认简短。",
+      "给常见家庭问题配上可视化卡片：天气、比赛时间、菜谱。",
+      "为明年节日季在 Hub 上准备一个轻量节日彩蛋，谷歌和亚马逊都在用它培养习惯。"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-17-02",
+   "date": "2026-12-17",
+   "rank": 2,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/phones/amazon-photos-alexa-ai-integration/",
+   "published": "Dec 16",
+   "title": "Alexa comes to the Amazon Photos app to find pictures and build trip recaps",
+   "summary": "Amazon is putting Alexa into the Amazon Photos mobile app, so people can find specific pictures, get a recap of a trip or of time with someone, and ask about details like where they hiked years ago. It rolls out over the coming weeks to US Prime and Alexa+ subscribers on iOS and Android. Amazon has not said whether these Alexa chats will be used to train its AI models.",
+   "relevance": "Family photos are what shows on an Echo Show when it is idle, and now Alexa can search and summarize them. Kora's ambient screen and memory features compete with an Amazon that already holds many families' photo libraries.",
+   "take": "Amazon wants Alexa to remember your vacation better than you do, and won't say if it is studying the slides. Kora's privacy line writes itself.",
+   "runtu": "Finding last summer's beach photo in two seconds sounds lovely. I just want to know who else is looking at my kids' pictures before I say yes.",
+   "zh": {
+    "published": "12月16日",
+    "title": "Alexa 进驻 Amazon Photos 应用，帮你找照片、做旅行回顾",
+    "summary": "亚马逊把 Alexa 放进了 Amazon Photos 手机应用，可以找特定照片、生成某次旅行或和某人相处时光的回顾，还能回答“几年前我在哪儿徒步”这类问题。未来几周向美国 Prime 和 Alexa+ 用户在 iOS 和安卓上推送。亚马逊没说这些对话会不会被用来训练 AI。",
+    "relevance": "Echo Show 待机时显示的就是家庭照片，现在 Alexa 还能搜索和总结它们。Kora 的待机屏和记忆功能，对手是一个早就握着大量家庭相册的亚马逊。",
+    "take": "亚马逊想让 Alexa 比你还记得你的假期，却不肯说它是不是在偷偷研究你的照片。Kora 的隐私卖点，自己就写好了。",
+    "runtu": "两秒找到去年夏天的海边照片，听着很美。但答应之前，我想先知道还有谁在看我孩子的照片。"
+   }
+  },
+  {
+   "id": "2026-12-17-03",
+   "date": "2026-12-17",
+   "rank": 3,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/meta-rolls-out-muse-beta-on-its-ai-glasses-dbcaa6df",
+   "published": "Dec 16",
+   "title": "Meta's Muse agent arrives on its AI glasses as a free US beta with a weekly limit",
+   "summary": "Meta has made Muse an optional beta assistant on its AI glasses in the US, citing Meta's own help page. It is free with one weekly usage allowance shared across glasses, app and web, and only one assistant can be active on the glasses at a time. Some calling, messaging, music, live AI and navigation features are not supported yet.",
+   "relevance": "Muse now follows families from phone to watch to glasses, so the agent is always within earshot. Kora's edge is the shared screen at home that the whole family can see, not one person's private assistant.",
+   "take": "Muse has now been on phones, watches, keychains and your face, all within a month. Next stop: the fridge, so Kora should hold the kitchen first.",
+   "runtu": "Glasses are one parent's gadget. The calendar on the counter is the one the kids actually read.",
+   "zh": {
+    "published": "12月16日",
+    "title": "Meta 的 Muse 代理登陆 AI 眼镜，美国免费测试，每周有用量上限",
+    "summary": "据 Meta 官方帮助页，Muse 已作为可选测试版助手登陆美国的 Meta AI 眼镜。免费使用，眼镜、应用和网页共用每周额度，眼镜上一次只能启用一个助手。部分通话、消息、音乐、实时 AI 和导航功能暂不支持。",
+    "relevance": "Muse 现在从手机、手表一路跟到眼镜上，代理随时在耳边。Kora 的优势是家里那块全家都能看的共享屏，而不是某一个人的私人助手。",
+    "take": "一个月内 Muse 上了手机、手表、钥匙扣，现在又上了脸。下一站是冰箱，所以 Kora 得先守住厨房。",
+    "runtu": "眼镜是某一个家长的玩具。台面上那块日历，才是孩子们真会看的。"
+   }
+  },
+  {
+   "id": "2026-12-17-04",
+   "date": "2026-12-17",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+   "published": "Dec 16",
+   "title": "Meta's Muse can now make 30-second videos with sound and edit photos by plain request",
+   "summary": "Meta released Muse Image 2 and Muse Video 2, rolling out in the Muse app, Meta's model API and Muse Code. Video 2 makes 4 to 30 second clips at 720p with sound, from text, images, video or audio. Image 2 makes more realistic images with more consistent characters and edits only what you ask for.",
+   "relevance": "Muse is turning into a family creative tool as well as an agent, right in holiday card season. It raises what families expect an assistant to do with their photos.",
+   "take": "Meta timed holiday video generation for the week everyone makes holiday videos. Subtle. Kora doesn't need a studio, just a nice photo frame mode.",
+   "runtu": "My family will make one silly reindeer video and then forget the app exists. I'd rather the screen just show our real photos.",
+   "zh": {
+    "published": "12月16日",
+    "title": "Meta 的 Muse 现在能做 30 秒带声音的视频，还能用一句话改图",
+    "summary": "Meta 发布 Muse Image 2 和 Muse Video 2，正在 Muse 应用、Meta 模型 API 和 Muse Code 中推送。Video 2 能根据文字、图片、视频或音频生成 4 到 30 秒、720p 带声音的视频。Image 2 画面更真实，人物更一致，修图时只改你要求的部分。",
+    "relevance": "Muse 不只是代理，也在变成家庭创作工具，正好赶上节日贺卡季。这会抬高家庭对助手处理照片的期待。",
+    "take": "Meta 挑在大家都在做节日视频的这一周发视频生成，真含蓄。Kora 不用开影棚，做好相框模式就够了。",
+    "runtu": "我家会做一个搞笑驯鹿视频，然后就忘了这个应用。我更想让屏幕放我们真实的照片。"
+   }
+  }
+ ]
+}
