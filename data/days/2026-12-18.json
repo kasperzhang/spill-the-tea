@@ -1,0 +1,150 @@
+{
+ "issue": {
+  "id": "2026-12-18",
+  "number": 54,
+  "headline": "Truecaller buys an AI that makes your calls, while grocery shoppers let AI fill the cart but keep the card",
+  "brief": "Truecaller is buying TaskGenie, maker of the hiRobin phone-call agent. A new survey says half of US grocery shoppers use AI, but almost nobody lets it check out unreviewed. Walmart's Sparky now merges photographed lists, and Adobe is building retailer tools for personal agents.",
+  "generated_at": "Daily run",
+  "item_count": 5,
+  "zh": {
+   "headline": "Truecaller 买下一个替你打电话的 AI，买菜的人让 AI 装车却不交出银行卡",
+   "brief": "Truecaller 将收购通话代理 hiRobin 的开发商 TaskGenie。新调查显示一半美国买菜者用 AI，但几乎没人让它不经检查就结账。沃尔玛 Sparky 能合并拍下的清单，Adobe 则在为零售商打造对接个人代理的工具。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-18",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "IT Voice (ANI release)",
+   "url": "https://www.itvoice.in/truecaller-set-to-acquire-taskgenie-makers-of-hirobin-a-personal-ai-agent-for-phone-calls",
+   "published": "Dec 18",
+   "title": "Truecaller is buying TaskGenie, maker of hiRobin, an AI agent that makes and takes phone calls for you",
+   "summary": "Truecaller agreed to buy all of India-based TaskGenie, the maker of the hiRobin call assistant, with cash on hand. hiRobin handles inbound and outbound calls in multiple languages, booking appointments, coordinating deliveries and waiting in support queues, then sends the user a summary. The price was not disclosed, and the deal should close in early 2027.",
+   "relevance": "AI phone calls for reservations and inquiries are the core of Kora Plus, and now a caller-ID app with a huge installed base wants the same job. The announcement says nothing about whether hiRobin tells people it is an AI, so clear disclosure is still a way for Kora to stand out.",
+   "take": "Truecaller spent years telling you who was calling, and now it wants to be the one calling. When the spam filter buys the robocaller, Kora should pitch its calls as family errands with a known name on the line, not mystery dialing.",
+   "runtu": "I don't need another app on my phone, I need the dentist booked before Monday. If Kora does that from the fridge and tells me what was said, it wins my kitchen.",
+   "deep_analysis": {
+    "what": "Truecaller will acquire 100% of TaskGenie, whose hiRobin agent answers and places voice calls on a user's behalf, holds natural conversations in multiple languages and returns structured summaries. Price undisclosed; it is Truecaller's second acquisition this year and is funded from cash, closing early 2027.",
+    "impact": "Personal calling agents are moving from startups and Big Tech pilots (OpenAI's Dots test, Google's Gemini agent) into apps people already trust with their phone calls. Families will start to expect an assistant that can phone a business for them, and Kora Plus will be compared with free or cheap options. The open question for all of them is disclosure and trust on the receiving end.",
+    "next": [
+     "Watch whether Truecaller launches hiRobin in Canada or the US, and at what price.",
+     "Make Kora's AI-call disclosure and post-call summary a visible selling point in Plus marketing.",
+     "Track how businesses respond to AI callers, since refusals would hurt every calling agent including Kora's."
+    ]
+   },
+   "zh": {
+    "published": "12月18日",
+    "title": "Truecaller 收购 hiRobin 的开发商 TaskGenie，这款 AI 代理能替你打电话、接电话",
+    "summary": "Truecaller 同意用自有现金全资收购印度公司 TaskGenie，后者开发了来电助手 hiRobin。hiRobin 能用多种语言替用户接打电话，预约、协调送货、在客服队列里排队，结束后给用户发一份摘要。收购价格未披露，预计 2027 年初完成。",
+    "relevance": "替家庭打电话订位、咨询是 Kora Plus 的核心卖点，现在一个装机量很大的来电识别应用也要做同一件事。公告没说 hiRobin 是否会告诉对方自己是 AI，所以清楚的身份披露仍是 Kora 的差异化机会。",
+    "take": "Truecaller 帮你识别了这么多年骚扰电话，现在自己也要当打电话的那一方了。拦截器把外呼机器人买回家，Kora 更该强调：我们打的是家里的正事电话，报得出名字。",
+    "runtu": "我不缺一个新 App，我缺的是周一前把牙医约好。要是 Kora 在冰箱旁边就能办妥，还告诉我电话里说了啥，那它就赢了我家厨房。",
+    "deep_analysis": {
+     "what": "Truecaller 将收购 TaskGenie 全部股份。其 hiRobin 代理可替用户接听和拨打语音电话，支持多语言自然对话，并返回结构化摘要。价格未公开，这是 Truecaller 今年第二笔收购，用现金支付，预计 2027 年初交割。",
+     "impact": "个人通话代理正从创业公司和大厂试点（OpenAI 的 Dots 测试、Google 的 Gemini 代理）走进大家早已信任的电话类应用。家庭会开始默认助手能替自己给商家打电话，Kora Plus 也会被拿来和免费或便宜的方案比较。所有人共同的难题是：接电话的一方是否知情、是否信任。",
+     "next": [
+      "关注 Truecaller 是否在加拿大或美国推出 hiRobin，以及定价。",
+      "把 Kora 的 AI 身份披露和通话后摘要做成 Plus 营销里看得见的卖点。",
+      "留意商家如何回应 AI 来电，如果商家拒接，包括 Kora 在内的所有通话代理都会受影响。"
+     ]
+    }
+   },
+   "id": "2026-12-18-01"
+  },
+  {
+   "date": "2026-12-18",
+   "rank": 2,
+   "topic": "grocery",
+   "priority": "high",
+   "source": "Abasto",
+   "url": "https://abasto.com/en/news/ai-grocery-shopping-wins-on-price-not-checkout/",
+   "published": "Dec 16",
+   "title": "Half of US grocery shoppers used AI in the past month, but fewer than 10% let it order without checking the cart",
+   "summary": "A Brick Meets Click survey of 2,155 US adults, taken Dec 8 to 11, found about half used AI for grocery tasks in the past 30 days. Comparison shopping was the top use and saving money the main reason. More than half of recent users won't let an assistant pay before reviewing the cart, and fewer than 10% let AI place their latest order unreviewed.",
+   "relevance": "Kora's fridge-photo meal plans end in an Instacart order, so this says where families want the handoff: AI builds the cart, a parent taps approve. A clear review step and price comparison matter more than full autopilot.",
+   "take": "Everyone wants an AI shopper, nobody wants to give it the card. Build the best 'review cart' screen in the kitchen and call it a feature.",
+   "runtu": "Same here. Let it fill the cart and find the cheaper eggs, but I look before I pay.",
+   "zh": {
+    "published": "12月16日",
+    "title": "一半美国买菜的人上个月用过 AI，但让 AI 不看购物车就下单的不到 10%",
+    "summary": "Brick Meets Click 在 12 月 8 日至 11 日调查了 2155 名美国成年人，约一半在过去 30 天用 AI 处理过买菜相关的事。最常见用途是比价，主要动机是省钱。超过一半的近期用户不会让助手在自己检查购物车前付款，让 AI 不经检查就完成最近一单的不到 10%。",
+    "relevance": "Kora 从冰箱照片生成膳食计划，最后落到 Instacart 下单，这份数据说明了家庭想要的交接点：AI 装好购物车，家长点一下确认。清楚的核对步骤和比价，比全自动更重要。",
+    "take": "人人都想要 AI 买菜，就是没人肯把卡交给它。把厨房里最好用的“核对购物车”页面做出来，就是卖点。",
+    "runtu": "我也一样。让它装车、找便宜的鸡蛋都行，付钱之前我得自己看一眼。"
+   },
+   "id": "2026-12-18-02"
+  },
+  {
+   "date": "2026-12-18",
+   "rank": 3,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "PPC Land",
+   "url": "https://ppc.land/walmart-says-stock-and-reviews-steer-its-ai-agents-last-minute-picks/",
+   "published": "Dec 17",
+   "title": "Walmart's Sparky turns photos or screenshots of several lists into one shopping list, then lights up the shelf",
+   "summary": "In a Dec 16 holiday post, Walmart says shoppers can photograph or screenshot one or more lists and its Sparky agent merges them into a single digital list. The app checks local stock, shows the aisle, and a Shop to Light feature lights up the item's shelf. Express orders placed by 4 p.m. on Dec 24 are described as arriving by 5 p.m.",
+   "relevance": "Screenshot-to-list is close to Kora's screenshot-to-calendar and photo-based meal planning, and Walmart sells in both of Kora's markets. Families will expect any list Kora makes to flow straight into a store, not just sit on the screen.",
+   "take": "Walmart now reads your scribbled lists and turns on the shelf lights for you. Cute, but it only works inside Walmart, so Kora's edge is the list that shops anywhere.",
+   "runtu": "Merging the kids' wish list with my grocery list is the part I'd use. Making me drive to the store less is the part I'd pay for.",
+   "zh": {
+    "published": "12月17日",
+    "title": "沃尔玛 Sparky 能把几张清单的照片或截图合成一张购物清单，还会点亮货架",
+    "summary": "沃尔玛 12 月 16 日的节日文章说，顾客拍下或截图一张或多张清单，Sparky 代理就会把它们合并成一份电子清单。App 可查本地库存、显示货架通道，Shop to Light 功能还会点亮商品所在的货架。12 月 24 日下午 4 点前下的 Express 订单，描述为当天下午 5 点前送达。",
+    "relevance": "截图生成清单和 Kora 的截图加日程、拍照做膳食计划很接近，而沃尔玛在 Kora 的两个市场都有业务。家庭会默认 Kora 生成的清单能直接进商店下单，而不是只显示在屏幕上。",
+    "take": "沃尔玛现在能读懂你潦草的清单，还帮你开货架灯。挺可爱，但只在沃尔玛里好使，Kora 的优势是清单去哪家店都能买。",
+    "runtu": "把孩子的愿望单和我的买菜单合在一起，这个我会用。让我少跑一趟超市，这个我愿意花钱。"
+   },
+   "id": "2026-12-18-03"
+  },
+  {
+   "date": "2026-12-18",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Adobe",
+   "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+   "published": "Dec 16",
+   "title": "Adobe gives retailers tools to spot personal AI agents and offer them their own prices, and says 1 in 10 agent page visits hit an error",
+   "summary": "Adobe added tools to its CX Enterprise suite that let brands see agent traffic, fix where agents get stuck, and use a Commerce Business Agent to offer agents tailored products, pricing and promotions through the Personal Agent Protocol, which Meta's Muse uses. Adobe's Cyber Monday data showed about one in ten agent-visited retail pages and one in eight agent searches hit errors. No release date or pricing was given.",
+   "relevance": "Kora's agent orders groceries and books things for families, so retailers building an 'agent door' could make those orders smoother. It also means stores will start pricing for agents differently, and Kora should know which protocol gets it through.",
+   "take": "Adobe found that agents fail on one page in ten, so naturally it is selling a fix to the stores. Kora should pick its protocols early, before the good prices go only to Muse.",
+   "runtu": "If stores give the robot a better price than me, I want my robot. Just don't let it buy the wrong size of diapers.",
+   "zh": {
+    "published": "12月16日",
+    "title": "Adobe 推出工具，让零售商识别个人 AI 代理并给它们单独报价，还称每 10 个代理访问的页面就有 1 个出错",
+    "summary": "Adobe 在 CX Enterprise 套件里新增工具，帮品牌看到代理流量、修复代理卡住的地方，并通过 Commerce Business Agent 经由 Meta Muse 也在用的 Personal Agent Protocol，向代理提供定制商品、价格和促销。Adobe 的网络星期一数据显示，约十分之一被代理访问的零售页面、八分之一的代理搜索出错。未公布上线时间和价格。",
+    "relevance": "Kora 的代理会替家庭买菜、预订，零售商给代理开“专用门”可能让这些订单更顺。但这也意味着商店会对代理单独定价，Kora 需要清楚用哪个协议才能进门。",
+    "take": "Adobe 发现代理每十个页面就挂一个，于是顺手把修理工具卖给商店。Kora 最好早点选好协议，别等好价格都只给 Muse。",
+    "runtu": "要是商店给机器人的价比给我的还好，那我要机器人。别让它买错尿布尺码就行。"
+   },
+   "id": "2026-12-18-04"
+  },
+  {
+   "date": "2026-12-18",
+   "rank": 5,
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "The Shelby Report",
+   "url": "https://theshelbyreport.com/2026/12/18/holiday-cooks-will-let-ai-plan-the-meal-to-a-point-grocers-roll-out-budget-feasts/",
+   "published": "Dec 17",
+   "title": "Holiday cooks' top fear about AI meal plans: it won't understand family traditions",
+   "summary": "Curion polls from Nov 11 to 19 found 41% worried most that AI wouldn't understand family traditions or guest preferences, more than twice any other concern. 35% would trust AI with nothing for the holiday meal, and 28% would never let it handle the main roast. Only 15% would let it make the shopping list.",
+   "relevance": "Kora's meal planning lives in the family kitchen, so remembering a family's own dishes and guests is the trust gap to close. A plan that starts from 'what we always make' beats a clever new recipe.",
+   "take": "People don't fear AI will poison the turkey, they fear it will forget grandma's stuffing. Memory is the feature, creativity is the garnish.",
+   "runtu": "Yes. Don't invent a new dinner, just remember the one we make every year and tell me what to buy.",
+   "zh": {
+    "published": "12月17日",
+    "title": "节日掌勺人对 AI 做菜单的头号担心：它不懂家里的传统",
+    "summary": "Curion 在 11 月 11 日至 19 日的调查发现，41% 的人最担心 AI 不理解家庭传统或客人口味，是其他任何顾虑的两倍多。35% 的人节日大餐什么都不放心交给 AI，28% 绝不让它碰主菜烤肉。只有 15% 愿意让它列购物清单。",
+    "relevance": "Kora 的膳食计划就在家庭厨房里，记住一家人自己的菜和常来的客人，就是要补上的信任缺口。从“我们每年都做的那几道”出发的计划，胜过花哨的新菜谱。",
+    "take": "大家不怕 AI 把火鸡做坏，怕的是它忘了奶奶的馅料。记性才是主菜，创意只是摆盘。",
+    "runtu": "对。别给我发明新菜，记住我们每年那一桌，再告诉我该买什么就够了。"
+   },
+   "id": "2026-12-18-05"
+  }
+ ]
+}

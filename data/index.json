@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-18",
+   "number": 54,
+   "headline": "Truecaller buys an AI that makes your calls, while grocery shoppers let AI fill the cart but keep the card",
+   "brief": "Truecaller is buying TaskGenie, maker of the hiRobin phone-call agent. A new survey says half of US grocery shoppers use AI, but almost nobody lets it check out unreviewed. Walmart's Sparky now merges photographed lists, and Adobe is building retailer tools for personal agents.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "Truecaller 买下一个替你打电话的 AI，买菜的人让 AI 装车却不交出银行卡",
+    "brief": "Truecaller 将收购通话代理 hiRobin 的开发商 TaskGenie。新调查显示一半美国买菜者用 AI，但几乎没人让它不经检查就结账。沃尔玛 Sparky 能合并拍下的清单，Adobe 则在为零售商打造对接个人代理的工具。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-17",
    "number": 53,
    "headline": "Google makes Gemini for Home talk less, Alexa moves into your photo library, and Muse puts on glasses",
