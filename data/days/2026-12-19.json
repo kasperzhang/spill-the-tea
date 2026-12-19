@@ -1,0 +1,127 @@
+{
+ "issue": {
+  "id": "2026-12-19",
+  "number": 55,
+  "headline": "Claude Duet starts texting you first, OpenAI opens a Shanghai hardware shop, and Apple's doorbell reaches Canada",
+  "brief": "A quiet Saturday. Anthropic's Claude Duet, an agent that sends a morning brief and messages you only when something needs attention, is out of preview and switched on for Team plans. OpenAI set up a Shanghai company to source parts for its own devices, Apple's LG-made doorbell, lock and thermostat went on sale in the US and Canada, and HomeView code hints at a beta program.",
+  "generated_at": "Daily run",
+  "item_count": 4,
+  "zh": {
+   "headline": "Claude Duet 开始主动给你发消息，OpenAI 在上海开了硬件采购公司，苹果门铃卖到了加拿大",
+   "brief": "周六消息不多。Anthropic 的 Claude Duet 结束预览，并对 Team 方案默认开启；它每天早上发晨报，只在有事时才找你。OpenAI 在上海成立公司为自家设备采购零部件，苹果与 LG 合作的门铃、门锁和温控器在美加开卖，HomeView 代码也暗示测试版计划要来了。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/claude-duet",
+   "published": "Dec 10",
+   "title": "Anthropic's Claude Duet leaves preview: an agent app that messages you first, and switched on for Team plans on Dec 17",
+   "summary": "Claude Duet is Anthropic's proactive agent app. It sends a morning brief across connected apps, messages you during the day only when something needs attention, schedules meetings and flags calendar conflicts. It left research preview on Dec 10, is included in Pro, Max, Ultra and Team plans, and turned on for Team organizations on Dec 17 unless an owner opted out.",
+   "relevance": "The pattern is Kora's pitch in work clothes: one calm thread that watches the calendar and speaks up only when it matters. It runs on iPhone, Android, Mac and the web, but Anthropic's own guide only describes app control on the Mac, so it does not drive your phone. It also admits personal errands like booking tickets are less developed than work tasks.",
+   "take": "Anthropic built a chief of staff for founders and then wrote in the fine print that it's still bad at booking tickets. Family errands are the open lane; Kora should own the morning brief for the household before someone ports this one home.",
+   "runtu": "My morning brief is a lunchbox, a permission slip and a missing shoe. If an agent can tell me which one matters at 7:40, I don't care whose logo is on it.",
+   "deep_analysis": {
+    "what": "Claude Duet runs as a separate app where you message Claude like a person and it can start work before you ask. It connects to Gmail, Google Calendar, Google Drive, Slack and work tools, buys through Stripe's Link with a virtual card in supported countries, and works in a cloud browser so your phone can stay off. It asks before important actions like sending email, and always asks before paying. It is not available in the EEA, UK or Switzerland.",
+    "impact": "OpenAI's Dots, Google's free Gemini agent and now Claude Duet all sell the same idea: an assistant that watches your inbox and calendar and messages you first. Families will meet this idea at work before they meet it at home, which raises the bar for what a kitchen display should notice on its own. Anthropic's own page says personal errands are weaker than work tasks, so the family version of this pattern is still open.",
+    "next": [
+     "Compare Kora's daily summary with Duet's morning brief: what does Kora flag without being asked?",
+     "Borrow the approval-card pattern (recommendation plus 'Allow once') for Kora Plus calls and purchases.",
+     "Watch whether Anthropic adds family or personal-errand connectors, which would put it closer to Kora's lane."
+    ]
+   },
+   "zh": {
+    "published": "12月10日",
+    "title": "Anthropic 的 Claude Duet 结束预览：会主动给你发消息的代理应用，12 月 17 日起对 Team 方案默认开启",
+    "summary": "Claude Duet 是 Anthropic 的主动式代理应用。它每天早上汇总各个已连接应用里的要事，白天只在有事需要你处理时才发消息，还能安排会议、提醒日程冲突。它 12 月 10 日结束研究预览，包含在 Pro、Max、Ultra 和 Team 方案里；12 月 17 日起，Team 组织默认开启，除非管理员选择关闭。",
+    "relevance": "这套思路就是穿上职场外套的 Kora：一个安静的对话窗口，盯着日程，只在要紧时开口。它有 iPhone、Android、Mac 和网页版，但官方指南只写了在 Mac 上能操作应用，所以它并不会接管你的手机。官方也承认，订票这类个人杂事还不如工作任务成熟。",
+    "take": "Anthropic 给创业者造了个幕僚长，又在小字里承认它订票还不太行。家庭杂事这条道还空着，Kora 应该趁别人把它搬回家之前，先把“全家晨报”占下来。",
+    "runtu": "我家的晨报是饭盒、回执单和一只找不到的鞋。哪个代理能在七点四十告诉我先管哪一样，我才不在乎它是谁家的。",
+    "deep_analysis": {
+     "what": "Claude Duet 是一个独立应用，你像给人发消息一样跟 Claude 聊，它也可以不等你开口就先干活。它能连接 Gmail、Google 日历、Google Drive、Slack 和一些办公工具，在支持的国家可以用 Stripe 的 Link 虚拟卡购物，并在云端浏览器里操作，你的手机不用一直开着。发邮件等重要操作前会先问你，付款前一定会问。欧洲经济区、英国和瑞士暂不可用。",
+     "impact": "OpenAI 的 Dots、谷歌免费的 Gemini 代理，再加上 Claude Duet，卖的是同一个想法：盯着你的邮箱和日程、主动来找你的助手。很多家长会先在公司用上它，再回家看厨房那块屏，自然会期待屏幕也能自己发现问题。Anthropic 自己说个人杂事比工作任务弱，家庭版的这个位置还空着。",
+     "next": [
+      "对照 Duet 的晨报看看 Kora 的每日摘要：不用问，Kora 会主动提醒什么？",
+      "借鉴它的审批卡片（附建议加“仅此一次允许”），用在 Kora Plus 打电话和下单上。",
+      "关注 Anthropic 是否加入家庭或个人杂事类连接器，那会让它离 Kora 的赛道更近。"
+     ]
+    }
+   },
+   "date": "2026-12-19",
+   "id": "2026-12-19-01"
+  },
+  {
+   "rank": 2,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "MENAFN (citing Reuters)",
+   "url": "https://menafn.com/1112111471/Openai-Sets-Up-Shanghai-Subsidiary-To-Support-Its-Hardware-Supply-Chain",
+   "published": "Dec 14",
+   "title": "OpenAI sets up a Shanghai supply-chain company to source parts for its consumer hardware",
+   "summary": "OpenAI confirmed to Reuters that Aolian (Shanghai) Supply Chain Management, registered Oct 12 in Shanghai's free trade zone with 500,000 yuan of capital, was created to help its hardware supply chain. Reuters, citing The Information, says Luxshare was enlisted to assemble a pocket AI device and Goertek was approached for parts. OpenAI has not given a launch date or price.",
+   "relevance": "The ChatGPT maker is building a supply chain for its own devices, using the same Apple suppliers that build much of the smart home world. Another AI-first gadget is coming, and it will set expectations for what a home assistant can do without a screen.",
+   "take": "OpenAI spent two years teasing a mystery gadget and its first concrete product is a company registration with 500,000 yuan of capital. Still, the Apple supplier list is the tell; Kora should assume a polished ChatGPT device by the time it plans its next hardware generation.",
+   "runtu": "A pocket gadget won't show my whole family's week on the fridge. I'll worry when it can remind my kid about hockey without me forwarding the email.",
+   "zh": {
+    "published": "12月14日",
+    "title": "OpenAI 在上海成立供应链公司，为自家消费硬件采购零部件",
+    "summary": "OpenAI 向路透社确认，Aolian (Shanghai) Supply Chain Management 公司10 月 12 日在上海自贸区注册，注册资本 50 万元人民币，用于支持其硬件供应链。路透社援引 The Information 称，立讯精密被找来组装一款口袋 AI 设备，歌尔也被接洽供应零部件。OpenAI 尚未公布发布日期或价格。",
+    "relevance": "ChatGPT 的公司在给自家设备搭供应链，用的正是为大半个智能家居行业代工的苹果供应商。又一款 AI 优先的硬件要来了，它会重新定义大家对“没屏幕的家庭助手”能做什么的期待。",
+    "take": "OpenAI 吊了两年胃口，第一件看得见的“产品”是一张注册资本 50 万的营业执照。不过供应商名单说明一切：Kora 规划下一代硬件时，就该假设市面上已经有一台精致的 ChatGPT 设备了。",
+    "runtu": "一个口袋小玩意儿可没法把全家一周的安排贴在冰箱上。等它能不用我转发邮件就提醒孩子去打冰球，我再担心吧。"
+   },
+   "date": "2026-12-19",
+   "id": "2026-12-19-02"
+  },
+  {
+   "rank": 3,
+   "topic": "smarthome",
+   "priority": "watch",
+   "source": "Digital Trends",
+   "url": "https://digitaltrends.com/home/apple-home-collection-lg-accessories-on-sale",
+   "published": "Dec 17",
+   "title": "Apple's LG-made Home Collection goes on sale in the US and Canada, from a $39.95 sensor to a $399.95 floodlight cam",
+   "summary": "Seven Apple Home Collection accessories made by LG went on sale Dec 16: a video doorbell, three cameras, a smart deadbolt, a thermostat and a temperature sensor, priced from $39.95 to $399.95 in the US. Most are sold in both the US and Canada. One-tap pairing needs iOS 27.3, and some features need a home hub such as HomeView, HomePod or Apple TV.",
+   "relevance": "Apple now sells the doorbell, the lock and the thermostat that HomeView controls, in Canada too. Families who buy into that set will expect their kitchen screen to show who is at the door, which is a gap for any display outside Apple's walls.",
+   "take": "Apple took the 'it just works' slogan and stapled a deadbolt to it, provided you also own the $299 screen to run it. Kora doesn't need its own doorbell; it needs to show someone else's doorbell well.",
+   "runtu": "$350 for a lock is a lot of grocery money. What I'd actually use this week is seeing the delivery person on the kitchen screen while my hands are in the dough.",
+   "zh": {
+    "published": "12月17日",
+    "title": "苹果与 LG 合作的 Home Collection 在美加开卖，从 39.95 美元的传感器到 399.95 美元的泛光灯摄像头",
+    "summary": "由 LG 生产的七款苹果 Home Collection 配件 12 月 16 日开卖：一款可视门铃、三款摄像头、一把智能门锁、一台温控器和一个温度传感器，美国售价 39.95 到 399.95 美元。大部分在美国和加拿大同时销售。一键配对需要 iOS 27.3，部分功能需要 HomeView、HomePod 或 Apple TV 作为家庭中枢。",
+    "relevance": "苹果现在连 HomeView 要控制的门铃、门锁和温控器都自己卖了，而且加拿大也有。买了这一整套的家庭，会默认厨房屏能显示谁在门口，这对苹果生态之外的屏幕是个缺口。",
+    "take": "苹果把“开箱即用”的口号钉在了一把门锁上，前提是你还得买那块 299 美元的屏来管它。Kora 不用自己造门铃，但得把别人家的门铃显示好。",
+    "runtu": "一把锁 350 美元，够买好多菜了。这周我真用得上的，是手上还沾着面粉时，能在厨房屏上看到送货员。"
+   },
+   "date": "2026-12-19",
+   "id": "2026-12-19-03"
+  },
+  {
+   "rank": 4,
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon/",
+   "published": "Dec 16",
+   "title": "Code in tvOS 27.4 hints that Apple's HomeView will finally get a beta program",
+   "summary": "The first tvOS 27.4 beta has an unused 'HomeViewBeta' flag, and Apple's beta enrollment system now lists home accessories as a platform. HomeView is Apple's only major product without beta software, which caused trouble when the iOS 27.3 beta could not work properly with it. A beta is more likely after the holidays, possibly in early January.",
+   "relevance": "Apple is still building basic plumbing for HomeView a month after launch. Kora's faster update cycle is a real advantage while Apple's kitchen screen waits on its release process.",
+   "take": "A month in, Apple's kitchen screen still can't get early access to its own updates. Every week Apple spends on plumbing is a week Kora can ship features without asking anyone.",
+   "runtu": "I don't want to beta test my kitchen. I just want the timer to work when the pasta is on.",
+   "zh": {
+    "published": "12月16日",
+    "title": "tvOS 27.4 代码暗示苹果 HomeView 终于要有测试版计划了",
+    "summary": "tvOS 27.4 第一个测试版里有一个没启用的“HomeViewBeta”开关，苹果的测试版注册系统也把家居配件列为支持平台。HomeView 是苹果唯一没有测试版软件的主要产品，此前 iOS 27.3 测试版就因此无法和它正常配合。测试版更可能在假期之后推出，也许是 1 月初。",
+    "relevance": "上市一个月，苹果还在给 HomeView 补基础管线。在苹果厨房屏等发布流程的时候，Kora 更快的更新节奏就是实打实的优势。",
+    "take": "上市一个月，苹果的厨房屏连自家更新都还没法抢先试。苹果多修一周管道，Kora 就多一周可以不看别人脸色地发新功能。",
+    "runtu": "我可不想在自家厨房里当测试员。我只要煮面的时候计时器别掉链子。"
+   },
+   "date": "2026-12-19",
+   "id": "2026-12-19-04"
+  }
+ ]
+}

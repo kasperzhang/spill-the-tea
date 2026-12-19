@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-19",
+   "number": 55,
+   "headline": "Claude Duet starts texting you first, OpenAI opens a Shanghai hardware shop, and Apple's doorbell reaches Canada",
+   "brief": "A quiet Saturday. Anthropic's Claude Duet, an agent that sends a morning brief and messages you only when something needs attention, is out of preview and switched on for Team plans. OpenAI set up a Shanghai company to source parts for its own devices, Apple's LG-made doorbell, lock and thermostat went on sale in the US and Canada, and HomeView code hints at a beta program.",
+   "generated_at": "Daily run",
+   "item_count": 4,
+   "zh": {
+    "headline": "Claude Duet 开始主动给你发消息，OpenAI 在上海开了硬件采购公司，苹果门铃卖到了加拿大",
+    "brief": "周六消息不多。Anthropic 的 Claude Duet 结束预览，并对 Team 方案默认开启；它每天早上发晨报，只在有事时才找你。OpenAI 在上海成立公司为自家设备采购零部件，苹果与 LG 合作的门铃、门锁和温控器在美加开卖，HomeView 代码也暗示测试版计划要来了。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-18",
    "number": 54,
    "headline": "Truecaller buys an AI that makes your calls, while grocery shoppers let AI fill the cart but keep the card",
