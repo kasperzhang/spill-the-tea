@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-20",
+   "number": 56,
+   "headline": "AI agents have made 2.6 million calls to US businesses, Google's 80-second callers lead the pack, and Muse moves onto Windows",
+   "brief": "A quiet Sunday. Pindrop says AI agents have placed more than 2.6 million calls to US businesses since July, and banks like Wells Fargo now treat what an agent does as the customer's own act. Invoca finds agent calls up 158% this year, with Google's short price checks making 80% of them. Meta's Muse also got a Windows app that can work on your files with permission.",
+   "generated_at": "Daily run",
+   "item_count": 3,
+   "zh": {
+    "headline": "AI 代理已给美国商家打了 260 万通电话，谷歌的 80 秒来电领跑，Muse 搬上 Windows",
+    "brief": "周日消息不多。Pindrop 称 7 月以来 AI 代理给美国商家打了超过 260 万通电话，富国银行等已把代理的操作算作客户本人行为。Invoca 发现代理来电今年涨了 158%，其中八成是谷歌的短问价电话。Meta 的 Muse 还推出了 Windows 应用，经同意可以处理你的文件。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-19",
    "number": 55,
    "headline": "Claude Duet starts texting you first, OpenAI opens a Shanghai hardware shop, and Apple's doorbell reaches Canada",

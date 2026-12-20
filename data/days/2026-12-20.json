@@ -1,0 +1,104 @@
+{
+ "issue": {
+  "id": "2026-12-20",
+  "number": 56,
+  "headline": "AI agents have made 2.6 million calls to US businesses, Google's 80-second callers lead the pack, and Muse moves onto Windows",
+  "brief": "A quiet Sunday. Pindrop says AI agents have placed more than 2.6 million calls to US businesses since July, and banks like Wells Fargo now treat what an agent does as the customer's own act. Invoca finds agent calls up 158% this year, with Google's short price checks making 80% of them. Meta's Muse also got a Windows app that can work on your files with permission.",
+  "generated_at": "Daily run",
+  "item_count": 3,
+  "zh": {
+   "headline": "AI 代理已给美国商家打了 260 万通电话，谷歌的 80 秒来电领跑，Muse 搬上 Windows",
+   "brief": "周日消息不多。Pindrop 称 7 月以来 AI 代理给美国商家打了超过 260 万通电话，富国银行等已把代理的操作算作客户本人行为。Invoca 发现代理来电今年涨了 158%，其中八成是谷歌的短问价电话。Meta 的 Muse 还推出了 Windows 应用，经同意可以处理你的文件。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-20",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "Emergent (citing BBC)",
+   "url": "https://emergent.sh/news/ai-bots-phone-call-centres-firms-reacting",
+   "published": "Dec 20",
+   "title": "AI agents have placed more than 2.6 million calls to US businesses since July, and banks are writing the rules against the customer",
+   "summary": "Pindrop says more than 2.6 million calls made by AI agents have reached the US businesses it monitors since July. Wells Fargo changed its terms so anything an AI agent does is deemed authorised by the customer, and HSBC told users not to share logins with bots. Rather than hang up, some firms plan to send bot calls to a low-priority queue or to their own AI agent.",
+   "relevance": "Kora Plus sells AI calls for reservations and inquiries, so it is now one of millions of bot callers businesses are learning to sort. If Kora's calls land in the slow queue, families feel it as a booking that never happened.",
+   "take": "Two years ago the bot was the scammer. Now it's the customer, and the bank's reply is a terms update that says 'your robot, your problem.' Kora's calls need to sound like the good kind on the first ring: say who it is, why it's calling, and hang up fast.",
+   "runtu": "I don't care which queue it lands in, I care whether the dentist got the message. Tell me in plain words if the call failed, so I can still pick up the phone myself before Monday.",
+   "deep_analysis": {
+    "what": "The report, citing the BBC, says Pindrop has seen more than 2.6 million AI agent calls reach the US businesses it monitors since July, with a small uptick to more than 1,000 a month per business after Meta's Muse started calling. One bot rang 60 financial institutions more than 350 times for reasons Pindrop could not work out. A major US healthcare provider says bots now reach 3% of its consumer calls and 20% of its business-to-business calls.",
+    "impact": "Businesses are no longer asking whether to accept AI callers but which ones to serve first. Banks are moving liability onto the customer, and call centres are building separate lanes for bots. For a family product that makes calls, trust is now decided on the receiving end, by how the call sounds and how short it is.",
+    "next": [
+     "Check that every Kora Plus call opens by saying it is an AI calling for a named family, and states the ask in one sentence.",
+     "Track how often Kora calls end without an answer or get transferred, and show families a clear 'call failed, here's the number' fallback.",
+     "Keep Kora Plus calls away from banks and account logins, where terms now put every agent action on the customer."
+    ]
+   },
+   "zh": {
+    "published": "12月20日",
+    "title": "7 月以来 AI 代理给美国商家打了超过 260 万通电话，银行开始把规矩写成对客户不利",
+    "summary": "Pindrop 称，自 7 月以来，它监测的美国商家共接到超过 260 万通 AI 代理打来的电话。富国银行修改条款，AI 代理做的任何操作都视为客户本人授权；汇丰也提醒用户别把登录信息交给机器人。一些公司不打算直接挂断，而是把机器人来电放进低优先级队列，或转给自家 AI 代理。",
+    "relevance": "Kora Plus 卖的就是 AI 代打订位和咨询电话，现在它成了商家正在学着分拣的几百万个机器人来电之一。要是 Kora 的电话被分进慢队列，家长感受到的就是一个没订上的位子。",
+    "take": "两年前机器人是骗子，现在机器人是顾客，银行的回应是一纸条款：“你家的机器人，你自己兜着。”Kora 的电话得在第一声就听起来像好人：报家门、说来意、说完就挂。",
+    "runtu": "我不管它排在哪个队里，我只关心牙医有没有收到。电话没打成就直说，我周一前还能自己打过去。",
+    "deep_analysis": {
+     "what": "这篇报道援引 BBC 称，Pindrop 自 7 月以来在其监测的美国商家那里看到超过 260 万通 AI 代理来电；Meta 的 Muse 开始打电话后，每家商家每月的量小幅升到 1000 通以上。有一个机器人给 60 家金融机构打了 350 多次电话，Pindrop 也说不清原因。美国一家大型医疗机构说，机器人已占其消费者来电的 3%、企业间来电的 20%。",
+     "impact": "商家已经不再纠结要不要接 AI 来电，而是在排先服务谁。银行把责任推给客户，呼叫中心给机器人单开通道。对一个替家庭打电话的产品来说，信任现在由接电话的一方决定：听起来像不像正经来电，说得够不够短。",
+     "next": [
+      "确认每通 Kora Plus 电话开头都说明自己是 AI、代表哪个家庭，一句话讲清诉求。",
+      "统计 Kora 电话没人接或被转走的比例，并给家长一个清楚的“没打通，号码在这”的兜底。",
+      "Kora Plus 电话避开银行和账户登录类场景，那里的条款已把代理的每个动作算在客户头上。"
+     ]
+    }
+   },
+   "id": "2026-12-20-01"
+  },
+  {
+   "date": "2026-12-20",
+   "rank": 2,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Invoca via PR Newswire",
+   "url": "https://lifestyle.capitolhilltimes.com/story/1072171/ai-agent-calls-to-businesses-jump-158-as-bots-shop-for-consumers-invoca-finds/",
+   "published": "Dec 16",
+   "title": "Calls from personal AI agents rose 158% this year, and Google's Ask for Me placed 80% of them",
+   "summary": "Invoca says calls from personal AI agents to its customers grew 158% from January to November. In 29 million inbound calls from Sept 1 to Dec 1, it found about 3,800 agent calls, or 1.3 per 10,000. Google's Ask for Me made 80% of them with short price checks of about 80 seconds, while calls Invoca attributes to Meta's Muse ran nearly three times longer.",
+   "relevance": "The numbers show AI calling is growing fast but is still tiny, and Google owns it with short, single-question calls. That is a useful template for Kora Plus: one clear ask per call, done in under two minutes.",
+   "take": "Google calls, asks the price and hangs up in 80 seconds; Muse settles in like it's visiting for the holidays, with one in seven calls past ten minutes. Short wins: Kora should be the 80-second guest.",
+   "runtu": "Most of my calls are 'are you open Saturday' and 'can we move the 4 o'clock.' If the AI does those two well, it has already saved my lunch break.",
+   "zh": {
+    "published": "12月16日",
+    "title": "个人 AI 代理来电今年涨了 158%，其中八成是谷歌 Ask for Me 打的",
+    "summary": "Invoca 称，1 月到 11 月，个人 AI 代理打给其客户的电话增长了 158%。在 9 月 1 日至 12 月 1 日的 2900 万通来电中，它找出约 3800 通代理来电，即每万通约 1.3 通。谷歌 Ask for Me 占了 80%，多是约 80 秒的问价电话；Invoca 认定来自 Meta Muse 的电话时长接近三倍。",
+    "relevance": "数据说明 AI 代打电话增长快但盘子还很小，而且谷歌靠短平快的单问题电话占了大头。这给 Kora Plus 一个好模板：一通电话只办一件事，两分钟内说完。",
+    "take": "谷歌打过去问个价，80 秒就挂；Muse 一坐下就像来过节的亲戚，七通里有一通超过十分钟。短的赢：Kora 要当那个 80 秒的客人。",
+    "runtu": "我打的电话大多是“周六开门吗”和“四点那个能不能改时间”。AI 把这两件事办好，我的午休就保住了。"
+   },
+   "id": "2026-12-20-02"
+  },
+  {
+   "date": "2026-12-20",
+   "rank": 3,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/meta-muse-windows-global-expansion/",
+   "published": "Dec 16",
+   "title": "Meta's Muse agent gets a free Windows app that can search your files and drive your PC, with permission",
+   "summary": "Meta's Muse agent now has a free desktop app in the Microsoft Store for x64 and ARM64 PCs on Windows 10 or later. With permission it can search and edit local files, click through apps and take screenshots, and users can exclude folders or apps. Meta says it asks before making purchases or sending messages, and tasks can keep running in Muse's cloud computer after the PC is off.",
+   "relevance": "Muse is now on phones, PCs, glasses and cars, so families can reach the same agent from almost any screen in the house. Kora's edge has to be the shared family view on the counter, not just another place to type a request.",
+   "take": "Muse has now moved into every room except the kitchen, and it asks for the keys to your hard drive on the way in. Kora's opening is simple: be the one screen the whole family uses, not one more app on the work laptop.",
+   "runtu": "The family computer is where the homework lives. I'd want very clear folder limits before any agent goes poking around in there.",
+   "zh": {
+    "published": "12月16日",
+    "title": "Meta 的 Muse 代理推出免费 Windows 应用，经同意能搜文件、操作电脑",
+    "summary": "Meta 的 Muse 代理在微软商店上架免费桌面应用，支持 Windows 10 及以上的 x64 和 ARM64 电脑。经用户同意，它能搜索和编辑本地文件、在应用里点来点去、截屏，用户也可以把某些文件夹或应用排除在外。Meta 说它在购物或代发消息前会先征求同意，电脑关机后任务还能在 Muse 的云端电脑上继续跑。",
+    "relevance": "Muse 现在已经在手机、电脑、眼镜和车上，家里几乎每块屏都能找到同一个代理。Kora 的优势得是台面上那块全家共用的视图，而不只是又一个能打字提需求的地方。",
+    "take": "Muse 已经搬进了除厨房以外的每个房间，进门还顺手要了你硬盘的钥匙。Kora 的机会很简单：做全家都用的那一块屏，而不是工作笔记本上又一个应用。",
+    "runtu": "家里那台电脑上全是孩子的作业。哪个代理想进去翻，先把能碰的文件夹说清楚。"
+   },
+   "id": "2026-12-20-03"
+  }
+ ]
+}
