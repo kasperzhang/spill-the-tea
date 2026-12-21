@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-21",
+   "number": 57,
+   "headline": "Meta's Muse starts telling Instagram what you like, Skylight puts screenshot-to-calendar behind Plus, and Gemini books a real table",
+   "brief": "Meta is rolling out an Interests connector that shares summaries of what people tell Muse with Facebook and Instagram, with ad use from March 31, 2027 at the earliest. Skylight added a Shortcut bar that imports schedules from photos and menus from PDFs, for Calendar Plus only. A ZDNET writer had Google's free Gemini agent book a real 6:30 p.m. table, KaiCalls sells phone numbers to any AI agent, and ChatGPT's Dots reach the Apple Watch.",
+   "generated_at": "Daily run",
+   "item_count": 5,
+   "zh": {
+    "headline": "Meta 的 Muse 开始向 Instagram 汇报你的喜好，Skylight 把截图建日程锁进 Plus，Gemini 真订到了一张桌",
+    "brief": "Meta 正在推出“兴趣”连接器，把用户和 Muse 聊出的兴趣摘要共享给 Facebook 和 Instagram，最早 2027 年 3 月 31 日起用于广告。Skylight 新增 Shortcut 输入栏，能从照片导入日程、从 PDF 导入菜单，但只给 Calendar Plus 用户。ZDNET 作者让谷歌免费的 Gemini 代理订到了真实的 6:30 晚餐位，KaiCalls 开始给任何 AI 代理卖电话号码，ChatGPT 的 Dots 也上了 Apple Watch。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-20",
    "number": 56,
    "headline": "AI agents have made 2.6 million calls to US businesses, Google's 80-second callers lead the pack, and Muse moves onto Windows",

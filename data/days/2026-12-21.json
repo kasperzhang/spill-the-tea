@@ -1,0 +1,150 @@
+{
+ "issue": {
+  "id": "2026-12-21",
+  "number": 57,
+  "headline": "Meta's Muse starts telling Instagram what you like, Skylight puts screenshot-to-calendar behind Plus, and Gemini books a real table",
+  "brief": "Meta is rolling out an Interests connector that shares summaries of what people tell Muse with Facebook and Instagram, with ad use from March 31, 2027 at the earliest. Skylight added a Shortcut bar that imports schedules from photos and menus from PDFs, for Calendar Plus only. A ZDNET writer had Google's free Gemini agent book a real 6:30 p.m. table, KaiCalls sells phone numbers to any AI agent, and ChatGPT's Dots reach the Apple Watch.",
+  "generated_at": "Daily run",
+  "item_count": 5,
+  "zh": {
+   "headline": "Meta 的 Muse 开始向 Instagram 汇报你的喜好，Skylight 把截图建日程锁进 Plus，Gemini 真订到了一张桌",
+   "brief": "Meta 正在推出“兴趣”连接器，把用户和 Muse 聊出的兴趣摘要共享给 Facebook 和 Instagram，最早 2027 年 3 月 31 日起用于广告。Skylight 新增 Shortcut 输入栏，能从照片导入日程、从 PDF 导入菜单，但只给 Calendar Plus 用户。ZDNET 作者让谷歌免费的 Gemini 代理订到了真实的 6:30 晚餐位，KaiCalls 开始给任何 AI 代理卖电话号码，ChatGPT 的 Dots 也上了 Apple Watch。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-21-01",
+   "date": "2026-12-21",
+   "rank": 1,
+   "topic": "agents",
+   "priority": "high",
+   "source": "WinFuture",
+   "url": "https://winfuture.de/news,163450.html",
+   "published": "Dec 21",
+   "title": "Meta's Muse will share summaries of your interests with Facebook and Instagram, and ads can use them from March 31, 2027",
+   "summary": "Meta is rolling out an Interests connector that sends summaries of users' hobbies and shopping preferences from Muse to Facebook and Instagram for content, product suggestions and ads. It is on by default for new users with a linked profile, while existing users must turn it on. When Muse launched in September, Meta said conversations would stay out of its ad systems.",
+   "relevance": "Kora asks families to share calendars, fridge photos and shopping lists. As the biggest free agent starts feeding ads, a clear 'your family data never trains ads' promise becomes a selling point Kora can actually make.",
+   "take": "Free agent, meet the invoice. Meta promised the chats stayed out of ads, then built a pipe called 'Interests.' Kora should put its no-ads promise on the box, in big letters, before parents start asking.",
+   "runtu": "I mostly care that I can find the off switch. If turning it off doesn't erase what's already shared, I'll keep my kids' birthday plans off any app that sells ads.",
+   "deep_analysis": {
+    "what": "The connector shares summaries of interests, not full transcripts, and Meta says it excludes highly sensitive topics such as religion, politics and sexual orientation. Users can view the summary, ask Muse to edit or delete entries, set rules, or disconnect it in settings. Turning it off only stops future sharing, and once enabled it can draw on older chats.",
+    "impact": "Agents that know a household's meals, schedules and purchases are now worth more as ad signals than as subscriptions. Meta's AI product chief would not promise that people who opt out keep the same features, prices or limits. That makes privacy a visible trade-off for families, and a real point of difference for paid devices.",
+    "next": [
+     "Write one plain sentence for the Kora site and setup screen saying family data is never used for ads, and check that it holds for every partner.",
+     "Add a simple 'what Kora remembers' page in the app where parents can see and delete stored details.",
+     "Prepare a short comparison answer for sales and support when families ask how Kora differs from free agents like Muse."
+    ]
+   },
+   "zh": {
+    "published": "12月21日",
+    "title": "Meta 的 Muse 要把你的兴趣摘要分享给 Facebook 和 Instagram，最早 2027 年 3 月 31 日起用于广告",
+    "summary": "Meta 正在推出“兴趣”连接器，把用户在 Muse 里流露的爱好和购物偏好摘要发给 Facebook 和 Instagram，用于内容、商品推荐和广告。已关联账号的新用户默认开启，老用户需要手动打开。而 Muse 9 月上线时，Meta 曾说对话内容不会进入广告系统。",
+    "relevance": "Kora 让家庭交出日历、冰箱照片和购物清单。最大的免费代理开始给广告供数据，“家庭数据绝不用于广告”这句话，就成了 Kora 真能说出口的卖点。",
+    "take": "免费代理，账单到了。当初说聊天不进广告，转手就修了条叫“兴趣”的管道。Kora 该把“不做广告”印在包装盒上，赶在家长开口问之前。",
+    "runtu": "我只关心关掉的开关好不好找。要是关了也删不掉已经分享出去的，那孩子的生日安排，我不会放进任何卖广告的应用里。",
+    "deep_analysis": {
+     "what": "连接器共享的是兴趣摘要而非完整对话，Meta 称会排除宗教、政治、性取向等高度敏感话题。用户可以查看摘要、让 Muse 修改或删除条目、自定规则，或在设置里断开。关闭只会停止今后的分享，而一旦开启，它还能调用开启前的旧聊天。",
+     "impact": "一个知道全家吃什么、几点出门、买了什么的代理，当广告信号比当订阅更值钱。Meta 的 AI 产品负责人不肯保证选择退出的人还能享有同样的功能、价格和额度。隐私由此成了家庭看得见的取舍，也是付费设备实打实的差异点。",
+     "next": [
+      "在 Kora 官网和设置页写一句大白话：家庭数据绝不用于广告，并核对每个合作方都做得到。",
+      "在应用里加一个简单的“Kora 记住了什么”页面，家长能查看和删除存储的信息。",
+      "给销售和客服准备一段简短回答，应对家长问“Kora 和 Muse 这类免费代理有什么不同”。"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2026-12-21-02",
+   "date": "2026-12-21",
+   "rank": 2,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Releasebot (Skylight release notes)",
+   "url": "https://releasebot.io/updates/skylight",
+   "published": "Dec 14",
+   "title": "Skylight adds a Shortcut bar that turns photos, PDFs and voice into events, menus and lists, for Calendar Plus only",
+   "summary": "Skylight's mobile app has a new Shortcut bar on the home screen for adding events, tasks, list items, menus and recipes, including importing a schedule from a photo, a menu from a PDF, or an event by voice. Its AI tool Sidekick is renamed Magic Import and can also build a meal plan from scratch. A new Messages Inbox on the calendar lets families replay recent messages.",
+   "relevance": "Screenshot-to-calendar and voice capture are core Kora features, and Skylight now sells them as a reason to pay for Plus. Kora's pitch on these needs to be faster and simpler than a bar in someone else's app.",
+   "take": "Skylight renamed Sidekick to Magic Import, which is the most honest rebrand this year: it's an import button with a cape. Still, putting it on the home screen is the right move, so Kora should make sure its own 'snap a flyer' path is one tap, not three.",
+   "runtu": "The hockey schedule comes as a PDF every season, so anything that reads it for me wins. But if it's paid only, plenty of families will keep typing it in by hand.",
+   "zh": {
+    "published": "12月14日",
+    "title": "Skylight 新增 Shortcut 输入栏，照片、PDF、语音都能变成日程、菜单和清单，仅限 Calendar Plus",
+    "summary": "Skylight 手机应用首页新增 Shortcut 输入栏，可添加日程、任务、清单、菜单和食谱，包括从照片导入日程、从 PDF 导入菜单、用语音加日程。AI 工具 Sidekick 改名 Magic Import，还能从零生成膳食计划。日历上新增消息收件箱，家人可以回放最近的留言。",
+    "relevance": "截图建日程和语音录入是 Kora 的核心功能，Skylight 现在拿它们当付费 Plus 的理由。Kora 在这些功能上的说法，得比别人应用里的一个输入栏更快、更简单。",
+    "take": "Sidekick 改名 Magic Import，算是今年最诚实的改名：就是个披了斗篷的导入按钮。不过放上首页是对的，Kora 得确认自家“拍传单”只要点一下，不是三下。",
+    "runtu": "冰球赛程每季都是 PDF，谁能替我读进日历谁就赢。可要是只给付费用户，很多家庭还是会接着手打。"
+   }
+  },
+  {
+   "id": "2026-12-21-03",
+   "date": "2026-12-21",
+   "rank": 3,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "ZDNET (via Shattered)",
+   "url": "https://shattered.io/google-free-gemini-agent-calls-restaurant-6-30-pm-reservation-zdnet-dec-20/",
+   "published": "Dec 20",
+   "title": "A ZDNET writer had Google's free Gemini agent book a real 6:30 p.m. table, but one restaurant had opted out of AI calls",
+   "summary": "A ZDNET writer used Google's free Gemini agent, launched Dec 14, to call a restaurant, and then phoned the restaurant to confirm the 6:30 p.m. booking was real. The writer also had it call stores about opening hours and ask about a seasonal menu item. One restaurant had opted out of AI agent calls, and some people did not want to talk to an AI.",
+   "relevance": "Kora Plus charges for AI calls that Google now gives away and reviewers say work. Kora needs to win on family context, like knowing who's coming and when everyone is free, not on the call itself.",
+   "take": "Google gave away the thing Kora Plus sells, and the review headline says 'it actually worked.' Ouch. Kora's call should arrive already knowing it's four people, one booster seat, done by 8.",
+   "runtu": "Free and it works? Then I'll use it for the dentist. What I'd pay for is something that books it and puts it on the family calendar so nobody double-books Saturday.",
+   "zh": {
+    "published": "12月20日",
+    "title": "ZDNET 作者让谷歌免费的 Gemini 代理订到了真实的 6:30 晚餐位，但有一家餐厅拒接 AI 来电",
+    "summary": "ZDNET 作者用 12 月 14 日上线的免费 Gemini 代理给餐厅打电话，之后亲自回拨确认 6:30 的预订确实存在。作者还让它打电话问商店营业时间、问一道季节菜还有没有。有一家餐厅已选择不接 AI 代理电话，也有人不愿意和 AI 说话。",
+    "relevance": "Kora Plus 收费的 AI 电话，谷歌现在免费送，评测还说好用。Kora 得靠家庭上下文取胜，比如知道几个人来、大家几点有空，而不是靠电话本身。",
+    "take": "谷歌把 Kora Plus 卖的东西白送了，评测标题还写着“真的能用”。扎心。Kora 的电话打出去时，就该已经知道是四个人、一张儿童椅、八点前吃完。",
+    "runtu": "免费还好用？那看牙我就用它了。我愿意掏钱的，是订完顺手放进全家日历，别让周六又撞车。"
+   }
+  },
+  {
+   "id": "2026-12-21-04",
+   "date": "2026-12-21",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "openPR (KaiCalls release)",
+   "url": "https://www.openpr.com/news/4720694/kaicalls-launches-phone-numbers-for-ai-agents-with-call",
+   "published": "Dec 21",
+   "title": "KaiCalls sells US phone numbers to any AI agent, with calls at 22 cents a minute and AI notices on by default",
+   "summary": "KaiCalls lets an AI agent request a live US phone number to place calls, take callbacks and send texts, with the owner approving each number. It works with agents that connect over MCP, naming ChatGPT and Claude, and charges 22 cents a minute for agent calls. It dials only between 8 a.m. and 9 p.m. local time, skips do-not-call numbers and plays AI notices by default where required.",
+   "relevance": "Calling is becoming a plug-in any agent can buy, so Kora Plus calls won't stay rare for long. The compliance list here is a useful checklist for Kora's own calls in Canada and the US.",
+   "take": "Twenty-two cents a minute and your chatbot gets a phone line. The moat around 'AI that makes calls' is now a puddle. Kora should copy the boring parts: calling hours, do-not-call lists and an AI notice on every call.",
+   "runtu": "More bots with phone numbers means more strange calls to my house. I'd trust the one that always says who it is and never calls during dinner.",
+   "zh": {
+    "published": "12月21日",
+    "title": "KaiCalls 向任何 AI 代理出售美国电话号码，每分钟 22 美分，默认播报 AI 提示",
+    "summary": "KaiCalls 让 AI 代理申请真实的美国号码，用来打电话、接回电和发短信，每个号码都要主人批准。它支持通过 MCP 接入的代理，点名 ChatGPT 和 Claude，代理通话每分钟 22 美分。它只在对方当地时间早 8 点到晚 9 点拨号，跳过拒接名单，并按规定默认播报 AI 提示。",
+    "relevance": "打电话正在变成任何代理都能买的插件，Kora Plus 的电话不会稀罕太久。这里的合规清单，正好拿来核对 Kora 自己在美加的通话。",
+    "take": "每分钟 22 美分，聊天机器人就有了电话线。“会打电话的 AI”这条护城河，现在只剩个水坑。Kora 该照抄那些无聊的部分：拨号时段、拒接名单、每通电话报 AI 身份。",
+    "runtu": "有号码的机器人越多，打到我家的怪电话就越多。我只信那个每次都报上身份、从不在饭点打来的。"
+   }
+  },
+  {
+   "id": "2026-12-21-05",
+   "date": "2026-12-21",
+   "rank": 5,
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "Bitcoin Foundation (citing Mezha)",
+   "url": "https://bitcoinfoundation.org/news/ai/openai-brings-chatgpt-dots-to-apple-watch-with-three-conversation-controls",
+   "published": "Dec 20",
+   "title": "ChatGPT's Dots agents reach the Apple Watch, and on iPhone they can now add Reminders and control Home lights",
+   "summary": "OpenAI's first ChatGPT Apple Watch app is rolling out with Dots agents, offering a message view, dictated replies and a call button for voice mode on watchOS 26 or later. On iPhone, Dots can add tasks to Reminders, control lighting through Home and set alarms. Mac users can pin their Dot to the menu bar.",
+   "relevance": "Family agents are spreading to every screen a parent carries, and they now reach into Apple's Reminders and Home. Kora's kitchen display has to stay the shared place, not just one more screen with an agent on it.",
+   "take": "Your agent is now on your wrist, your phone, your laptop and your light switch. Everywhere except the fridge door. That's the gap Kora should keep saying out loud.",
+   "runtu": "Tapping my watch to add milk to the list sounds nice. But it's my list, and the rest of the house still can't see it.",
+   "zh": {
+    "published": "12月20日",
+    "title": "ChatGPT 的 Dots 代理上了 Apple Watch，在 iPhone 上还能加提醒事项、控制家里的灯",
+    "summary": "OpenAI 首款 ChatGPT Apple Watch 应用随 Dots 代理开始推送，可看消息、语音回复，还有一键进入语音模式的通话按钮，需要 watchOS 26 及以上。在 iPhone 上，Dots 能往提醒事项里加任务、通过“家庭”控制灯光、设闹钟。Mac 用户可以把 Dot 固定在菜单栏。",
+    "relevance": "家庭代理正在铺满家长随身带的每块屏，还伸进了苹果的提醒事项和“家庭”。Kora 的厨房屏得守住“全家共用”这个位置，而不只是又一块装着代理的屏。",
+    "take": "代理上了手腕、手机、电脑，还管上了电灯开关。就差冰箱门。这个空当，Kora 要天天挂在嘴上。",
+    "runtu": "抬手在表上加一瓶牛奶，听着挺方便。可那是我的清单，家里其他人还是看不到。"
+   }
+  }
+ ]
+}
