@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-22",
+   "number": 58,
+   "headline": "Meta's agents start planning school pickup with each other, Amazon lets Instinct browse but not buy, and Samsung's fridge still can't see the freezer",
+   "brief": "Meta launched Muse Network, which lets the AI agents of family and friends compare calendars and settle plans, free for adults and available in Canada. Amazon let the outside agent Instinct browse its store, but keeps checkout with Alexa. Samsung previewed a CES 2027 fridge that lists food and suggests recipes, and The Verge's year-end review says voice assistants still don't understand the home.",
+   "generated_at": "Daily run",
+   "item_count": 4,
+   "zh": {
+    "headline": "Meta 的代理开始互相商量谁接娃，亚马逊让 Instinct 只逛不买，三星冰箱还是看不见冷冻室",
+    "brief": "Meta 上线 Muse Network，家人朋友的 AI 代理可以互相对日历、定安排，成年人免费，加拿大可用。亚马逊放 Instinct 进店浏览，但结账仍留给 Alexa。三星预告 CES 2027 新冰箱，能列食材、荐菜谱；The Verge 的年终评测则说，语音助手还是不懂家。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-21",
    "number": 57,
    "headline": "Meta's Muse starts telling Instagram what you like, Skylight puts screenshot-to-calendar behind Plus, and Gemini books a real table",

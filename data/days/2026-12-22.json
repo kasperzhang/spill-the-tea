@@ -1,0 +1,127 @@
+{
+ "issue": {
+  "id": "2026-12-22",
+  "number": 58,
+  "headline": "Meta's agents start planning school pickup with each other, Amazon lets Instinct browse but not buy, and Samsung's fridge still can't see the freezer",
+  "brief": "Meta launched Muse Network, which lets the AI agents of family and friends compare calendars and settle plans, free for adults and available in Canada. Amazon let the outside agent Instinct browse its store, but keeps checkout with Alexa. Samsung previewed a CES 2027 fridge that lists food and suggests recipes, and The Verge's year-end review says voice assistants still don't understand the home.",
+  "generated_at": "Daily run",
+  "item_count": 4,
+  "zh": {
+   "headline": "Meta 的代理开始互相商量谁接娃，亚马逊让 Instinct 只逛不买，三星冰箱还是看不见冷冻室",
+   "brief": "Meta 上线 Muse Network，家人朋友的 AI 代理可以互相对日历、定安排，成年人免费，加拿大可用。亚马逊放 Instinct 进店浏览，但结账仍留给 Alexa。三星预告 CES 2027 新冰箱，能列食材、荐菜谱；The Verge 的年终评测则说，语音助手还是不懂家。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-22-01",
+   "topic": "agents",
+   "priority": "high",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+   "published": "Dec 22",
+   "title": "Meta's Muse Network lets family members' AI agents compare calendars and settle plans with each other",
+   "summary": "Meta launched Muse Network, which lets your Muse agent talk to the agents of people you trust to compare calendars, pass on information and chase missing details. Meta's own examples include parents arranging school pickups. The basic version is free for users 18 and over, it works wherever Muse is offered, including Canada, and Meta says WhatsApp support is coming.",
+   "relevance": "A big free product is now aimed at the job Kora does: getting a household onto one plan. Kora's answer is a shared screen that kids and grandparents can read without an account or an agent.",
+   "take": "Two parents, two agents, one encrypted negotiation over who gets the kids at 3:15. Romantic. Kora should run the obvious ad: or you could both look at the wall.",
+   "runtu": "If it really sorts out pickup without twelve texts, I'd try it this week. But my kids can't have a Muse, and they're the ones who need to know who's coming.",
+   "deep_analysis": {
+    "what": "Each person keeps their own Muse, connects by invitation, and sets what it may share with each contact. By default Muse coordinates shared plans and asks before giving out other personal details. Messages travel encrypted between the two users' virtual machines, users can watch the exchange live, and a second model checks each reply before it is sent. Shared Spaces, such as shopping lists and trip planners, can now be edited by several people.",
+    "impact": "Family coordination is moving from a shared calendar to agents that bargain over private ones. That suits two adults with phones, but Muse is limited to users 18 and over, so children are left out. Trust is the weak spot: in October more than 6,800 items shared through Muse were publicly discoverable, and in November a security firm showed that one malicious webpage could steal a user's private chats. The firm says those flaws are fixed.",
+    "next": [
+     "Test Muse Network with two adults on a real school pickup, and note where it beats Kora and where it stalls.",
+     "Lead the family pitch with what agents can't cover: kids, grandparents and sitters seeing the same plan with no account.",
+     "Borrow the 'share that I'm busy, not why' idea and check whether Kora can hide event details per person."
+    ]
+   },
+   "zh": {
+    "published": "12月22日",
+    "title": "Meta 推出 Muse Network，家人的 AI 代理可以互相对日历、商量安排",
+    "summary": "Meta 上线 Muse Network，让你的 Muse 代理直接和你信任的人的代理沟通，对日历、传消息、补齐缺的细节。Meta 自己举的例子就有父母安排接送孩子。基础版免费，限 18 岁以上，凡是有 Muse 的地方都能用，包括加拿大；Meta 说之后还会支持 WhatsApp。",
+    "relevance": "又一个大型免费产品直奔 Kora 的本行而来：让一家人对上同一份安排。Kora 的回答是一块共用的屏，孩子和老人不用账号、不用代理，抬头就能看。",
+    "take": "两位家长，两个代理，走加密通道谈判三点一刻谁去接娃。真浪漫。Kora 的广告词现成的：要不，你俩一起看眼墙上？",
+    "runtu": "要是真能省掉十几条“今天谁接”的消息，我这周就想试。可孩子用不了 Muse，偏偏最该知道谁来接的就是孩子。",
+    "deep_analysis": {
+     "what": "每个人保留自己的 Muse，靠邀请建立连接，并能对每个联系人单独设定可以分享什么。默认情况下，Muse 只协调共同安排，要透露其他个人信息会先问你。消息加密后在两人的虚拟机之间直接传输，用户可以实时旁观，每条回复发出前还有第二个模型审核。购物清单、行程规划这类“空间”现在也能多人一起编辑。",
+     "impact": "家庭协调正从“共用一份日历”变成“代理拿着各自的日历去商量”。这适合两个有手机的大人，但 Muse 限 18 岁以上，孩子被挡在外面。信任是软肋：10 月有 6800 多条通过 Muse 分享的内容能被公开搜到，11 月又有安全公司演示，一个恶意网页就能偷走用户的私人对话。该公司称漏洞已修复。",
+     "next": [
+      "找两位大人用 Muse Network 真实安排一次放学接送，记下它哪里比 Kora 强、哪里卡住。",
+      "家庭卖点先讲代理覆盖不到的人：孩子、老人、保姆不用账号也能看到同一份安排。",
+      "借鉴“只说我没空，不说为什么”的思路，看看 Kora 能否按人隐藏日程细节。"
+     ]
+    }
+   },
+   "date": "2026-12-22",
+   "rank": 1
+  },
+  {
+   "id": "2026-12-22-02",
+   "topic": "agents",
+   "priority": "high",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+   "published": "Dec 21",
+   "title": "Amazon lets the Instinct agent browse its store, but you must switch to Alexa to pay",
+   "summary": "Amazon and AI agent maker Instinct announced a deal on Monday that lets Instinct recommend products from Amazon's catalog over iMessage and RCS, for US users only at first. No Amazon login is needed, but Instinct can't complete a purchase and hands users a link to Alexa for Shopping instead. Sponsored listings can appear in the results. Amazon blocked Meta's Muse in September.",
+   "relevance": "Amazon is showing its terms for outside agents: it keeps the checkout and the ads. If Kora ever adds shopping beyond Instacart, expect the same deal, so ask early who owns the cart.",
+   "take": "Amazon opened the door exactly wide enough for the ads to get out. Instinct does the talking, Alexa takes the money. Kora should read this as the template offer and settle checkout before anything else.",
+   "runtu": "So I ask one assistant, then get handed to another one to pay. For dish soap, I'd rather tap 'buy again' and get on with dinner.",
+   "zh": {
+    "published": "12月21日",
+    "title": "亚马逊放 Instinct 代理进店逛，但付款得换成 Alexa",
+    "summary": "亚马逊和 AI 代理公司 Instinct 周一宣布合作，Instinct 可以在 iMessage 和 RCS 里推荐亚马逊商品，先只对美国用户开放。用户不用登录亚马逊账号，但 Instinct 不能直接下单，只会给一个链接转到 Alexa for Shopping。结果里可能出现赞助商品。亚马逊 9 月曾封掉 Meta 的 Muse。",
+    "relevance": "亚马逊亮出了对外部代理的条件：结账和广告都归它。Kora 以后要是想在 Instacart 之外加购物，多半也是这份合同，得早点问清购物车归谁。",
+    "take": "亚马逊把门开了条缝，宽度刚好够广告出来。Instinct 负责聊天，Alexa 负责收钱。Kora 就当这是标准报价单，先谈结账，再谈别的。",
+    "runtu": "问的是这个助手，付钱又被转给另一个。买瓶洗洁精而已，我宁可点一下“再次购买”，赶紧做饭去。"
+   },
+   "date": "2026-12-22",
+   "rank": 2
+  },
+  {
+   "id": "2026-12-22-03",
+   "topic": "smarthome",
+   "priority": "watch",
+   "source": "HardwareZone",
+   "url": "https://www.hardwarezone.com.sg/lifestyle/home/samsung-kitchen-appliances-ces-2027-announcement",
+   "published": "Dec 22",
+   "title": "Samsung's CES 2027 fridge tracks your food and suggests recipes, and older Family Hub screens get the better food AI too",
+   "summary": "Samsung previewed its CES 2027 kitchen lineup, including a Bespoke AI French door fridge with a 6.8-inch door screen that lists the food inside and suggests recipes. Its AI Vision cameras now use cloud AI to recognise more foods. The upgrade also reaches some Family Hub fridges with 21.5-inch and 32-inch screens from 2021 to 2025. It still can't track items in the freezer.",
+   "relevance": "Kora plans meals from a fridge photo, while Samsung does it with cameras built into the fridge. Kora works with the fridge a family already owns, and a photo can cover the freezer too, so say both out loud.",
+   "take": "A fridge that knows everything you own, except whatever is in the freezer. So, everything except dinner. Kora should demo a freezer photo the week of CES and let Samsung explain itself.",
+   "runtu": "Half of what I cook on a weeknight starts frozen. I'm not buying a new fridge for a recipe idea, but a quick photo I could manage.",
+   "zh": {
+    "published": "12月22日",
+    "title": "三星 CES 2027 新冰箱会记食材、荐菜谱，老款 Family Hub 也能升级识别能力",
+    "summary": "三星预告了 CES 2027 厨房新品，其中一款 Bespoke AI 法式对开门冰箱在门上装了 6.8 寸屏，能列出里面的食材并推荐菜谱。它的 AI Vision 摄像头改用云端 AI，能认出更多食物。2021 到 2025 年部分 21.5 寸和 32 寸屏的 Family Hub 冰箱也能获得升级。不过冷冻室里的东西还是认不了。",
+    "relevance": "Kora 靠一张冰箱照片安排三餐，三星靠装在冰箱里的摄像头。Kora 不用换冰箱，冷冻室也能拍一张，这两点都该大声说。",
+    "take": "家里有什么它全知道，除了冷冻室。也就是说，除了今晚的晚饭。CES 那周 Kora 就该演示拍冷冻室，剩下的让三星去解释。",
+    "runtu": "平时晚上做饭，一半食材都是从冷冻室拿的。为了个菜谱换冰箱不至于，顺手拍张照倒是可以。"
+   },
+   "date": "2026-12-22",
+   "rank": 3
+  },
+  {
+   "id": "2026-12-22-04",
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "Tech Bytes (on The Verge's review)",
+   "url": "https://techbytes.app/posts/the-smart-home-in-2026-was-all-talk/",
+   "published": "Dec 22",
+   "title": "The Verge's year-end verdict: Alexa, Gemini and Siri talk better in 2026 but still don't understand the home",
+   "summary": "A summary of The Verge's 2026 smart home review says Alexa Plus, Gemini for Home and Siri AI now handle natural speech far better, but stay reactive because they don't grasp the physical home. Alexa Plus was the most reliable for device control, and Gemini was best at requests with several parts. Chatbot extras such as restaurant bookings added little in a living room.",
+   "relevance": "The bar families will judge 'Hey Kora' against is consistency, not conversation. It is also a warning that booking features need a clear family use, or reviewers will file them under chatbot extras.",
+   "take": "Three of the richest companies on earth spent a year teaching the lights to make small talk. Kora sells voice and bookings too, so no smirking. Pick five household requests and make them work every single time.",
+   "runtu": "I don't need it to be clever. I need the same sentence to work on Tuesday that worked on Monday, with my hands full.",
+   "zh": {
+    "published": "12月22日",
+    "title": "The Verge 年终结论：2026 年 Alexa、Gemini、Siri 更会聊了，但还是不懂家",
+    "summary": "一篇对 The Verge 2026 智能家居年终评测的摘要说，Alexa Plus、Gemini for Home 和 Siri AI 听懂自然说话的能力强了很多，但不理解真实的家，所以仍然只会被动回应。控制设备最稳的是 Alexa Plus，一句话里带几件事则是 Gemini 最能理解。订餐厅这类聊天机器人功能，放在客厅里用处不大。",
+    "relevance": "家庭评判“Hey Kora”的标准是稳不稳，不是会不会聊。这也是个提醒：订位功能得有清楚的家庭场景，不然会被评测归到“聊天机器人的花活”里。",
+    "take": "全球最有钱的三家公司，花了一年教电灯唠嗑。Kora 也卖语音和订位，先别笑。挑五句家里最常说的话，做到次次都灵。",
+    "runtu": "我不求它聪明。只求周一管用的那句话，周二两手都占着的时候还管用。"
+   },
+   "date": "2026-12-22",
+   "rank": 4
+  }
+ ]
+}
