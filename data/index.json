@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-23",
+   "number": 59,
+   "headline": "Washington digs into DoorDash-Instacart, Korean call centers want to hang up on AI, and HomeView won't note the milk until it sees your face",
+   "brief": "The US Justice Department asked for more information on DoorDash's $17 billion Instacart deal, which keeps Kora's grocery partner in limbo. A Korean union survey found three in four call center workers had taken AI assistant calls in two weeks, while phone agent Pickle announced $73 million. Planquility launched a family calendar with 'leave by' times, and Google Home's app learned to check calendars and update lists.",
+   "generated_at": "Daily run",
+   "item_count": 6,
+   "zh": {
+    "headline": "美国深查 DoorDash 收购 Instacart，韩国客服想挂 AI 的电话，HomeView 不看脸不给记牛奶",
+    "brief": "美国司法部就 DoorDash 170 亿美元收购 Instacart 要求补充材料，Kora 的买菜合作方继续悬着。韩国工会调查显示，四分之三的受访客服两周内接过 AI 助理来电，而打电话的代理 Pickle 宣布融资 7300 万美元。Planquility 上线了会算“几点出门”的家庭日历，Google Home 应用也学会了查日历、改清单。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-22",
    "number": 58,
    "headline": "Meta's agents start planning school pickup with each other, Amazon lets Instinct browse but not buy, and Samsung's fridge still can't see the freezer",

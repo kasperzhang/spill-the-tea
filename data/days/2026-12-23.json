@@ -1,0 +1,173 @@
+{
+ "issue": {
+  "id": "2026-12-23",
+  "number": 59,
+  "headline": "Washington digs into DoorDash-Instacart, Korean call centers want to hang up on AI, and HomeView won't note the milk until it sees your face",
+  "brief": "The US Justice Department asked for more information on DoorDash's $17 billion Instacart deal, which keeps Kora's grocery partner in limbo. A Korean union survey found three in four call center workers had taken AI assistant calls in two weeks, while phone agent Pickle announced $73 million. Planquility launched a family calendar with 'leave by' times, and Google Home's app learned to check calendars and update lists.",
+  "generated_at": "Daily run",
+  "item_count": 6,
+  "zh": {
+   "headline": "美国深查 DoorDash 收购 Instacart，韩国客服想挂 AI 的电话，HomeView 不看脸不给记牛奶",
+   "brief": "美国司法部就 DoorDash 170 亿美元收购 Instacart 要求补充材料，Kora 的买菜合作方继续悬着。韩国工会调查显示，四分之三的受访客服两周内接过 AI 助理来电，而打电话的代理 Pickle 宣布融资 7300 万美元。Planquility 上线了会算“几点出门”的家庭日历，Google Home 应用也学会了查日历、改清单。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-23-01",
+   "topic": "grocery",
+   "priority": "high",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/doordashs-instacart-deal-will-undergo-more-review-by-the-justice-department-192429113.html",
+   "published": "Dec 22",
+   "title": "The Justice Department digs deeper into DoorDash's $17 billion Instacart deal, and Canada still has to clear it too",
+   "summary": "DoorDash confirmed on Tuesday that the US Justice Department has asked for more information on its $17 billion purchase of Instacart, which extends the antitrust review. Bloomberg calls it a formal second request that could add several months. DoorDash says it expected this and still aims to close in late 2027 or the first half of 2028. The deal also needs clearance in Canada and Israel.",
+   "relevance": "Kora's grocery ordering runs through Instacart, so its key partner stays in limbo for at least another year. That is time to protect the integration and line up a second option, not a reason to pause.",
+   "take": "DoorDash says it expected the request, the way one expects a dentist. Instacart now spends a year or more engaged but not married. Kora should get its API terms in writing before the wedding, not after.",
+   "runtu": "Nothing changes for this week's order, and that's what I care about. What I'd watch is the fees, because I notice those before any lawyer does.",
+   "deep_analysis": {
+    "what": "The Justice Department's request moves the review into a deeper stage. According to people cited by Bloomberg, the companies will argue that they complement each other, with Instacart handling weekly grocery runs and DoorDash handling restaurant orders, and that joining their logistics will lower food prices. Four Democratic senators say the pair would hold more than 77% of consumer spending on delivery apps. State attorneys general, most notably California's, are running their own reviews and can sue to block the deal.",
+    "impact": "For now the two companies stay separate, so nothing in the ordering flow should change for families. The risk for partners is slower: roadmaps and terms can drift while a deal is pending. Canada matters here because Canada's Competition Bureau said in October that it would review the merger, and Kora sells in both countries.",
+    "next": [
+     "Check what Kora's current Instacart terms say about a change of ownership, and note the renewal dates.",
+     "Scope one backup ordering route for the US and one for Canada, on paper first.",
+     "Keep Kora's shopping list useful without any delivery partner, so a family can take it to the store."
+    ]
+   },
+   "zh": {
+    "published": "12月22日",
+    "title": "美国司法部深查 DoorDash 170 亿美元收购 Instacart，加拿大那关也还没过",
+    "summary": "DoorDash 周二确认，美国司法部就其 170 亿美元收购 Instacart 一事要求补充材料，反垄断审查因此延长。彭博社称这是正式的“二次问询”，可能再拖几个月。DoorDash 说这在意料之中，仍预计 2027 年底或 2028 年上半年完成。交易还要过加拿大和以色列的审批。",
+    "relevance": "Kora 的买菜下单走的是 Instacart，这意味着关键合作方至少还要悬一年。这段时间该用来守住现有接口、备好第二条路，而不是停下来等。",
+    "take": "DoorDash 说早料到了，口气像早料到要拔牙。Instacart 接下来一年多，订了婚，结不了。Kora 要谈接口条款，趁婚前白纸黑字写下来。",
+    "runtu": "这周买菜照旧，我就关心这个。真要盯的是配送费，涨没涨，我比律师先知道。",
+    "deep_analysis": {
+     "what": "司法部的问询让审查进入更深的阶段。彭博社援引知情人士称，两家公司会主张彼此互补：Instacart 管每周的大采购，DoorDash 管餐厅外卖，物流合并后能压低食品价格。四位民主党参议员则说，两家合计占外卖配送应用消费支出的 77% 以上。各州总检察长也在各自审查，加州最受关注，他们有权起诉阻止交易。",
+     "impact": "眼下两家仍各自经营，家庭下单流程应该不会变。合作方的风险来得更慢：交易悬着的时候，产品规划和条款都可能走样。加拿大这一关也要紧：加拿大竞争局 10 月就说会审查这起合并，而 Kora 两国都卖。",
+     "next": [
+      "查一下 Kora 现有的 Instacart 条款怎么写控制权变更，把续约日期记下来。",
+      "美国、加拿大各找一条备用下单渠道，先做纸面评估。",
+      "让 Kora 的购物清单不靠任何配送方也好用，拿着就能去超市。"
+     ]
+    }
+   },
+   "date": "2026-12-23",
+   "rank": 1
+  },
+  {
+   "id": "2026-12-23-02",
+   "topic": "agents",
+   "priority": "high",
+   "source": "Aju Press",
+   "url": "https://www.ajupress.com/view/20261223140909429",
+   "published": "Dec 23",
+   "title": "Three in four surveyed Korean call center workers got a call from an AI assistant in two weeks, and most want the right to hang up",
+   "summary": "A union survey of 708 South Korean call center workers found that 76.3% had taken a call from an AI assistant in the previous two weeks. Among those who could compare, 64% said AI calls ran longer than human ones, and repetition was the top complaint. Some 79.2% want the power to refuse or end these calls. The government plans to issue guidelines by year-end, starting with public call centers.",
+   "relevance": "Kora Plus makes AI phone calls to businesses, so the person who picks up decides whether the feature works. Short calls, an honest introduction and no repeated questions are product requirements.",
+   "take": "Some of the bots sighed at the staff. Billions in research, and we automated the rude customer. Kora should publish three rules: say you're AI, ask once, hang up first.",
+   "runtu": "I'd love to hand off the call to the dentist. But I see that receptionist twice a year, so please don't let my robot annoy them.",
+   "zh": {
+    "published": "12月23日",
+    "title": "韩国受访客服四分之三两周内接过 AI 助理来电，多数人想要挂断权",
+    "summary": "韩国一家工会调查了 708 名客服，76.3% 在过去两周接过 AI 助理打来的电话。能作比较的人里，64% 说 AI 电话比真人的更长，抱怨最多的是反复问同样的话。79.2% 希望有权拒接或挂断。政府计划年底前出指引，先从公共部门客服中心开始。",
+    "relevance": "Kora Plus 会替用户给商家打 AI 电话，功能灵不灵，接电话的人说了算。通话短、先亮明身份、不重复追问，这些都该写进产品要求。",
+    "take": "有的 AI 还会对着客服叹气。砸了那么多研发，最后把难缠的顾客自动化了。Kora 不妨公开立三条规矩：先说自己是 AI，只问一遍，办完就挂。",
+    "runtu": "给牙医诊所打电话这事，我巴不得交出去。可前台那位我以后还得见，别让机器人替我把人得罪了。"
+   },
+   "date": "2026-12-23",
+   "rank": 2
+  },
+  {
+   "id": "2026-12-23-03",
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "openPR (company release)",
+   "url": "https://www.openpr.com/news/4721853/one-app-for-the-whole-household-planquility-launches-a-shared",
+   "published": "Dec 22",
+   "title": "Planquility launches a family calendar app that tells the driver when to leave, at $24.99 a year for up to 12 people",
+   "summary": "Melbourne-based Planquility announced its shared family calendar app, which has been on iPhone and Android since December 14. Each pick-up or drop-off gets a named driver and a 'leave by' time, with a warning when someone is double-booked. It also covers meals, shopping, chores with star rewards and pet care. In the US it costs $2.99 a month or $24.99 a year, and family members join with a code and a PIN, no email needed.",
+   "relevance": "It covers much of Kora's app checklist for the price of a pizza. The 'who drives and when to leave' detail is the part worth studying, because it fits a kitchen screen even better than a phone.",
+   "take": "Another family calendar, this one named like a spa. Mock the name, then steal the feature: 'leave by 3:40, and you're double-booked' beats most of the AI in this category. Put it on the wall in 60-point type.",
+   "runtu": "This is the one I'd use this week. I know when practice starts; I never know when I have to be in the car.",
+   "zh": {
+    "published": "12月22日",
+    "title": "家庭日历应用 Planquility 上线：告诉司机几点出门，一年 24.99 美元，最多 12 人用",
+    "summary": "墨尔本公司 Planquility 发布共享家庭日历应用，12 月 14 日起已在 iPhone 和安卓上架。每次接送都能指定司机，算出“最晚几点出门”，撞车了会提醒。此外还有三餐、购物清单、攒星星换奖励的家务和宠物照顾。美国售价每月 2.99 美元或每年 24.99 美元，家人用代码加 PIN 加入，不需要邮箱。",
+    "relevance": "花一张披萨的钱，就覆盖了 Kora 应用的不少功能。最值得研究的是“谁开车、几点出门”这个细节，放在厨房屏上比放在手机里更合适。",
+    "take": "又一个家庭日历，名字起得像家水疗馆。名字随便笑，功能赶紧学：“3 点 40 前出门，而且你这会儿撞了”，比这行大半的 AI 都管用。放大了贴墙上去。",
+    "runtu": "这个我这周就用得上。训练几点开始我记得，几点得坐进车里，我从来没算准过。"
+   },
+   "date": "2026-12-23",
+   "rank": 3
+  },
+  {
+   "id": "2026-12-23-04",
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "FoneArena",
+   "url": "https://www.fonearena.com/blog/499234/google-home-update-december-2026.html",
+   "published": "Dec 23",
+   "title": "Google Home's app can now check your calendar, set reminders and add to the shopping list, in the US first",
+   "summary": "Google's December 21 update lets Ask Home, the assistant inside the Google Home app, check Google Calendar, set reminders and update notes and lists. It also answers everyday questions with links to its sources. Gemini for Home can now take an action and a question in one sentence. The Ask Home features are rolling out over the coming weeks, in English in the US, for homes that have moved to Gemini for Home.",
+   "relevance": "Google is turning its device remote into a household assistant, on phones families already carry. Kora's edge is one view across Google, Apple and Outlook calendars, so show that mix in demos.",
+   "take": "The light-switch app has discovered calendars. It's Google's calendar, naturally, for US homes, over the coming weeks. Kora should demo the ordinary mess: one parent on Google, the other on Outlook, one screen.",
+   "runtu": "Adding milk from the app I already use for the lights is handy. It still leaves the list on my phone, and I'm not the only one who finishes the milk.",
+   "zh": {
+    "published": "12月23日",
+    "title": "Google Home 应用能查日历、设提醒、加购物清单了，美国先上",
+    "summary": "谷歌 12 月 21 日的更新让 Google Home 应用里的 Ask Home 可以查谷歌日历、设提醒、改笔记和清单，日常问题也能回答，并附上来源链接。Gemini for Home 现在能听懂一句话里既有操作又有提问。Ask Home 新功能未来几周在美国以英语推送，前提是家里已升级到 Gemini for Home。",
+    "relevance": "谷歌正把设备遥控器变成家庭助手，而且就在大家已有的手机里。Kora 的优势是把谷歌、苹果、Outlook 日历放在一张图上，演示时就该拿混用的家庭举例。",
+    "take": "管开关灯的应用，终于发现世上还有日历。当然，是谷歌自家的，美国先用，未来几周慢慢推。Kora 就演示最常见的乱局：一个用谷歌，一个用 Outlook，一块屏全看见。",
+    "runtu": "在开灯的应用里顺手加一句“买牛奶”，挺方便。可清单还是在我手机里，家里喝光牛奶的又不止我一个。"
+   },
+   "date": "2026-12-23",
+   "rank": 4
+  },
+  {
+   "id": "2026-12-23-05",
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/18/homeview-is-a-fantastic-homepod-replacement-except-for-one-thing/",
+   "published": "Dec 18",
+   "title": "A month with three HomeViews: great screens, but Siri must see your face before it sets a reminder",
+   "summary": "A 9to5Mac writer replaced their HomePods with three Apple HomeViews and calls them excellent overall. The one big complaint is that requests involving Reminders, Calendar or Messages need face recognition. If the device has not seen a familiar face recently, a reminder spoken while loading laundry fails. Another user who asked for milk on a shopping list was told to come close to the camera.",
+   "relevance": "Hands-full voice requests are the core kitchen moment. Kora can win it by letting anyone add to a shared list by voice, and saving identity checks for private information.",
+   "take": "Apple built a kitchen assistant that needs you to stop cooking and pose. Very secure milk. Kora's rule should be simple: adding is open, reading private things is not.",
+   "runtu": "I get why a screen shouldn't read my messages to everyone. But if my hands are covered in flour, just write down the eggs.",
+   "zh": {
+    "published": "12月18日",
+    "title": "用了一个月三台 HomeView：屏很好，但 Siri 要先看见脸才肯记提醒",
+    "summary": "9to5Mac 一位作者用三台苹果 HomeView 换掉了家里的 HomePod，总体评价很高。唯一的大意见是，凡是涉及提醒、日历、信息的请求都要人脸识别。设备最近没看见主人的脸，一边装洗衣机一边说的提醒就记不上。另一位用户想往购物清单加牛奶，被要求“靠近摄像头”。",
+    "relevance": "手上占着、张嘴就说，正是厨房里最核心的场景。Kora 可以这样赢：谁都能用语音往共用清单里加东西，身份验证只留给私人信息。",
+    "take": "苹果做了个厨房助手，要你先放下锅铲，摆好姿势。这牛奶，安保级别真高。Kora 的规矩可以很简单：往里加，随便；往外读私事，验人。",
+    "runtu": "不想让屏幕当众念我的消息，这我懂。可我两手都是面粉的时候，先把鸡蛋记上行不行。"
+   },
+   "date": "2026-12-23",
+   "rank": 5
+  },
+  {
+   "id": "2026-12-23-06",
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "EO Magazine",
+   "url": "https://www.eomag.io/article/pickle-series-a",
+   "published": "Dec 23",
+   "title": "Pickle, the AI agent that phones businesses for a million Koreans, announces $73 million with a team of six",
+   "summary": "Pickle announced on December 22 that it has raised $73 million; outlets differ on whether that is one round or its total since seed. The six-person startup says it passed 1 million monthly users in South Korea by December 10, up from about 40,000 in October. Its agent phones restaurants and hospitals and makes bookings, with user approval required for payments and bookings. KT and LG Uplus, which had refused AI agent calls in November, have since signed partnerships with it.",
+   "relevance": "Ordinary people clearly want someone else to make the call, which backs the idea behind Kora Plus calling. The cost is the warning: running Pickle could reportedly take about $50 million in January and February alone.",
+   "take": "Six people, a million users, and a reported $50 million bill for two months. That's not a startup, that's a very popular fire. Kora should keep AI calls inside Plus and know the cost of each one.",
+   "runtu": "Free is nice until the free thing disappears. I'd rather pay a little for calls that still work in March.",
+   "zh": {
+    "published": "12月23日",
+    "title": "替百万韩国人打电话的 AI 代理 Pickle 宣布融资 7300 万美元，团队只有六个人",
+    "summary": "Pickle 12 月 22 日宣布融资 7300 万美元，至于这是单轮还是种子轮以来的总额，各家媒体说法不一。这家六人公司称，截至 12 月 10 日韩国月活已超 100 万，10 月时只有约 4 万。它的代理会给餐厅、医院打电话并预订，付款和预订需用户批准。11 月还拒接 AI 代理电话的 KT 和 LG Uplus，如今已和它签了合作。",
+    "relevance": "普通人确实愿意让别人代打电话，这印证了 Kora Plus 通话功能的方向。成本则是警钟：据报道，Pickle 光明年 1、2 月的运行费用就可能要 5000 万美元左右。",
+    "take": "六个人，一百万用户，两个月账单据说 5000 万美元。这不叫创业，叫一场人气很旺的火灾。Kora 的 AI 电话老老实实放在 Plus 里，每通多少钱心里要有数。",
+    "runtu": "免费是好，就怕用顺手了它没了。我宁可花点小钱，到三月份电话还打得通。"
+   },
+   "date": "2026-12-23",
+   "rank": 6
+  }
+ ]
+}
