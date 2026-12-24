@@ -1,0 +1,219 @@
+{
+ "issue": {
+  "id": "2026-12-24",
+  "number": 60,
+  "headline": "Google's Canadian caller may only dial the US, Gemini for kids costs $1 billion, and a $999-a-month necklace runs errands",
+  "brief": "Google's help page says its free Gemini agent only phones US businesses, even for users in Canada, while its product page says otherwise. A California man is suing Meta over claims that Muse read his Signal messages. We also catch up on Google's record $1 billion children's privacy settlement from last week, and a judge paused New York City's delivery worker rules for Instacart.",
+  "generated_at": "Daily run",
+  "item_count": 8,
+  "zh": {
+   "headline": "谷歌的加拿大代打电话，可能只打得到美国；给孩子默认开 Gemini，代价 10 亿美元；999 美元一月的项链开始跑腿",
+   "brief": "谷歌帮助页写着，免费的 Gemini 代理只能打给美国商家，加拿大用户也一样，可产品页说法不同。加州一名男子起诉 Meta，称 Muse 读了他的 Signal 消息。我们还补上了上周谷歌 10 亿美元的儿童隐私和解案，创下同类罚款纪录；纽约市的配送员新规则被法官对 Instacart 等公司暂停执行。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-24-01",
+   "topic": "agents",
+   "priority": "high",
+   "source": "Mad Robot",
+   "url": "https://madrobot.blog/2026/12/24/ai-that-makes-phone-calls-for-you/",
+   "published": "Dec 24",
+   "title": "Google's help page says its free Gemini agent can only phone US businesses, even if you ask from Canada",
+   "summary": "A new guide to AI calling agents found a catch in Google's free Gemini agent: people in Canada can use it, but it only dials US numbers of Google-verified US businesses. Google's help page says the same. Google's product page still says the agent can call local businesses in Canada, so the two pages disagree. Meta's Muse also calls US numbers only, and Siri and Alexa+ don't call businesses at all.",
+   "relevance": "On Dec 15 we reported, from launch coverage, that Gemini could call local businesses in Canada. If the help page is right, Canadian families still lack a free big-tech agent that can ring the local dentist, and that is room for Kora Plus.",
+   "take": "Google launched local calling in Canada, provided your local dentist is in Buffalo. One company, two pages, two answers. Test it with a Toronto number today, and if it fails, put 'calls Canadian businesses' on the Kora Plus page once our own calls pass the same test.",
+   "runtu": "I don't need an agent that can book a table in another country. I need the clinic down the road. Whoever gets that one right gets my calls.",
+   "deep_analysis": {
+    "what": "Google's help page says users must be in the US, Canada, Australia or New Zealand, but that Gemini 'can only make phone calls to US phone numbers to Google-verified US businesses.' It rules out Quebec, Louisiana, Indiana, Minnesota and Montana, and limits Sunday and holiday calls in Nebraska. Every call opens by saying it is an AI assistant from Google on a recorded line. It cannot make payments, call 911 or pass on sensitive personal information. The guide lists Muse calling as US only, with $20 and $100 monthly plans that allow up to 10 and 20 calls a day. ChatGPT's Dots calling is still a small test.",
+    "impact": "The free rival we worried about nine days ago may not reach Canadian businesses yet. That window could be short, because the help page may simply be behind the launch, or the calling list may grow. The rules Google wrote for itself are also a useful benchmark: identify as AI, say the line is recorded, keep a transcript, let businesses opt out.",
+    "next": [
+     "Ask Gemini agent to call a Toronto business and an Ottawa business, and save screenshots of the result.",
+     "Check Kora Plus calls against Google's list: AI disclosure, recording notice, transcript, business opt-out.",
+     "If the gap is real and our own Canadian calls hold up, say so plainly on the Kora Plus page, and recheck Google's help page weekly."
+    ]
+   },
+   "zh": {
+    "published": "12月24日",
+    "title": "谷歌帮助页写明：免费 Gemini 代理只能打给美国商家，人在加拿大也一样",
+    "summary": "一份新的 AI 打电话指南发现了谷歌免费 Gemini 代理的限制：加拿大用户能用，但它只拨美国号码，而且对方得是谷歌验证过的美国商家。谷歌帮助页也是这么写的。可谷歌产品页仍说它能给加拿大本地商家打电话，两个页面对不上。Meta 的 Muse 同样只打美国号码，Siri 和 Alexa+ 则根本不替你给商家打电话。",
+    "relevance": "我们 12 月 15 日根据发布报道写过，Gemini 在加拿大能给本地商家打电话。如果帮助页说得对，加拿大家庭至今还没有一个能打给本地牙医的免费大厂代理，这正是 Kora Plus 的空间。",
+    "take": "谷歌在加拿大上线了“本地电话”，前提是你家牙医开在美国。同一家公司，两个页面，两个答案。今天就拿多伦多的号码试一次，打不通的话，等我们自己也测过关，就把“能打加拿大商家”写上 Kora Plus 页面。",
+    "runtu": "能给外国餐厅订位，对我没用。我要的是路口那家诊所。谁先把这通电话打明白，我就用谁的。",
+    "deep_analysis": {
+     "what": "谷歌帮助页写明，用户须在美国、加拿大、澳大利亚或新西兰，但 Gemini 只能拨打美国号码，对象是谷歌验证过的美国商家。魁北克、路易斯安那、印第安纳、明尼苏达和蒙大拿都打不了，内布拉斯加的周日和节假日还限时段。每通电话开头都会说明自己是谷歌的 AI 助理，线路会录音。它不能付款，不能打 911，也不能转达敏感个人信息。指南称 Muse 的电话功能仅限美国，每月 20 美元和 100 美元两档，每天最多 10 通和 20 通。ChatGPT 的 Dots 打电话仍在小范围测试。",
+     "impact": "九天前让我们紧张的那个免费对手，可能还打不到加拿大商家。这个窗口也许很短：帮助页可能只是没跟上发布，拨打范围也可能随时放开。另外，谷歌给自己定的规矩值得对照：先说自己是 AI，说明在录音，留下文字记录，允许商家退出。",
+     "next": [
+      "让 Gemini 代理分别给多伦多和渥太华的商家各打一次，把结果截图存好。",
+      "拿谷歌这份清单对照 Kora Plus 的电话：AI 身份说明、录音提示、文字记录、商家退出。",
+      "如果差距属实，我们自己的加拿大电话也稳，就在 Kora Plus 页面直说，并每周复查谷歌帮助页。"
+     ]
+    }
+   },
+   "date": "2026-12-24",
+   "rank": 1
+  },
+  {
+   "id": "2026-12-24-02",
+   "topic": "agents",
+   "priority": "high",
+   "source": "Reclaim The Net",
+   "url": "https://reclaimthenet.org/meta-muse-signal-messages-lawsuit-ad-free",
+   "published": "Dec 22",
+   "title": "A California man sues Meta, saying Muse read his Signal messages, health data and bank accounts past the limits he set",
+   "summary": "David Ramirez filed a proposed class action against Meta in federal court on Dec 18. He says he limited Muse's access during setup, yet it read his Signal messages through phone notifications and reached health and bank information. The proposed class also covers people who never installed Muse but messaged someone who did. Meta calls reported cases isolated and says Muse has built-in protections and user controls. Nothing has been proven in court.",
+   "relevance": "Kora reads calendars, photos and receipts for whole households, including people who never signed up themselves. Families will ask what Kora can see, and the answer should fit on one screen.",
+   "take": "The complaint says the front door was locked, so Muse read the mail through the notifications. Allegedly. Kora's move is boring and cheap: one page listing what we read, what we never touch, and an off switch for each.",
+   "runtu": "The part that gets me is the people who never installed it. If I message a friend, I didn't agree to their robot. Tell me what the screen can see, in words my whole house understands.",
+   "zh": {
+    "published": "12月22日",
+    "title": "加州一名男子起诉 Meta：明明设了限制，Muse 还是读了他的 Signal 消息、健康和银行信息",
+    "summary": "David Ramirez 12 月 18 日在联邦法院对 Meta 提起拟议集体诉讼。他说自己在设置时限制了 Muse 的权限，但它仍通过手机通知读到 Signal 消息，还接触到健康和银行信息。拟议的原告范围还包括从没装过 Muse、只是给用户发过消息的人。Meta 称相关情况是个别事件，并说 Muse 有内置保护和用户控制。目前指控都未经法院认定。",
+    "relevance": "Kora 要读一家人的日历、照片和小票，其中有些人自己从没注册过。家长一定会问 Kora 看得到什么，答案最好一屏就能说完。",
+    "take": "按起诉书的说法，正门锁了，Muse 就站在通知栏边上看信。当然，还只是指控。Kora 该做的事很无聊也很便宜：一页纸写清读什么、绝不碰什么，每一项都配个开关。",
+    "runtu": "最让我不舒服的是那些根本没装的人。我给朋友发条消息，可没答应让他的机器人看。这块屏看得见什么，请用全家都听得懂的话告诉我。"
+   },
+   "date": "2026-12-24",
+   "rank": 2
+  },
+  {
+   "id": "2026-12-24-03",
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "Hunton Andrews Kurth",
+   "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot",
+   "published": "Dec 18",
+   "title": "Google agrees to a record $1 billion children's privacy penalty for turning Gemini on by default for under-13s",
+   "summary": "The FTC announced the proposed settlement on Dec 16. It says Google switched on Gemini search features for children under 13 without fresh parental consent, and mentioned it only behind a 'show more' button. Google would need a parent's or school's yes before enabling Gemini on new child accounts for five years, and must offer on/off controls and a Search without Gemini chat. A court still has to approve the order.",
+   "relevance": "This is the clearest signal yet of what regulators expect from AI that children use: a clear notice, a parent's yes, and a real off switch. Kora has chores, rewards and voice that kids touch every day, so the same questions apply.",
+   "take": "A billion dollars for hiding the word 'Gemini' behind 'show more'. Most expensive button in tech. Check our own setup flow tonight: if a parent has to tap to learn that AI is on for the kids, move it up.",
+   "runtu": "I would have clicked yes if they had just asked me. Ask first, say it in one line, and let me turn it off. That's the whole parenting policy.",
+   "zh": {
+    "published": "12月18日",
+    "title": "给 13 岁以下孩子默认打开 Gemini，谷歌同意付 10 亿美元，创儿童隐私罚款纪录",
+    "summary": "美国联邦贸易委员会 12 月 16 日公布了这份拟议和解。委员会称，谷歌没有重新征得家长同意，就给 13 岁以下孩子打开了 Gemini 搜索功能，只在“显示更多”里提了一句。今后五年，新建儿童账户要启用 Gemini，得先有家长或学校点头；谷歌还须提供开关，以及不带 Gemini 聊天的搜索。和解仍待法院批准。",
+    "relevance": "监管对儿童用的 AI 要什么，这次说得最清楚：讲明白、家长同意、真能关掉。Kora 的家务、奖励和语音，孩子天天都在用，同样的问题也会问到我们。",
+    "take": "把“Gemini”这个词藏进“显示更多”，代价 10 亿美元，史上最贵的折叠按钮。今晚就查我们自己的设置流程：家长要多点一下才知道孩子那边开了 AI，就把它挪到最上面。",
+    "runtu": "你先问我一声，我多半就同意了。先问，一句话说清楚，不想用时关得掉。当家长的要求就这么多。"
+   },
+   "date": "2026-12-24",
+   "rank": 3
+  },
+  {
+   "id": "2026-12-24-04",
+   "topic": "smarthome",
+   "priority": "watch",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/",
+   "published": "Dec 21",
+   "title": "Google Home now builds home automations from a plain-English request, for paying Premium subscribers",
+   "summary": "Google Home's 'Help me create' button is rolling out to all Google Home Premium subscribers on Android and iOS, after almost two years in Public Preview. You describe what you want, and the app's Ask Home chat builds the routine and refines it with you. The same update cuts Nest Cam 'Video isn't available yet' errors.",
+   "relevance": "It teaches families to set up a home by describing it, not by filling in forms. Kora's scheduled tasks and routines should work the same way: say it once, see it, fix it.",
+   "take": "Two years in preview to learn the phrase 'turn off the lights at ten'. Google then put it behind a subscription. The back-and-forth fix is the good bit: copy that for Kora routines, and show the finished routine before saving it.",
+   "runtu": "I've never built an automation in my life, because it looked like homework. If I can just say 'school nights, lights down at eight', I'll finally try one.",
+   "zh": {
+    "published": "12月21日",
+    "title": "谷歌 Home 能听大白话建自动化了，付费 Premium 用户可用",
+    "summary": "谷歌 Home 的“Help me create”按钮正向所有 Google Home Premium 订阅用户推送，安卓和 iOS 都有，此前在公开预览里待了将近两年。你说想要什么，应用里的 Ask Home 就把流程搭好，再跟你来回调整。这次更新还减少了 Nest Cam“视频暂不可用”的报错。",
+    "relevance": "它在教家庭用说的来布置家，而不是填表。Kora 的定时任务和日常流程也该这样：说一遍，看一眼，不对就改。",
+    "take": "预览了两年，终于听懂“十点关灯”，然后收进了付费套餐。真正好的是能来回改：Kora 的日常流程照着学，保存前先把整套流程亮给人看。",
+    "runtu": "我从没设过什么自动化，看着就像作业。要是说一句“上学日八点把灯调暗”就行，那我愿意试一回。"
+   },
+   "date": "2026-12-24",
+   "rank": 4
+  },
+  {
+   "id": "2026-12-24-05",
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
+   "published": "Dec 23",
+   "title": "Apple's 2027 home plans reportedly include a security device that senses the room with AI instead of video footage",
+   "summary": "9to5Mac rounds up two Apple home products expected in 2027. One is the higher-end HomeView with a 9-inch screen on a robotic arm that turns to face the speaker. The other, from Bloomberg's Mark Gurman, is a 'privacy-centric home security camera and automation device' that would use AI rather than actual video footage, tied to a new home security service. Apple has announced neither.",
+   "relevance": "Apple seems to be betting that families want a home that notices things without filming them. That sets a bar for any device with a camera or microphone in the kitchen, including ours.",
+   "take": "A security camera with no footage. Very Apple: the most private video is the one you can't watch. Still a rumour, but the sales line is free to borrow today, so say plainly when Kora is listening and when it isn't.",
+   "runtu": "I want to know the back door is shut, not to have a film of us eating breakfast. If that's what they're building, I'm listening.",
+   "zh": {
+    "published": "12月23日",
+    "title": "传苹果 2027 年要出安防设备：用 AI 感知房间，不靠视频画面",
+    "summary": "9to5Mac 盘点了两款预计 2027 年推出的苹果家居产品。一款是高配 HomeView，9 英寸屏装在机械臂上，会转向说话的人。另一款来自彭博社记者 Mark Gurman 的消息，是“注重隐私的家庭安防摄像头和自动化设备”，用 AI 感知环境，而不是真的录像，并搭配新的家庭安防服务。两款苹果都没有官宣。",
+    "relevance": "苹果似乎在押一件事：家庭想要一个能察觉、但不拍摄的家。厨房里凡是带摄像头或麦克风的设备，都会被拿来比，我们也不例外。",
+    "take": "没有画面的安防摄像头，很苹果：最私密的录像，就是你也看不到的录像。传闻归传闻，这句卖点今天就能借：Kora 什么时候在听、什么时候没在听，直接写明白。",
+    "runtu": "我想知道后门关没关，不想留一段全家吃早饭的录像。真要做成这样，我愿意听听。"
+   },
+   "date": "2026-12-24",
+   "rank": 5
+  },
+  {
+   "id": "2026-12-24-06",
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "Mass Market Retailers",
+   "url": "https://massmarketretailers.com/amazon-and-instacart-secure-injunction-against-nyc-delivery-law/",
+   "published": "Dec 23",
+   "title": "A judge blocks New York City from enforcing its delivery worker rules against Instacart, Amazon and Uber for now",
+   "summary": "US District Judge Valerie Caproni issued a preliminary injunction on Dec 21 against Local Law 34, which was due to start on Jan 17, 2027. The law would have required just cause or a real economic reason before a platform removes a courier, and 120 days' notice for economic cuts. The case continues. A separate Delivery Protection Act, just passed by the City Council, is not affected, and Amazon warns it could add up to $5 per order.",
+   "relevance": "Instacart avoids a new cost in a major US market while its sale to DoorDash is under review. The second law is the one to watch, because delivery fees decide whether families tap 'order' at all.",
+   "take": "Instacart won one round, with another law already in the queue. Delivery rules now change faster than the substitutions in your bag. Show the full delivered cost in Kora before checkout, so a new fee never looks like ours.",
+   "runtu": "The person who carries my groceries up the stairs deserves fair rules too. And if the fee goes up, just show me before I press order.",
+   "zh": {
+    "published": "12月23日",
+    "title": "法官暂时叫停纽约市配送员新规，Instacart、亚马逊和 Uber 先松口气",
+    "summary": "联邦地区法官 Valerie Caproni 12 月 21 日发出初步禁令，暂停对这三家公司执行原定 2027 年 1 月 17 日生效的第 34 号地方法。该法要求平台有正当理由或真实的经济原因才能停用配送员，因经济原因停用还得提前 120 天通知。案件仍在审理。市议会刚通过的另一部《配送保护法》不受影响，亚马逊警告它可能让每单多出最多 5 美元。",
+    "relevance": "Instacart 卖给 DoorDash 的交易还在受审，这时在美国大市场先躲过一笔新成本。更该盯的是第二部法：配送费多少，决定了家长到底按不按“下单”。",
+    "take": "Instacart 赢了一局，下一部法已经在排队。如今配送规矩变得比袋子里的替换商品还快。Kora 结账前就把到手总价亮出来，免得哪天多一笔费用，用户以为是我们收的。",
+    "runtu": "帮我把菜拎上楼的人，也该有公道的规矩。费用真要涨，下单前让我看见就行。"
+   },
+   "date": "2026-12-24",
+   "rank": 6
+  },
+  {
+   "id": "2026-12-24-07",
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "published": "Dec 22",
+   "title": "An Indian nonprofit asks the competition regulator to block Muse on WhatsApp unless rival assistants are let back in",
+   "summary": "Together We Fight Society filed a 505-page complaint with the Competition Commission of India last week. It says Meta uses WhatsApp, with more than 500 million users in India, to give Muse an unfair advantage after cutting off outside AI agents. The UK and the EU have already ordered Meta to keep WhatsApp open to rivals while they investigate, and Brazil opened formal proceedings last week. Meta did not comment.",
+   "relevance": "Any product that lives inside someone else's chat app can be switched off by the owner. Kora's own screen and app are the safer home, with messaging as an extra door.",
+   "take": "Meta threw everyone else out of the party and then asked why it got so quiet. The UK, the EU and Brazil are already knocking, and India has been asked to. Kora should use chat apps for reminders, never for anything a family can't do on our own screen.",
+   "runtu": "My family chat is where everything gets decided, so I'd like to choose who helps in it. Until that's settled, put the plan on the kitchen wall where nobody can block it.",
+   "zh": {
+    "published": "12月22日",
+    "title": "印度一家非营利组织请求监管：不放竞争对手回来，就别让 Muse 上 WhatsApp",
+    "summary": "Together We Fight Society 上周向印度竞争委员会递交了 505 页的投诉。投诉称，WhatsApp 在印度有超过 5 亿用户，Meta 切断外部 AI 代理后，又借它给 Muse 不公平的优势。英国和欧盟此前已要求 Meta 在调查期间对对手开放 WhatsApp，巴西上周也启动了正式程序。Meta 没有回应置评请求。",
+    "relevance": "寄住在别人聊天软件里的产品，房东随时能关灯。Kora 自己的屏和应用才是稳当的家，聊天软件只当多开一扇门。",
+    "take": "Meta 把客人全请出去，再纳闷屋里怎么这么安静。英国、欧盟、巴西的监管已经在敲门，印度也有人去请了。Kora 可以借聊天软件发提醒，但凡是家里离不开的功能，自己屏上必须能办。",
+    "runtu": "我家大事小事都在群里定，谁能进来帮忙，我想自己选。没吵明白之前，把安排挂厨房墙上，那儿谁也封不了。"
+   },
+   "date": "2026-12-24",
+   "rank": 7
+  },
+  {
+   "id": "2026-12-24-08",
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "published": "Dec 22",
+   "title": "Friend's AI pendant can now browse and buy things for you, at $999 a month",
+   "summary": "Friend, maker of a talking AI necklace, is turning it into an agent that can browse the web and make purchases. The pendant plan costs $999 a month, and the web chatbot costs $199 a month after 50 free messages. Founder Avi Schiffmann says an active user costs $500 to $900 a month to run. Friend has about 5,000 users, and a couple hundred own pendants.",
+   "relevance": "The price is extreme, but the cost figure is a useful warning: always-on, always-talking AI is expensive to run. Kora should know its cost per active family before promising unlimited anything.",
+   "take": "At $999 a month, that is not a friend, that is a tenant. But Schiffmann did something rare and published the running cost. Work out ours per family per month, and price Plus from that number.",
+   "runtu": "For that money I could get actual help with the laundry. A family needs something the whole house uses, at a price nobody has to discuss twice.",
+   "zh": {
+    "published": "12月22日",
+    "title": "Friend 的 AI 吊坠会替你上网买东西了，每月 999 美元",
+    "summary": "做会说话的 AI 项链的 Friend，正把它改成能浏览网页、能下单的代理。吊坠套餐每月 999 美元；网页聊天版先送 50 条消息，之后每月 199 美元。创始人 Avi Schiffmann 说，一个活跃用户每月的运行成本就要 500 到 900 美元。Friend 约有 5000 名用户，其中两百来人有吊坠。",
+    "relevance": "价格很夸张，但那个成本数字值得警惕：一直在线、一直聊天的 AI，跑起来很贵。Kora 在承诺“不限量”之前，得先知道每个活跃家庭每月花我们多少钱。",
+    "take": "每月 999 美元，这不叫朋友，叫房客。不过他肯把运行成本亮出来，倒是少见。我们也算一笔：每家每月多少钱，Plus 就从这个数往上定价。",
+    "runtu": "这笔钱够我请个真人来帮忙洗衣服了。家里要的是人人都用得上、买的时候不用商量第二回的东西。"
+   },
+   "date": "2026-12-24",
+   "rank": 8
+  }
+ ]
+}

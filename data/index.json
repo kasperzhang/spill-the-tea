@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-24",
+   "number": 60,
+   "headline": "Google's Canadian caller may only dial the US, Gemini for kids costs $1 billion, and a $999-a-month necklace runs errands",
+   "brief": "Google's help page says its free Gemini agent only phones US businesses, even for users in Canada, while its product page says otherwise. A California man is suing Meta over claims that Muse read his Signal messages. We also catch up on Google's record $1 billion children's privacy settlement from last week, and a judge paused New York City's delivery worker rules for Instacart.",
+   "generated_at": "Daily run",
+   "item_count": 8,
+   "zh": {
+    "headline": "谷歌的加拿大代打电话，可能只打得到美国；给孩子默认开 Gemini，代价 10 亿美元；999 美元一月的项链开始跑腿",
+    "brief": "谷歌帮助页写着，免费的 Gemini 代理只能打给美国商家，加拿大用户也一样，可产品页说法不同。加州一名男子起诉 Meta，称 Muse 读了他的 Signal 消息。我们还补上了上周谷歌 10 亿美元的儿童隐私和解案，创下同类罚款纪录；纽约市的配送员新规则被法官对 Instacart 等公司暂停执行。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-23",
    "number": 59,
    "headline": "Washington digs into DoorDash-Instacart, Korean call centers want to hang up on AI, and HomeView won't note the milk until it sees your face",
