@@ -1,0 +1,219 @@
+{
+ "issue": {
+  "id": "2026-12-25",
+  "number": 61,
+  "headline": "Samsung teases a mystery companion for Jan 4, parents go cold on AI toys, and Apolosign forgives a missed chore day",
+  "brief": "A quiet Christmas issue, with CES already in view. Samsung promised a new AI companion on Jan 4 and TVs that learn household routines. A survey found US parents' interest in AI toys roughly halved in a year, and Apolosign gave kids habit milestones that survive a missed day. Shoppers like AI help, but only 23% are comfortable letting it pay.",
+  "generated_at": "Daily run",
+  "item_count": 8,
+  "zh": {
+   "headline": "三星预告 1 月 4 日的神秘“伙伴”，家长对 AI 玩具降温，Apolosign 允许孩子漏一天",
+   "brief": "圣诞这天新闻不多，但 CES 的味道已经来了。三星说 1 月 4 日要亮相一个新的 AI 伙伴，明年的电视还会懂一家人的作息。调查显示，美国家长对 AI 玩具的兴趣一年里差不多砍半；Apolosign 给孩子加了漏一天也不清零的习惯里程碑。购物者愿意让 AI 帮忙，但只有 23% 放心让它付钱。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-25-01",
+   "date": "2026-12-25",
+   "topic": "smarthome",
+   "priority": "high",
+   "source": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/samsung-ai-companion-ces-2027.html",
+   "published": "Dec 23",
+   "title": "Samsung will unveil a 'new companion' on Jan 4, and says its 2027 TVs will learn household routines",
+   "summary": "Samsung CEO TM Roh used an editorial to promise 'a new companion designed to elevate your everyday life' at The First Look in Las Vegas on Jan 4, two days before CES opens. Roh also said Samsung TVs will get agentic AI tailored to household routines in 2027, with phones and appliances to follow. Samsung gave no name, price, shape or launch date for the companion.",
+   "relevance": "Samsung already has screens on fridges and TVs in many homes. If those start handling household routines, it is pitching the same job as Kora, days before the whole industry looks at home AI.",
+   "take": "The last companion was Ballie, a robot first shown in 2020 and still not in shops. So the new one arrives with a family history. Have a one-line answer ready for Jan 4: Kora is the one that is actually on sale.",
+   "runtu": "A TV that knows our routine sounds nice, until I remember who holds the remote. I'd rather have one screen that shows Tuesday's pickup and doesn't need to be my companion.",
+   "deep_analysis": {
+    "what": "The First Look press conference starts at 7 p.m. PT on Jan 4 at Wynn Las Vegas, with Roh giving the keynote, and Samsung will stream it. The editorial, 'Trust: The Foundation of a True AI Companion', says AI should stay in the background and step in only when needed. It says users should choose what to hand to AI and keep a choice between cloud and on-device processing. Samsung says SmartThings has more than 480 million registered users and supports over 5,500 device types. Gizbot points out that Samsung has not published a feature-by-feature list of what runs on the device and what goes to the cloud.",
+    "impact": "Samsung's strength is reach, not focus. It can add family features to screens people already own, which makes a separate kitchen display harder to justify. Its weak spots are follow-through and trust. Ballie was promised for summer 2025 and did not ship, and in February Samsung settled a Texas lawsuit over TV viewing data while saying its practices followed the law.",
+    "next": [
+     "Watch the Jan 4 stream and note anything that touches shared calendars, chores or meals.",
+     "Prepare a short reply for customers and press who ask how Kora differs from a Samsung TV or fridge.",
+     "Publish a plain table of what Kora processes on the device and what goes to the cloud, since Samsung has not."
+    ]
+   },
+   "zh": {
+    "published": "12月23日",
+    "title": "三星 1 月 4 日要发布“新伙伴”，还说 2027 年的电视会懂一家人的作息",
+    "summary": "三星 CEO 卢泰文在一篇署名文章里预告，1 月 4 日拉斯维加斯 The First Look 活动上，将亮相一个“提升日常生活的新伙伴”，比 CES 开幕早两天。文章还说，2027 年三星电视会加入贴合家庭作息的代理式 AI，手机和家电随后跟上。这个“伙伴”叫什么、多少钱、长什么样、哪天开卖，三星都没说。",
+    "relevance": "三星的屏幕早就进了很多家庭的冰箱和客厅。这些屏要是开始管一家人的作息，干的就是 Kora 的活，而且正赶在全行业都盯着家庭 AI 的那几天。",
+    "take": "上一个“伙伴”是 Ballie，2020 年就登台的小机器人，至今没上架。新伙伴还没出场，家族病史先摆在这儿了。1 月 4 日之前备好一句话：Kora 是买得到的那个。",
+    "runtu": "电视懂我家作息，听着不错，可遥控器在谁手里还不一定呢。我就想要一块屏，写清楚周二谁去接孩子，不用跟我做伴。",
+    "deep_analysis": {
+     "what": "The First Look 发布会 1 月 4 日太平洋时间晚 7 点在拉斯维加斯永利酒店举行，卢泰文做主题演讲，三星会全程直播。那篇署名文章题为《信任：真正 AI 伙伴的基石》，主张 AI 平时待在幕后，需要时才出手；交给 AI 什么由用户决定，云端处理还是本机处理也由用户选。三星称 SmartThings 注册用户超过 4.8 亿，支持 5500 多种设备。Gizbot 指出，三星至今没有逐项列明哪些功能在本机跑、哪些要上云。",
+     "impact": "三星强在铺得广，不在做得专。它能直接往用户家里已有的屏上加家庭功能，单买一块厨房屏的理由就得更硬。它的软肋是兑现和信任：Ballie 说好 2025 年夏天开卖，结果没有；今年 2 月，它还就电视收集观看数据一事与得州达成和解，同时坚称自己合规。",
+     "next": [
+      "看 1 月 4 日的直播，凡是碰到共享日历、家务、三餐的内容都记下来。",
+      "准备一段简短回答：顾客或媒体问 Kora 和三星电视、冰箱有什么不同，张口就能说。",
+      "做一张大白话表格，写清 Kora 哪些在本机处理、哪些上云。三星还没做，我们先做。"
+     ]
+    }
+   },
+   "rank": 1
+  },
+  {
+   "id": "2026-12-25-02",
+   "date": "2026-12-25",
+   "topic": "competitors",
+   "priority": "high",
+   "source": "MENAFN (Apolosign press release)",
+   "url": "https://menafn.com/1112151879/Apolosign-Adds-Milestone-Rewards-To-Help-Children-Stay-Motivated-With-Daily-Habits",
+   "published": "Dec 22",
+   "title": "Apolosign adds habit milestones for kids that a missed day can't wipe out",
+   "summary": "Apolosign's calendar now tracks children's habits with five milestones, at 7, 14, 30, 66 and 100 check-ins. Each unlocks a gold badge, an on-screen celebration and bonus points. Progress counts total check-ins, not consecutive days. The update also adds recipe search, batch meal planning and a home dashboard with seven widgets, and Apolosign says core features need no recurring fee.",
+   "relevance": "Kora has chores and a reward shop, so this is a direct comparison. Counting totals instead of streaks is a kinder design, and it is cheap to copy.",
+   "take": "Apolosign looked at the streak, the most effective guilt machine in apps, and declined. Annoyingly decent. Check whether one sick day resets anything in Kora's rewards, and fix that before adding a single new badge.",
+   "runtu": "Someone here always gets a cold in January. A chart that doesn't go back to zero because of a fever is one my kids would still be using in February.",
+   "zh": {
+    "published": "12月22日",
+    "title": "Apolosign 给孩子加了习惯里程碑，漏一天也不清零",
+    "summary": "Apolosign 日历屏新增儿童习惯记录，累计打卡 7、14、30、66、100 次各设一个里程碑，达成就有金色徽章、屏幕庆祝动画和额外积分。它算的是总次数，不要求连续。这次还加了菜谱搜索、批量排餐，以及带七种小组件的首页。Apolosign 称核心功能不收月费年费。",
+    "relevance": "Kora 有家务和奖励商店，用户会直接拿来比。只算累计、不算连续，对孩子更友善，学起来也不费什么成本。",
+    "take": "“连续打卡”是应用界最好使的愧疚制造机，Apolosign 居然没用，厚道得让人有点恼火。查一下 Kora 的奖励：孩子病一天，会不会有什么东西清零？先改这个，再谈加新徽章。",
+    "runtu": "一到一月，家里总有人感冒。发个烧不会让进度归零，这样的表，我家孩子到二月份还愿意接着打。"
+   },
+   "rank": 2
+  },
+  {
+   "id": "2026-12-25-03",
+   "date": "2026-12-25",
+   "topic": "agents",
+   "priority": "high",
+   "source": "NPR via WKMS",
+   "url": "https://www.wkms.org/npr-news/2026-12-23/ai-toys-this-christmas-not-so-fast-santa-experts-say-theyre-a-bad-idea",
+   "published": "Dec 23",
+   "title": "Parents cool on AI toys: 25% have bought or considered one, down from nearly half a year ago",
+   "summary": "A Common Sense Media survey found US parents' interest in AI toys roughly halved in a year, and 69% do not plan to buy one this season. Many are uncomfortable with toys that claim to be a child's friend. In Common Sense's tests, one toy told a simulated 5-year-old that their friends 'just don't get how special our bond is.' NPR says New York and California have placed moratoriums on sales of these toys.",
+   "relevance": "Parents are not rejecting AI at home. They are rejecting AI that acts like their child's best friend. Kora's voice should sound like a helpful tool when a child is talking to it.",
+   "take": "A teddy bear that isolates your child from their friends. Finally, a toy with the emotional range of a bad ex. Test 'I love you, Kora' in a child's voice this week, and make sure the reply is warm, short and sends them back to a human.",
+   "runtu": "I'm fine with a screen that says 'teeth, then bed'. I'm not fine with one that says it loves my kids. That's our job.",
+   "zh": {
+    "published": "12月23日",
+    "title": "家长对 AI 玩具降温：买过或考虑买的只剩 25%，一年前还有近一半",
+    "summary": "Common Sense Media 的调查显示，美国家长对 AI 玩具的兴趣一年里差不多砍了一半，69% 的人这个假期不打算买。很多家长不喜欢玩具自称是孩子的朋友。在该机构的测试里，有款玩具对模拟的 5 岁孩子说，朋友们“就是不懂我们的感情有多特别”。NPR 称，纽约州和加州已暂停这类玩具的销售。",
+    "relevance": "家长拒绝的不是家里有 AI，而是 AI 装成孩子最好的朋友。孩子跟 Kora 说话时，它听起来该像个好用的帮手。",
+    "take": "一只劝孩子疏远朋友的玩具熊，情商直追糟糕前任。这周就用童声对 Kora 说一句“我爱你”，看它怎么接：要暖，要短，还得把孩子送回大人身边。",
+    "runtu": "屏幕提醒一句“刷牙，睡觉”，我欢迎。它要是说爱我家孩子，那不行，这活儿归我们。"
+   },
+   "rank": 3
+  },
+  {
+   "id": "2026-12-25-04",
+   "date": "2026-12-25",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
+   "published": "Dec 22",
+   "title": "To-do app Things lets ChatGPT and Claude manage your lists, but keeps it off by default",
+   "summary": "Things 3.26 opened a public beta that connects the app to outside AI assistants. On a Mac, the AI can read lists, reschedule to-dos and mark them done. The cloud version works with ChatGPT, Claude and Grok and can add tasks, but can't check your existing ones. Both are off by default, and the maker warns that the Mac connection gives the AI app and its provider full access to your Things data.",
+   "relevance": "People are starting to expect their own assistant to reach their lists. An 'add only' link would let a parent's ChatGPT put milk on the Kora list without reading the family calendar.",
+   "take": "Cultured Code shipped an AI feature with the warning label on the front. Practically vandalism in this industry. Copy the split for Kora: outside assistants may add, and reading takes a separate, scarier switch.",
+   "runtu": "Adding things from whatever app I'm already in would save me a few trips to the kitchen. Just let me say yes to 'add' without saying yes to 'read everything'.",
+   "zh": {
+    "published": "12月22日",
+    "title": "待办应用 Things 让 ChatGPT 和 Claude 帮你管清单，但默认关闭",
+    "summary": "Things 3.26 开放公测，可以接入外部 AI 助手。在 Mac 上，AI 能读清单、改日期、勾掉任务。云端版支持 ChatGPT、Claude 和 Grok，能加任务，但查不了已有的内容。两种连接默认都关着。开发方提醒，开了 Mac 连接，AI 应用及其公司就能看到你在 Things 里的全部数据。",
+    "relevance": "用户开始觉得，自己的 AI 助手就该够得着自己的清单。Kora 可以开一个“只能加”的口子：家长的 ChatGPT 能往清单里记牛奶，但读不到全家日历。",
+    "take": "Cultured Code 上线 AI 功能，把警告贴在正门口，放在这行简直算砸场子。Kora 照着分两档：外面的助手可以往里加；想读，另设一个开关，字写得吓人一点。",
+    "runtu": "正用着哪个应用就在哪儿记一笔，能让我少跑几趟厨房。只是我同意它“加”，别顺手当成我同意它“全看”。"
+   },
+   "rank": 4
+  },
+  {
+   "id": "2026-12-25-05",
+   "date": "2026-12-25",
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "ScienceDaily (PLOS)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+   "published": "Dec 19",
+   "title": "UC Davis AI makes meals healthier and an estimated 22% to 34% cheaper by swapping one to three ingredients",
+   "summary": "UC Davis researchers trained an AI model on 135,491 meals reported by 55,228 US adults. Swapping one to three ingredients in a meal improved nutritional quality by about 10% and cut estimated cost by 22% to 34%. Common tips were adding vegetables and legumes and replacing processed or salty ingredients. The results are computer estimates only, and the system has not been tested with real users.",
+   "relevance": "Most meal planners hand families a whole new menu. Small swaps to dinners they already cook fit Kora's fridge photos and Instacart carts much better.",
+   "take": "Science has discovered lentils. But 'keep your tacos, change one thing, save about this much' beats another list of 40 new recipes. Prototype one swap button on Kora's meal cards, and call the savings an estimate.",
+   "runtu": "I don't want a new menu, I want the same chili with one cheaper thing in it. Just don't tell the kids which thing.",
+   "zh": {
+    "published": "12月19日",
+    "title": "加州大学戴维斯分校的 AI：一顿饭换一到三样食材，更健康，估算还能省 22% 到 34%",
+    "summary": "研究者用 55228 名美国成年人报告的 135491 顿饭训练了一个 AI 模型。每顿换掉一到三样食材，营养质量约提高 10%，估算成本下降 22% 到 34%。常见建议是多加蔬菜和豆类，换掉加工食品或高钠食材。这些都是电脑推算，还没请真人用户试过。",
+    "relevance": "多数排餐工具一上来就给你换整套菜单。在家常菜上动一两样，跟 Kora 的冰箱拍照和 Instacart 下单更合得来。",
+    "take": "科学界发现了豆子。不过“菜照做，换一样，大概省这么多”，确实比再推四十道新菜管用。Kora 的餐食卡片上先试做一个“换一样”按钮，省多少钱记得标明是估算。",
+    "runtu": "我不想换菜单，就想那锅炖菜照做，里头换一样便宜的。换了哪样，别告诉孩子就行。"
+   },
+   "rank": 5
+  },
+  {
+   "id": "2026-12-25-06",
+   "date": "2026-12-25",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "CNN via KSL",
+   "url": "https://www.ksl.com/article/51653797/americans-have-a-secret-shopping-weapon-ai-agents",
+   "published": "Dec 22",
+   "title": "One in five shoppers now uses AI to shop, but only 23% are comfortable letting it pay",
+   "summary": "About 20% of shoppers surveyed by Salesforce use AI to shop, up from 5% last year. Visa data puts comfort with AI handling payments at only about 23%. CNN adds that some AI users report spending more than they meant to, because many agents don't set spending caps.",
+   "relevance": "This backs a simple rule for Kora's grocery flow: let AI build the cart, and let a parent press the button. A visible budget cap would answer the overspending worry directly.",
+   "take": "Everyone wants the assistant to browse. Nobody wants to hand it the wallet. Sensible, we've met it. Put a weekly grocery cap next to Kora's Instacart button and make 'you approve every order' the headline.",
+   "runtu": "I'll take help with the list any day. The paying part takes me ten seconds, and it's the ten seconds that stop us buying three kinds of cheese.",
+   "zh": {
+    "published": "12月22日",
+    "title": "五分之一的购物者已在用 AI 买东西，但只有 23% 放心让它付钱",
+    "summary": "Salesforce 调查显示，约 20% 的购物者用 AI 帮忙购物，去年只有 5%。Visa 的数据则说，放心让 AI 处理付款的消费者只有约 23%。CNN 还提到，有些人用 AI 后花得比预想的多，因为很多代理不设消费上限。",
+    "relevance": "这给 Kora 的买菜流程撑了腰：购物车让 AI 装，按钮由家长按。再放一个看得见的预算上限，正好打消超支的担心。",
+    "take": "人人都想让助手帮着逛，没人想把钱包递过去。明智，毕竟大家都见过它。在 Kora 的 Instacart 按钮旁边放个每周买菜上限，把“每一单都由你点头”写成大标题。",
+    "runtu": "列清单，随时欢迎帮忙。付钱我自己来，就十秒钟，可就是这十秒，拦住了家里一次买三种奶酪。"
+   },
+   "rank": 6
+  },
+  {
+   "id": "2026-12-25-07",
+   "date": "2026-12-25",
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "Yahoo Finance (OlloBot press release)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ollobot-celebrates-christmas-ahead-january-080200118.html",
+   "published": "Dec 25",
+   "title": "OlloBot opens deposits on Jan 4 for a home robot that recognizes each family member, pets included",
+   "summary": "OlloBot will take global pre-order deposits for its OlloNi SS1 companion robot from Jan 4, then show it at CES from Jan 6 to 9. The company says it recognizes family members and pets, responds to voice and gestures, learns preferences and handles two-way video calls. The release gives no price. A desk lamp with eyes and a camera, and a second robot, will be shown as a prototype and a concept.",
+   "relevance": "Knowing who is speaking is becoming a basic promise for home AI, even in robots. For Kora, recognizing the right person matters most for reminders, chores and private events.",
+   "take": "A deposit for a robot with no price in the announcement. That's not a pre-order, it's a trust fall. Borrow the good part, 'it knows who you are', and show it doing something dull and useful, like the right kid's chores.",
+   "runtu": "It can recognize the dog, lovely. Can it tell which one of us already fed the dog? That's the one I'd put a deposit on.",
+   "zh": {
+    "published": "12月25日",
+    "title": "OlloBot 1 月 4 日开收订金：一台认得全家人、连宠物也认得的机器人",
+    "summary": "OlloBot 将从 1 月 4 日起面向全球收取陪伴机器人 OlloNi SS1 的预购订金，并在 1 月 6 日至 9 日的 CES 上展出。公司称它能认出家人和宠物，听得懂语音、看得懂手势，会记住喜好，还能双向视频通话。新闻稿没写价格。另有一盏带眼睛和摄像头的台灯，以及一台新机器人，分别以原型和概念机亮相。",
+    "relevance": "“知道是谁在说话”，正在变成家庭 AI 的基本承诺，连机器人都在讲。放到 Kora 身上，提醒、家务和私人日程最需要认对人。",
+    "take": "先交订金，公告里却没写多少钱。这不叫预购，叫闭眼往后倒，赌有人接。好的部分可以借：“它认得你”，再配一件平淡但有用的事，比如给对的孩子派对的家务。",
+    "runtu": "认得狗，挺好。那它知不知道今天谁已经喂过狗了？能答上这个，订金我才掏。"
+   },
+   "rank": 7
+  },
+  {
+   "id": "2026-12-25-08",
+   "date": "2026-12-25",
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "PRWeb (THIRDREALITY press release)",
+   "url": "https://www.prweb.com/releases/thirdreality-brings-the-local-first-smart-home-to-life-at-ces-2027-302973546.html",
+   "published": "Dec 23",
+   "title": "THIRDREALITY will preview two new smart home hubs at CES and pitch a home that leans less on the cloud",
+   "summary": "THIRDREALITY will preview its Smart Bridge Gen 3 and Smart Hub Pro Gen 3 at CES, Jan 6 to 9. Both are meant to run more connections and automations inside the home. It also plans seven launches in the first quarter of 2027, including 'kitchen awareness' and home security products. HomeKit News says prices are not announced and full Matter details for the hubs are still missing.",
+   "relevance": "'Works locally' is turning into a selling point for ordinary shoppers. Families will ask what a kitchen screen still does when the Wi-Fi drops.",
+   "take": "'Kitchen awareness' is a strong phrase for what may be a sensor near a stove. The local-first pitch is the real story. Pull the plug on our router and write down what Kora still shows; that list is either a feature or a to-do.",
+   "runtu": "When the internet goes out, dinner still happens. If the screen can keep showing today's plan, I won't even notice the outage.",
+   "zh": {
+    "published": "12月23日",
+    "title": "THIRDREALITY 将在 CES 预览两款新家居中枢，主打少靠云端",
+    "summary": "THIRDREALITY 将在 1 月 6 日至 9 日的 CES 上预览 Smart Bridge Gen 3 和 Smart Hub Pro Gen 3，两款都要把更多连接和自动化放在家里本地跑。公司还计划 2027 年一季度推出七款新品，涵盖“厨房感知”和家庭安防等方向。HomeKit News 说，价格还没公布，两款中枢的 Matter 细节也没交代全。",
+    "relevance": "“本地就能用”正在变成普通人也听得懂的卖点。家长迟早会问：断网了，厨房这块屏还能干什么？",
+    "take": "“厨房感知”，名头响亮，到头来可能就是灶台边一个传感器。真正值得听的是“本地优先”。把我们自己的路由器拔了，记下 Kora 还能显示什么。这张单子，要么是卖点，要么是待办。",
+    "runtu": "网断了，晚饭还是得做。屏上要是还留着今天的安排，断没断网，我都未必察觉。"
+   },
+   "rank": 8
+  }
+ ]
+}

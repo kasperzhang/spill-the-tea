@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-25",
+   "number": 61,
+   "headline": "Samsung teases a mystery companion for Jan 4, parents go cold on AI toys, and Apolosign forgives a missed chore day",
+   "brief": "A quiet Christmas issue, with CES already in view. Samsung promised a new AI companion on Jan 4 and TVs that learn household routines. A survey found US parents' interest in AI toys roughly halved in a year, and Apolosign gave kids habit milestones that survive a missed day. Shoppers like AI help, but only 23% are comfortable letting it pay.",
+   "generated_at": "Daily run",
+   "item_count": 8,
+   "zh": {
+    "headline": "三星预告 1 月 4 日的神秘“伙伴”，家长对 AI 玩具降温，Apolosign 允许孩子漏一天",
+    "brief": "圣诞这天新闻不多，但 CES 的味道已经来了。三星说 1 月 4 日要亮相一个新的 AI 伙伴，明年的电视还会懂一家人的作息。调查显示，美国家长对 AI 玩具的兴趣一年里差不多砍半；Apolosign 给孩子加了漏一天也不清零的习惯里程碑。购物者愿意让 AI 帮忙，但只有 23% 放心让它付钱。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-24",
    "number": 60,
    "headline": "Google's Canadian caller may only dial the US, Gemini for kids costs $1 billion, and a $999-a-month necklace runs errands",
