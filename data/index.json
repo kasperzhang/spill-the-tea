@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-26",
+   "number": 62,
+   "headline": "A family screen that swivels to face you heads to CES, a ChatGPT Dot digs up $850, and kids' AI chats are not for sale",
+   "brief": "A quiet Boxing Day with one new rival to watch: Memkee will show a 13.4-inch family agent at CES that says it keeps its AI and your data at home. A Reddit user says ChatGPT's Dot recovered a forgotten $850 refund, though nobody has verified it. A court order keeps known minors' chats out of the Character.AI sale, and New York's governor vetoed a ban on personalized pricing.",
+   "generated_at": "Daily run",
+   "item_count": 7,
+   "zh": {
+    "headline": "会转头看你的家庭屏要上 CES，ChatGPT 的 Dot 翻出 850 美元，孩子的 AI 聊天不许卖",
+    "brief": "节礼日新闻不多，但多了一个要盯的对手：Memkee 将在 CES 展出 13.4 英寸的“家庭代理”，主打 AI 和数据都不出家门。一位 Reddit 用户说，ChatGPT 的 Dot 帮忙要回了早就忘掉的 850 美元，不过没人核实过。Character.AI 破产出售，法院命令不许带走已知未成年人的聊天记录；纽约州长则否决了“看人定价”禁令。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-25",
    "number": 61,
    "headline": "Samsung teases a mystery companion for Jan 4, parents go cold on AI toys, and Apolosign forgives a missed chore day",

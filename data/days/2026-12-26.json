@@ -1,0 +1,196 @@
+{
+ "issue": {
+  "id": "2026-12-26",
+  "number": 62,
+  "headline": "A family screen that swivels to face you heads to CES, a ChatGPT Dot digs up $850, and kids' AI chats are not for sale",
+  "brief": "A quiet Boxing Day with one new rival to watch: Memkee will show a 13.4-inch family agent at CES that says it keeps its AI and your data at home. A Reddit user says ChatGPT's Dot recovered a forgotten $850 refund, though nobody has verified it. A court order keeps known minors' chats out of the Character.AI sale, and New York's governor vetoed a ban on personalized pricing.",
+  "generated_at": "Daily run",
+  "item_count": 7,
+  "zh": {
+   "headline": "会转头看你的家庭屏要上 CES，ChatGPT 的 Dot 翻出 850 美元，孩子的 AI 聊天不许卖",
+   "brief": "节礼日新闻不多，但多了一个要盯的对手：Memkee 将在 CES 展出 13.4 英寸的“家庭代理”，主打 AI 和数据都不出家门。一位 Reddit 用户说，ChatGPT 的 Dot 帮忙要回了早就忘掉的 850 美元，不过没人核实过。Character.AI 破产出售，法院命令不许带走已知未成年人的聊天记录；纽约州长则否决了“看人定价”禁令。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-26-01",
+   "date": "2026-12-26",
+   "rank": 1,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "36Kr Europe",
+   "url": "https://eu.36kr.com/en/p/4127662879824648",
+   "published": "Dec 25",
+   "title": "Memkee will bring Mind to CES: a 13.4-inch family screen that turns to face you and runs its AI at home",
+   "summary": "Memkee will show Mind, which it calls a 'family agent', at CES 2027 (booth 35939, South Hall). The screen rotates and tilts, recognizes family members, and links their conversations, schedules and preferences to one shared family memory stored on the device. Its website also lists a shared calendar with Google, Apple and Outlook sync, kids' routines, and an e-ink organizer.",
+   "relevance": "This is close to Kora's own pitch: one shared screen, calendar, kids' routines and voice. Memkee's extra claim is that the AI and the family's data stay in the house, and booth visitors may ask how Kora compares.",
+   "take": "A calendar that swivels to look at you while promising it isn't sharing anything. Memkee's own pages can't agree on whether it holds 32TB or 46TB, so at least one memory is already fuzzy. Send someone to booth 35939 on day one, and ask what still works with the Wi-Fi off.",
+   "runtu": "I don't need the screen to follow me around the kitchen. I need it to know who has swimming on Thursday. But 'it stays in our house' is a sentence I'd remember in a store.",
+   "zh": {
+    "published": "12月25日",
+    "title": "Memkee 将带 Mind 去 CES：13.4 英寸家庭屏，会转头看你，AI 在家里本地跑",
+    "summary": "Memkee 将在 CES 2027 展出 Mind（南馆 35939 展位），自称“家庭代理”。屏幕能转能俯仰，认得出家里每个人，还把各人的对话、日程和偏好连成一份全家共享的记忆，存在设备里。官网还列出了共享日历（可同步谷歌、苹果和 Outlook）、孩子的日常流程，以及一款墨水屏日程板。",
+    "relevance": "这和 Kora 的卖点很接近：一块全家共用的屏，加上日历、孩子的日常和语音。Memkee 多喊了一句“AI 和数据都不出家门”，展台上很可能有人拿它来问 Kora。",
+    "take": "一块会扭头盯着你看的日历，一边盯一边说“放心，我谁也不告诉”。存储到底是 32TB 还是 46TB，它自家网页都对不上，看来记忆已经开始模糊了。开展第一天就派人去 35939，问一句：断了网还剩哪些功能？",
+    "runtu": "屏幕不用跟着我满厨房转，记得住周四谁要游泳就行。不过“东西都留在家里”这句话，我在店里听到会记住。",
+    "deep_analysis": {
+     "what": "Mind 是一台桌面设备，13.4 英寸触摸屏装在电动底座上。Memkee 说照片识别和 AI 代理都在设备上运行，重要的事会先问过家人。产品页写着每日简报、免费的 Essentials 档，以及付费的 AI Plus 档（送三个月）。商店的产品数据里标价 799 美元，但显示不可购买，官网目前只收候补名单。我们没找到公布的发货日期，也没找到独立评测。",
+     "impact": "日历、清单、日常流程和语音，都和 Kora 重叠。不同的是讲法：本地 AI、长期的家庭记忆，外加一副会动的身子。799 美元要是真的，比 Kora 的起步价高出一大截，所以它抢的更多是话题，不是订单。“在家里跑”说起来很简单，没准备的话却不好接。",
+     "next": [
+      "尽早去 35939 展位，录下 Mind 现场能做什么，包括断网以后。",
+      "给 Kora 展台同事备好两句话，回答“我家的数据是在家里处理，还是上云？”",
+      "加入 Memkee 的候补名单，盯住最终价格、发货日期和 AI Plus 的收费。"
+     ]
+    }
+   },
+   "deep_analysis": {
+    "what": "Mind is a desktop device with a 13.4-inch touchscreen on a motorized base. Memkee says photo recognition and the AI agent run on the device, and that it checks with the family before anything important. Its product page describes a daily briefing, a free Essentials tier, and a paid AI Plus tier with three months free. The store's product data lists $799 but marks it unavailable, and the site is taking a waitlist. We found no announced ship date and no independent review.",
+    "impact": "The features overlap with Kora on calendar, lists, routines and voice. The difference is the story: local AI, long-term family memory, and a body that moves. If $799 holds, it sits far above Kora's entry price, so it is more of a threat to the message than to sales. 'Runs at home' is simple to say and hard to answer without a prepared reply.",
+    "next": [
+     "Visit booth 35939 early and record what Mind does live, including with the Wi-Fi switched off.",
+     "Give the Kora booth team a two-line answer to 'is my family's data processed at home or in the cloud?'",
+     "Join Memkee's waitlist to catch the final price, ship date and what AI Plus costs."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-02",
+   "date": "2026-12-26",
+   "rank": 2,
+   "topic": "agents",
+   "priority": "high",
+   "source": "Tech Times UK",
+   "url": "https://www.techtimes.co.uk/chatgpt-dot-recovers-forgotten-airline-refund-1811344",
+   "published": "Dec 22",
+   "title": "A ChatGPT Dot remembered a cancelled flight, and its user says about $850 came back within a day",
+   "summary": "A Reddit user says their ChatGPT Dot brought up a Dubai flight cancelled months earlier and asked whether to try the refund claim again. They said yes, and say the airline refunded about $850 in under 24 hours. Others shared similar stories, including an accidental hotel booking caught before the cancellation deadline. TechRadar noted that the accounts were not independently verified.",
+   "relevance": "The appeal is an assistant that notices something forgotten and then asks. Kora already sees calendars and receipts, so return windows and cancellation deadlines are a natural place to do the same.",
+   "take": "The airline offered a credit and hoped everyone would forget. Then someone brought a robot that doesn't. One Reddit post isn't proof, but it is a better ad than anything OpenAI has paid for. Try one Kora nudge first: 'this return window closes Friday'.",
+   "runtu": "This is the first agent story that sounds like my kitchen drawer: old receipts and money we gave up on. Remind me once, let me say yes, and don't make me feel bad about the drawer.",
+   "zh": {
+    "published": "12月22日",
+    "title": "ChatGPT 的 Dot 想起一趟取消的航班，用户说不到一天就退回约 850 美元",
+    "summary": "一位 Reddit 用户说，自己的 ChatGPT Dot 主动翻出几个月前被取消的迪拜航班，问要不要再申请一次退款。用户点了头，说不到 24 小时，航空公司就退了约 850 美元。还有人分享了类似经历，比如误订的酒店赶在免费取消截止前被发现。TechRadar 提醒，这些说法都没有经过独立核实。",
+    "relevance": "打动人的地方在于：它替你记得一件你忘了的事，然后先问你。Kora 本来就看得到日历和小票，退货期限、取消截止日，正好可以照这个路子做。",
+    "take": "航空公司给了张抵用券，就等着大家忘掉。结果有人带来一个忘不掉的机器人。一条 Reddit 帖子当不了证据，但比 OpenAI 花钱买的广告都好使。Kora 先试一条提醒就够：“这件东西周五过了就不能退。”",
+    "runtu": "总算有个 AI 代理的故事，像我家那个抽屉了：一堆旧小票，还有早就不指望的钱。提醒我一次，等我点头，就别数落那个抽屉了。"
+   }
+  },
+  {
+   "id": "2026-12-26-03",
+   "date": "2026-12-26",
+   "rank": 3,
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "iTech Post",
+   "url": "https://www.itechpost.com/articles/238086/20261223/how-set-family-calendar-echo-show-16-without-showing-every-appointment.htm",
+   "published": "Dec 23",
+   "title": "Echo Show 16 guide warns: recognizing your voice or face doesn't guarantee your private appointments stay off the family screen",
+   "summary": "A setup guide for Amazon's new Echo Show 16 says Voice ID and Visual ID do not guarantee that personal appointments stay hidden from the shared Family Organizer view. It suggests a separate family calendar, neutral event titles, and checking what the idle screen shows. It adds that linking a calendar stores a copy in Amazon's cloud.",
+   "relevance": "Every shared family screen has this problem, Kora included. A clear 'show as busy' choice for each calendar would be easy to explain and easy to demo.",
+   "take": "Amazon built a screen that knows your face and may still tell the whole kitchen about your dentist. The workaround is to name your events vaguely, which is also how people hide presents. Check that Kora can show 'busy' instead of the title, and put it in the first five minutes of setup.",
+   "runtu": "Someone here always spots the surprise party on the calendar. I want one tap that says 'just show I'm busy', not a list of tips for outsmarting my own wall.",
+   "zh": {
+    "published": "12月23日",
+    "title": "Echo Show 16 设置指南提醒：认得你的声音和脸，不保证你的私人日程不上全家的屏",
+    "summary": "一篇针对亚马逊新品 Echo Show 16 的设置指南说，Voice ID 和 Visual ID 并不能保证个人日程不出现在共享的家庭管家界面上。文章建议单独建一个家庭日历，日程标题写得含糊些，再看看待机画面上到底露出了什么。文章还提到，关联日历后，亚马逊云端会存一份副本。",
+    "relevance": "凡是全家共用的屏，都绕不开这个问题，Kora 也一样。每个日历给一个清楚的“只显示有事”选项，好解释，也好演示。",
+    "take": "亚马逊做了块认得你脸的屏，照样可能把你看牙的事播给全厨房。解决办法是把日程名写含糊点，跟藏礼物一个思路。查一下 Kora 能不能只显示“有事”、不露标题，能的话就放进开机设置的头五分钟。",
+    "runtu": "惊喜派对写进日历，家里总有人先看见。我要的是点一下“只显示我有事”，不是一份跟自家墙面斗智斗勇的攻略。"
+   }
+  },
+  {
+   "id": "2026-12-26-04",
+   "date": "2026-12-26",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Oregon Department of Justice",
+   "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-secures-agreement-kids-private-character-ai-chats-are-not-for-sale/",
+   "published": "Dec 22",
+   "title": "Character.AI is being sold in bankruptcy, but known minors' private chats can't go with it",
+   "summary": "A court order dated Dec 22 bars Character.AI's buyer, Smirks & Pangs, from taking personal information or chat histories of users known to be under 18. Adults' chats are held separately until each person opts in, and are deleted after three years without an answer. A court-appointed privacy ombudsman counted 190 million accounts, more than 100 million of them belonging to minors.",
+   "relevance": "Parents are learning that what a child tells an AI can end up as an asset in a sale. A family product should be able to say what happens to its data if the company is ever sold or closes.",
+   "take": "The chatbot went bankrupt, and the diaries were on the inventory list. It took attorneys general from dozens of states to get the kids' ones off the shelf. Add two lines to Kora's privacy page: what happens to family data if we're ever sold, and how to delete it today.",
+   "runtu": "I never thought to ask who gets the chats if the company goes under. Now I will. Tell me before I buy, in a sentence I can read while the pasta boils.",
+   "zh": {
+    "published": "12月22日",
+    "title": "Character.AI 破产出售，但已知未成年人的私密聊天不能一起卖",
+    "summary": "12 月 22 日的法院命令规定，买家 Smirks & Pangs 不得接收已知未满 18 岁用户的个人信息和聊天记录。成年人的聊天单独存放，本人同意才移交，三年没回应就删除。据隐私监察员向法院提交的报告，Character.AI 全球有 1.9 亿个账户，其中超过 1 亿个属于未成年人。",
+    "relevance": "家长开始明白，孩子对 AI 说的话，有一天可能变成被拍卖的资产。做家庭产品的，应该说得清：公司要是被卖或关门，数据怎么办。",
+    "take": "聊天机器人破产了，清点家当时翻出来一堆孩子的日记。好在几十个州的总检察长一起出面，才把它们从货架上撤下来。Kora 的隐私页加两句话：公司要是被卖，家庭数据怎么处理；今天想删，点哪里。",
+    "runtu": "公司倒了，聊天记录归谁？我以前从没想过要问，以后会问了。买之前就告诉我，一句话，煮面的工夫能看完的那种。"
+   }
+  },
+  {
+   "id": "2026-12-26-05",
+   "date": "2026-12-26",
+   "rank": 5,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "Food World News",
+   "url": "https://www.foodworldnews.com/articles/82174/20261222/hochul-vetoes-new-york-personalized-pricing-ban.htm",
+   "published": "Dec 22",
+   "title": "New York's governor vetoes a ban on prices set from your personal data, leaving shoppers with a warning label",
+   "summary": "Governor Kathy Hochul vetoed the One Fair Price Act on Dec 19, calling it too broad and saying some personalized discounts help customers. Stores must still post a notice when an algorithm uses personal data to set a price. New York City has its own ban, due to take effect in December 2027. Walmart and Kroger say they don't use surveillance pricing.",
+   "relevance": "Families may start asking whether the price they see is the price everyone sees. That matters for any screen that passes a grocery list to a store, including Kora.",
+   "take": "New York's plan for personalized prices is a sign saying 'we personalized your price'. Refreshing honesty, same bill. Kora can promise something shorter: we never use your family's data to set a price. Get legal to check it, then print it.",
+   "runtu": "I already compare prices with my group chat, so apparently we are the regulator now. Just show me the total, and tell me if my neighbour would see the same one.",
+   "zh": {
+    "published": "12月22日",
+    "title": "纽约州长否决“看人定价”禁令，留给买菜人的是一张提示牌",
+    "summary": "12 月 19 日，纽约州长霍楚尔（Kathy Hochul）否决了《One Fair Price Act》，理由是范围太宽，而且有些个性化折扣对顾客有好处。商家用算法加个人数据定价时，仍须张贴提示。纽约市另有一部自己的禁令，预计 2027 年 12 月生效。沃尔玛和 Kroger 都说自己不这么定价。",
+    "relevance": "以后家长可能会问：我看到的价，和别人看到的一样吗？凡是把买菜清单交给商店的屏幕，都会碰上这个问题，Kora 也不例外。",
+    "take": "纽约对“看人定价”的办法，是立块牌子告诉你“这价是看着你定的”。坦诚得很，钱照付。Kora 可以承诺一句更短的：绝不拿你家的数据定价。先让法务过一遍，再印出来。",
+    "runtu": "我们本来就在群里互相报菜价，看来现在监管归我们管了。总价给我看清楚，再告诉我邻居看到的是不是同一个数。"
+   }
+  },
+  {
+   "id": "2026-12-26-06",
+   "date": "2026-12-26",
+   "rank": 6,
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "Counterpoint Research",
+   "url": "https://counterpointresearch.com/en/insights/apple-homeview-smart-display-siri-ai-smart-home",
+   "published": "Dec 23",
+   "title": "Counterpoint: Wi-Fi smart home shipments slipped 3% in 2026, just as Apple walked in with HomeView",
+   "summary": "Counterpoint puts global Wi-Fi smart home shipments at about 1.02 billion units in 2026, down from 1.05 billion. Devices and appliances fell 12% and entertainment fell 6%, while lighting grew 9% and energy devices grew 6%. It notes that HomeView, at $299, costs more than the $249 Echo Show 11 and the $229 Nest Hub Max.",
+   "relevance": "The market is not lifting everyone right now, so a family screen has to be bought for a clear reason. Being one more smart gadget is a weak pitch at CES.",
+   "take": "A billion gadgets shipped, and the growth story is light bulbs. Apple joined the party as the snacks ran out. At CES, sell Kora as the thing that fixes Tuesday, and never open with the words 'smart home'.",
+   "runtu": "Nobody at our table has ever asked for a smarter home. We've asked who is picking up whom. Sell me that and I won't care what category it's in.",
+   "zh": {
+    "published": "12月23日",
+    "title": "Counterpoint：2026 年 Wi-Fi 智能家居出货量下滑 3%，苹果 HomeView 偏偏这时进场",
+    "summary": "Counterpoint 估算，2026 年全球 Wi-Fi 智能家居出货约 10.2 亿台，上一年是 10.5 亿台。设备和家电类跌了 12%，娱乐类跌了 6%；照明涨了 9%，能源类涨了 6%。报告还提到，299 美元的 HomeView 比 249 美元的 Echo Show 11 和 229 美元的 Nest Hub Max 都贵。",
+    "relevance": "大盘眼下带不动所有人，家庭屏得给人一个非买不可的理由。在 CES 上只说自己是又一件智能设备，分量不够。",
+    "take": "一年出货十亿台，撑场面的居然是灯泡。苹果赶到派对时，零食刚好吃完。CES 上就把 Kora 讲成“搞定周二”的那个东西，开场千万别提“智能家居”四个字。",
+    "runtu": "我们家饭桌上从没人说过想要更智能的家，倒是天天有人问今天谁接谁。把这件事解决了，它算哪一类产品我都无所谓。"
+   }
+  },
+  {
+   "id": "2026-12-26-07",
+   "date": "2026-12-26",
+   "rank": 7,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "AP via 1News",
+   "url": "https://1news.co.nz/2026/12/26/what-happened-when-ai-agents-went-undercover-to-bait-scammers",
+   "published": "Dec 26",
+   "title": "AI agents went undercover to bait scammers, and one anti-scam firm says 30% to 40% of its targets now use AI too",
+   "summary": "AP and Frontline had a fraud-prevention firm build AI personas to talk to scammers under human supervision. One, named Travis, was approached by more than 100 apparent scammers in nine months. Apate AI, which runs about 500,000 scam-baiting agents, estimates that 30% to 40% of the scammers it engages now use AI, up from 2% to 5% in early 2025.",
+   "relevance": "As more scams use AI, people will trust unexpected AI contact less. Kora's calls need to say who they are, who they are calling for, and why, in the first few seconds.",
+   "take": "Robots pretending to be people, talking to robots pretending to be in love. Somewhere a phone bill is having the time of its life. Listen to Kora's first ten seconds on a call this week: if it could pass for a scam, rewrite it.",
+   "runtu": "My rule at home is simple: if a voice rushes us or asks for money, hang up. Any helper that calls on our behalf should be the calm one, and say straight away whose helper it is.",
+   "zh": {
+    "published": "12月26日",
+    "title": "AI 代理去当卧底钓骗子；一家反诈公司估计，它碰上的骗子有三四成也在用 AI",
+    "summary": "美联社和 Frontline 请一家反诈公司做了几个 AI 假身份，在真人监督下和骗子聊天。其中叫 Travis 的，九个月里被 100 多个疑似骗子找上门。另一家反诈公司 Apate AI 手下约有 50 万个钓骗子的代理，它估计自己碰上的骗子里，如今 30% 到 40% 用上了 AI，2025 年初只有 2% 到 5%。",
+    "relevance": "骗子越爱用 AI，大家对突然冒出来的 AI 就越不放心。Kora 打出去的电话，头几秒就得说清：我是谁，替谁打，为了什么事。",
+    "take": "一群装成人的机器人，陪一群装深情的机器人聊天，只有话费单是真心的。这周把 Kora 打电话的头十秒录下来听一遍，要是听着像骗子，就重写。",
+    "runtu": "我家的规矩很简单：电话里催得急的、开口要钱的，挂掉。替我们打电话的帮手，说话要稳，一上来就讲明白是替谁打的。"
+   }
+  }
+ ]
+}
