@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-27",
+   "number": 63,
+   "headline": "Skylight rides the Christmas app charts, Cozyla teases a CES surprise, and Dutch shoppers are told to skip Muse",
+   "brief": "Skylight's app sat near the top of the US App Store on Christmas Day, but ranks much lower in Canada. Cozyla promises something new at CES without saying what. The Dutch consumer association advises against Meta's Muse, a Dutch court banned sales of Meta's smart glasses, and Gemini can now read Android texts if you let it.",
+   "generated_at": "Daily run",
+   "item_count": 8,
+   "zh": {
+    "headline": "Skylight 冲上圣诞应用榜，Cozyla 预告 CES 新品，荷兰消协劝大家别用 Muse",
+    "brief": "圣诞节当天，Skylight 的应用冲到美国 App Store 前列，在加拿大却低得多。Cozyla 说 CES 有新品，但不说是什么。荷兰消费者协会劝大家别用 Meta 的 Muse，荷兰法院又禁售了 Meta 的智能眼镜；Gemini 则可以读安卓短信了，前提是你点头。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-26",
    "number": 62,
    "headline": "A family screen that swivels to face you heads to CES, a ChatGPT Dot digs up $850, and kids' AI chats are not for sale",

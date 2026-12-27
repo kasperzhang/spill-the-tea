@@ -1,0 +1,219 @@
+{
+ "issue": {
+  "id": "2026-12-27",
+  "number": 63,
+  "headline": "Skylight rides the Christmas app charts, Cozyla teases a CES surprise, and Dutch shoppers are told to skip Muse",
+  "brief": "Skylight's app sat near the top of the US App Store on Christmas Day, but ranks much lower in Canada. Cozyla promises something new at CES without saying what. The Dutch consumer association advises against Meta's Muse, a Dutch court banned sales of Meta's smart glasses, and Gemini can now read Android texts if you let it.",
+  "generated_at": "Daily run",
+  "item_count": 8,
+  "zh": {
+   "headline": "Skylight 冲上圣诞应用榜，Cozyla 预告 CES 新品，荷兰消协劝大家别用 Muse",
+   "brief": "圣诞节当天，Skylight 的应用冲到美国 App Store 前列，在加拿大却低得多。Cozyla 说 CES 有新品，但不说是什么。荷兰消费者协会劝大家别用 Meta 的 Muse，荷兰法院又禁售了 Meta 的智能眼镜；Gemini 则可以读安卓短信了，前提是你点头。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-27-01",
+   "date": "2026-12-27",
+   "rank": 1,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+   "published": "Dec 25",
+   "title": "Skylight's app landed near the top of the US App Store on Christmas Day, right beside Alexa",
+   "summary": "9to5Mac checked Apple's US free iPhone chart around 6:30 p.m. Pacific on Christmas Day. Skylight's app sat in a run of gift companion apps starting at #12, alongside Amazon Alexa. When we checked Apple's own chart feed this morning, Skylight was #15 in the US and #41 in Canada, while Alexa was #21 in the US and #8 in Canada. The app also serves Skylight's photo frames, and a chart rank is not a sales figure.",
+   "relevance": "This is the clearest public sign yet that family screens were a real gift this year. It also shows a gap: Skylight ranks far lower in Canada, Kora's home market.",
+   "take": "Nobody downloads a calendar app at Christmas for fun. Somewhere behind that rank, people in pyjamas are typing in the dentist. In Canada it's only #41. Mind the gap, then fill it.",
+   "runtu": "The chart says who unwrapped one. It doesn't say who still looks at it in February, when the first excitement is gone and the permission slips are back. That's the month I'd judge any of them on.",
+   "zh": {
+    "published": "12月25日",
+    "title": "圣诞节当天，Skylight 的应用冲到美国 App Store 前列，跟 Alexa 挨着",
+    "summary": "9to5Mac 在圣诞节太平洋时间傍晚 6:30 左右看了美国 iPhone 免费榜，从第 12 名起是一串礼物配套应用，Skylight 和 Amazon Alexa 都在其中。我们今早查了苹果自己的榜单数据：Skylight 在美国第 15、加拿大第 41；Alexa 在美国第 21、加拿大第 8。要注意，这个应用也管 Skylight 的相框，而且榜单名次不等于销量。",
+    "relevance": "这是目前最明显的公开信号：今年真有不少家庭把家庭屏当礼物送。它也露出一个空档：在 Kora 的大本营加拿大，Skylight 的名次低得多。",
+    "take": "没人大过节的下载个日历应用解闷。这名次背后，是一群穿着睡衣的人正往里敲牙医预约。加拿大才第 41？瓜田里空着这么大一块地，还不赶紧去种。",
+    "runtu": "榜单只告诉你谁家拆了礼物，没告诉你二月份谁还在看它。新鲜劲过了、学校的回执单又堆起来的时候，才见真章。",
+    "deep_analysis": {
+     "what": "9to5Mac 列出美国免费榜从第 12 名起连着的五个应用：Amazon Alexa、Skylight、Garmin Connect、Tin Can 和 Bambu Handy。相框类的 Aura Frames（第 7）和 Frameo（第 10）更靠前。12 月 27 日早上，苹果榜单数据显示 Skylight 在美国第 15、加拿大第 41。两国前 100 名里，我们都没看到 Hearth、Cozyla 或 Nori。Skylight 的日历和相框共用一个应用，各占多少没法知道。",
+     "impact": "新用户这周正在开机设置，第一印象就在这几天定下来。有人会碰到限制，比如某些功能要付费的 Plus 才能用，然后开始货比三家。加拿大名次低得多，说明那边的格局可能还没定，不过单看一次榜单，说不清原因。",
+     "next": [
+      "一月份每天记一下 Skylight 在美国和加拿大的名次，看礼物热度退得多快。",
+      "准备一份大白话的“从别家家庭日历搬过来”指南，给一月份来比较的人看。",
+      "接下来两周翻一翻 Skylight 应用的新评论，记下那些 Kora 已经解决的设置难题。"
+     ]
+    }
+   },
+   "deep_analysis": {
+    "what": "9to5Mac listed five apps in a row from #12 on the US free iPhone chart: Amazon Alexa, Skylight, Garmin Connect, Tin Can and Bambu Handy. Photo frame apps Aura Frames (#7) and Frameo (#10) ranked higher. On the morning of Dec 27, Apple's feed had Skylight at #15 in the US and #41 in Canada. We saw no Hearth, Cozyla or Nori app in either country's top 100. Skylight uses one app for calendars and frames, so the split between them is unknown.",
+    "impact": "New owners are setting up their screens this week, and first impressions form now. Some will hit limits, such as features that need the paid Plus plan, and start comparing. The much lower Canadian rank suggests the category is less settled there, although a chart snapshot can't prove why.",
+    "next": [
+     "Track Skylight's daily rank in the US and Canada through January to see how fast the gift bump fades.",
+     "Have a plain 'moving from another family calendar' guide ready for people who compare in January.",
+     "Read new Skylight app reviews over the next two weeks and note the setup complaints Kora already solves."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-02",
+   "date": "2026-12-27",
+   "rank": 2,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Cozyla",
+   "url": "https://www.cozyla.com/pages/ces2027-pr",
+   "published": "CES page, seen Dec 27",
+   "title": "Cozyla teases 'something new' for CES, with review units on offer at its Venetian booth",
+   "summary": "Cozyla's CES 2027 page promises an exclusive first look at new smart calendar and family tech, without naming a product. It will be at the Venetian Expo, Hall A, booth 51672, from January 6 to 9, with demos and the chance to apply for review units. A Dec 17 press release set the scene: Cozyla now sells its calendars, the Routie bedside helper for kids and a voice agent as one connected 'Family System'.",
+   "relevance": "Cozyla already covers calendar, chores, meals, rewards and voice, which is most of Kora's list. A new product in the same week will compete for the same reviewers.",
+   "take": "'Something new joins the family.' Usually that sentence comes with a due date and a name. Cozyla already has a Plus, a Neo, a Go and a Routie, so the calendar company may soon need a calendar for its calendars. Get Kora's reviewer list booked before booth 51672 hands out samples.",
+   "runtu": "A separate gadget by the bed, one in the kitchen, one to carry around. I'd be charging screens all evening. If one of them gets a child to brush their teeth without me asking twice, fine, I'll listen.",
+   "zh": {
+    "published": "CES 页面，12月27日查看",
+    "title": "Cozyla 预告 CES 有“新成员”，威尼斯人展位还能申请评测机",
+    "summary": "Cozyla 的 CES 2027 页面说，将独家首发新的智能日历和家庭科技产品，但没说是什么。展位在威尼斯人会展中心 A 厅 51672，1 月 6 日到 9 日，有现场演示，还能申请评测机。12 月 17 日的新闻稿已经铺好了路：Cozyla 把日历屏、孩子床头的作息小助手 Routie 和语音代理打包，称作一套互联的“家庭系统”。",
+    "relevance": "日历、家务、膳食、奖励、语音，Cozyla 都有了，和 Kora 的清单大半重合。同一周再发新品，抢的是同一批评测人。",
+    "take": "“家里要添新成员了。”一般说这话，好歹给个预产期。Cozyla 已经有 Plus、Neo、Go 和 Routie，再生下去，得买块日历来记自己有几块日历。趁 51672 还没开始发样机，先把 Kora 想约的评测人约好。",
+    "runtu": "床头一个，厨房一个，还有一个拎着走，我晚上光给屏幕充电就够忙的。不过要是哪个能让孩子不用我催第二遍就去刷牙，行，我听听。"
+   }
+  },
+  {
+   "id": "2026-12-27-03",
+   "date": "2026-12-27",
+   "rank": 3,
+   "topic": "agents",
+   "priority": "high",
+   "source": "Security.NL",
+   "url": "https://www.security.nl/posting/966982/Consumentenbond+waarschuwt+voor+Meta+AI-agent+Muse:+'Niet+gebruiken'",
+   "published": "Dec 22",
+   "title": "The Dutch consumer association tells people not to use Meta's Muse: your inbox holds other people's secrets too",
+   "summary": "The Consumentenbond, the Netherlands' consumer association, advises against using Meta's Muse agent, which arrived in WhatsApp there on December 7. It cites privacy and security risks, and mistakes that could cost users money. Director Sandra Molenaar said that anyone who gives Muse access to their mailbox also gives away part of other people's privacy. The group also says it is unclear how Muse decides which products to recommend.",
+   "relevance": "A family assistant sees messages from teachers, coaches and grandparents who never signed up. Kora should be able to say plainly what it reads, what it keeps about other people and how to delete it.",
+   "take": "The consumer group hopes shoppers won't fall for the agent's cute looks. When your mascot is listed as a risk factor, the branding team did its job and everyone else didn't. Write Kora's 'what we keep about people who aren't in your family' answer now. It should fit on one screen.",
+   "runtu": "Half my inbox is other people: the class list, the coach, a neighbour's holiday dates. They didn't agree to any of this. I still want help with the pile, so let me connect just the school emails.",
+   "zh": {
+    "published": "12月22日",
+    "title": "荷兰消费者协会劝大家别用 Meta 的 Muse：你的邮箱里，也装着别人的秘密",
+    "summary": "荷兰消费者协会 Consumentenbond 建议大家不要使用 Meta 的 Muse 代理。Muse 12 月 7 日进入当地的 WhatsApp。协会列出的理由包括隐私和安全风险，以及出错可能让用户赔钱。会长 Sandra Molenaar 说，谁把邮箱交给 Muse，也就交出了别人的一部分隐私。协会还说，Muse 凭什么推荐某些商品，并不清楚。",
+    "relevance": "家庭助理会看到老师、教练、爷爷奶奶发来的消息，而这些人从没注册过。Kora 应该能用大白话讲清楚：读什么、关于别人会留下什么、怎么删。",
+    "take": "协会特意提醒，别被它可爱的样子骗了。吉祥物都被写进风险提示，说明整个公司就设计部交了作业。Kora 趁早把“不是你家人的信息，我们留不留”写成一段话，一屏放得下才算过关。",
+    "runtu": "我邮箱里一半是别人的事：班级名单、教练通知、邻居哪天出门。人家可没点过同意。可这堆邮件我也真想有人帮，那就让我只连学校的那几封。"
+   }
+  },
+  {
+   "id": "2026-12-27-04",
+   "date": "2026-12-27",
+   "rank": 4,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/",
+   "published": "Dec 22",
+   "title": "Gemini can now read your Android texts to find door codes, plans and that address a friend sent",
+   "summary": "Google is testing a deeper link between Gemini and Google Messages. Once connected, Gemini can search and summarize text conversations, pull out details such as flight info or door codes, and combine them with Gmail, Calendar and Maps. It is a beta in US English for recent flagship phones on Android 17 or later. Users must switch it on, and Google says message history stays private to them.",
+   "relevance": "Much family planning happens in texts, not on calendars. Kora's screenshot-to-calendar tackles the same problem without needing access to every message.",
+   "take": "Google spent years trying to get people to use its messaging apps. Now it would like to read them. The good idea underneath: plans live in chats. Kora can sell the modest version, where you share one screenshot and nothing else.",
+   "runtu": "'Which door code did they send?' is a real question in the car with everyone hungry. I'd use that. But my texts are also where I complain, so one message at a time suits me.",
+   "zh": {
+    "published": "12月22日",
+    "title": "Gemini 能读安卓短信了：门禁码、约好的事、朋友发的地址，都能翻出来",
+    "summary": "谷歌正在测试 Gemini 和 Google Messages 的深度打通。连上以后，Gemini 可以搜索和总结短信对话，找出航班信息、门禁码这类细节，再结合 Gmail、日历和地图一起用。目前是美式英语测试版，需要 Android 17 以上的新款旗舰手机。功能要用户自己打开，谷歌说聊天记录仍只有本人能看。",
+    "relevance": "很多家里的安排是在聊天里定的，根本没进日历。Kora 的截图建日程解决的是同一件事，而且不用交出全部消息。",
+    "take": "谷歌折腾了这么多年，求大家用它的聊天软件。现在换了个思路：我来帮你看。话说回来，道理没错，约定都躺在聊天记录里。Kora 就卖克制款：只给一张截图，别的一概不看。",
+    "runtu": "一车人饿着肚子堵在门口，问“门禁码是多少来着”，这种时候我真会用。可我抱怨人也在短信里，所以还是一条一条给吧。"
+   }
+  },
+  {
+   "id": "2026-12-27-05",
+   "date": "2026-12-27",
+   "rank": 5,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/26/doordash-needs-13-billion-in-cash-for-instacart-it-has-6-billion/",
+   "published": "Dec 26",
+   "title": "DoorDash needs about $13 billion in cash for Instacart and holds about $6 billion, so loans will do the rest",
+   "summary": "DoorDash had $5.98 billion in cash and short-term investments on September 30, against a cash bill of roughly $13 billion for Instacart. Committed loans of $13 billion cover that amount. Instacart shares closed at $56.50 on December 24, about 13% below the $65 offer. The merger agreement can run until October 28, 2028 if only competition approvals are missing.",
+   "relevance": "The money looks lined up, so regulators remain the main hurdle. Kora should expect Instacart to stay its own company through 2027, with a buyer that will have debt to repay afterwards.",
+   "take": "Six billion in the wallet, thirteen on the bill. Most of us call that putting the groceries on a card. The market's 13% discount says it isn't sure either. Keep the Instacart link healthy, and keep a second grocery option sketched on paper.",
+   "runtu": "None of this changes Tuesday's delivery. What I'd watch is whether fees creep up once somebody has loans to pay back. Show me the full total before I order and we'll stay friends.",
+   "zh": {
+    "published": "12月26日",
+    "title": "DoorDash 买 Instacart 要约 130 亿美元现金，手里约 60 亿，剩下靠贷款",
+    "summary": "截至 9 月 30 日，DoorDash 有 59.8 亿美元现金和短期投资，而收购 Instacart 的现金部分约 130 亿美元。已承诺的 130 亿美元贷款正好能覆盖。12 月 24 日 Instacart 收在 56.50 美元，比 65 美元的收购价低约 13%。如果只差反垄断批准，合并协议最晚可以拖到 2028 年 10 月 28 日。",
+    "relevance": "钱看来已经安排好，最大的坎还是监管。Kora 可以按 Instacart 在 2027 年仍独立运营来打算，但之后的新东家会背着一笔债。",
+    "take": "兜里六十亿，账单一百三十亿，放咱们身上，这叫刷信用卡买菜。股价还差着 13%，说明市场自己心里也没底。Instacart 的接口好好养着，备胎方案也先画张草图。",
+    "runtu": "周二的菜照样送，这事暂时碍不着我。我盯的是以后：有人要还贷了，配送费会不会悄悄涨？下单前把总价亮给我看，咱们就还是朋友。"
+   }
+  },
+  {
+   "id": "2026-12-27-06",
+   "date": "2026-12-27",
+   "rank": 6,
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "published": "Dec 24",
+   "title": "A Dutch court bans sales of Meta's smart glasses, saying a small light isn't enough to protect bystanders",
+   "summary": "An Amsterdam court banned the sale of Meta's smart glasses in the Netherlands on Thursday, after privacy groups sued. It found it plausible that the glasses are used to record people without their knowledge. Meta also may not use recordings of people living there to train its AI, and faces fines of up to €100,000 a day. Meta pointed to its recording light and to users' own responsibility, called the ruling an 'incorrect assessment' and plans to appeal.",
+   "relevance": "The court looked at the people being recorded, not only the buyer. Any home device with a camera or microphone needs signals that visitors, sitters and children's friends can understand too.",
+   "take": "Meta's defence was a tiny white light and 'ask the user'. The court's answer was €100,000 a day. A blinking dot is not a privacy policy. Make Kora's 'listening' and 'camera on' states obvious from across the kitchen to someone who has never seen one.",
+   "runtu": "When other people's kids come over, their parents didn't agree to my gadgets. I want a clear off switch, and a sign on the screen that even a visitor can read.",
+   "zh": {
+    "published": "12月24日",
+    "title": "荷兰法院禁售 Meta 智能眼镜：亮一盏小灯，保护不了旁边的人",
+    "summary": "在隐私团体起诉后，阿姆斯特丹一家法院周四禁止 Meta 智能眼镜在荷兰销售。法院认为，这种眼镜被用来偷偷拍人，这一点足够可信。Meta 也不得再用荷兰居民的录像训练 AI，违反的话每天最高罚 10 万欧元。Meta 辩称眼镜有录制指示灯，而且怎么用是用户自己的责任；它称判决“评估有误”，将上诉。",
+    "relevance": "法院看的是被拍的人，不只是买东西的人。家里任何带摄像头或麦克风的设备，都得让客人、保姆、孩子的小伙伴也看得懂它在不在工作。",
+    "take": "Meta 的辩护就两样：一盏小白灯，外加一句“问用户去”。法院回得更短：一天十万欧。一个小光点可当不了隐私政策。Kora 的“正在听”和“摄像头开着”，得让头一回进厨房的人隔着老远也看得明白。",
+    "runtu": "别人家孩子来玩，人家爸妈可没答应过我家这些设备。我要一个一按就关的开关，再加一个连客人都看得懂的提示。"
+   }
+  },
+  {
+   "id": "2026-12-27-07",
+   "date": "2026-12-27",
+   "rank": 7,
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "The Parent AI Blog",
+   "url": "https://theaieducator.io/parents/posts/is-alexa-plus-safe-for-kids",
+   "published": "Dec 22",
+   "title": "A parents' guide to Alexa+ finds nobody explains how it decides what is right for a child's age",
+   "summary": "A pre-Christmas guide by Dan Fitzpatrick checked what is publicly known about Alexa+ and kids. No source the author read explains how Alexa+ judges whether an answer suits a child's age. Citing ConnectSafely, it warns that outside Kids mode, Alexa treats whoever is talking as an adult. The author did not test Alexa+ with a child and could not open Amazon's own help pages.",
+   "relevance": "New Echo owners are asking these questions this week, and Kora buyers will ask them too. A short public page on how Kora answers children would stand out.",
+   "take": "Amazon has a mode for kids, a mode for adults and, apparently, no page explaining the difference. Leaving parents to research it on December 22 is a choice. Publish Kora's version: what a child can ask, what gets blocked, who can change it. Half a page.",
+   "runtu": "In a real kitchen nobody switches modes. The six-year-old shouts first and the grown-up shouts second. Whatever it is, it should be careful by default when it can't tell who's talking.",
+   "zh": {
+    "published": "12月22日",
+    "title": "一份 Alexa+ 家长指南发现：它怎么判断内容适不适合孩子，没人讲清楚",
+    "summary": "Dan Fitzpatrick 在圣诞前写了份指南，梳理 Alexa+ 和孩子有关的公开资料。作者读过的来源里，没有一个解释 Alexa+ 如何判断回答适不适合孩子的年龄。文章引用 ConnectSafely 提醒：一旦退出儿童模式，Alexa 就把说话的人当大人。作者没有让孩子实测，也打不开亚马逊自己的帮助页面。",
+    "relevance": "刚拿到 Echo 的家庭这周就在问这些，买 Kora 的人也会问。一页简短公开的“Kora 怎么回答孩子”，就很显眼。",
+    "take": "亚马逊有儿童模式，有成人模式，就是没有一页纸说清两者差在哪。让家长 12 月 22 日自己做功课，也算一种售后服务。Kora 写半页就赢：孩子能问什么、什么会拦下、谁有权改。",
+    "runtu": "真到了厨房里，谁还顾得上切模式？六岁的先喊，大人后喊。分不清是谁在说话的时候，就该默认谨慎点。"
+   }
+  },
+  {
+   "id": "2026-12-27-08",
+   "date": "2026-12-27",
+   "rank": 8,
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "HomeKit News",
+   "url": "https://homekitnews.com/2026/12/26/docomos-5g-home-router-to-gain-matter-and-thread-support/",
+   "published": "Dec 26",
+   "title": "Japan's Docomo will turn its 5G home router into a smart home hub with an update in January",
+   "summary": "NTT Docomo's HR03 home router, on sale in Japan since November 26, will gain Matter controller features from late January 2027. It will run lights, air conditioners and robot vacuums over Wi-Fi or Thread through LinkJapan's HomeLink app, with no separate hub. The router costs ¥95,040. It won't replace an Apple Home hub.",
+   "relevance": "The hub is disappearing into things people already own, such as routers and speakers. A kitchen display is better off controlling the home than trying to be its hub.",
+   "take": "The smart home hub has finally found its true calling: hiding inside the router, where nobody has to look at it. For Kora, that is one box fewer to build. Connect to whatever hub is already there and take credit for the screen.",
+   "runtu": "If the box in the hallway already does it, good, that's one plug free. Just don't make me restart the internet to turn off the lights.",
+   "zh": {
+    "published": "12月26日",
+    "title": "日本 Docomo 的 5G 家用路由器，一月底更新后就能当智能家居中枢",
+    "summary": "NTT Docomo 的 HR03 家用路由器 11 月 26 日起在日本开卖，2027 年 1 月下旬起将获得 Matter 控制器功能。通过 LinkJapan 的 HomeLink 应用，它能经 Wi-Fi 或 Thread 控制灯、空调和扫地机器人，不用另买中枢。售价 95,040 日元。它不能代替 Apple Home 的家居中枢。",
+    "relevance": "中枢正在躲进大家本来就有的东西里，比如路由器和音箱。厨房屏更适合做“遥控全家的那块屏”，不必自己去当中枢。",
+    "take": "智能家居中枢总算找到了归宿：躲进路由器，谁也不用看见它。对 Kora 是好事，少做一个盒子。家里有什么中枢就连什么，功劳记在屏幕上就行。",
+    "runtu": "走廊那个盒子顺手就能干，挺好，省个插座。只求一件事：别让我为了关灯，还得重启一下网络。"
+   }
+  }
+ ]
+}
