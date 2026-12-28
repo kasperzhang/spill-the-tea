@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-28",
+   "number": 64,
+   "headline": "Amazon talks to Meta and OpenAI about letting their agents shop, Skylight's Christmas bump fades, and chatbot toys face a Friday ban",
+   "brief": "The FT reports slow talks that could open Amazon's store to rival AI agents, for a fee. Skylight's app slid from #41 to #77 in Canada in a day, Hearth cut its discount to 10%, and a rival's guide put Kora in the table but not in the final picks. California's ban on chatbot toys for under-16s starts January 1.",
+   "generated_at": "Daily run",
+   "item_count": 8,
+   "zh": {
+    "headline": "亚马逊在谈让 Meta 和 OpenAI 的代理进店购物，Skylight 圣诞热度退潮，聊天机器人玩具周五起被加州禁售",
+    "brief": "《金融时报》说，亚马逊正慢慢谈着向对手的 AI 代理开门，但要收费。Skylight 的应用在加拿大一天从第 41 掉到第 77，Hearth 的折扣缩到九折，还有一家对手的指南把 Kora 写进了表格，却没写进最后的推荐。加州针对 16 岁以下的聊天机器人玩具禁令 1 月 1 日生效。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-27",
    "number": 63,
    "headline": "Skylight rides the Christmas app charts, Cozyla teases a CES surprise, and Dutch shoppers are told to skip Muse",

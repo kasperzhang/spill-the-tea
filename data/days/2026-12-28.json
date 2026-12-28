@@ -1,0 +1,219 @@
+{
+ "issue": {
+  "id": "2026-12-28",
+  "number": 64,
+  "headline": "Amazon talks to Meta and OpenAI about letting their agents shop, Skylight's Christmas bump fades, and chatbot toys face a Friday ban",
+  "brief": "The FT reports slow talks that could open Amazon's store to rival AI agents, for a fee. Skylight's app slid from #41 to #77 in Canada in a day, Hearth cut its discount to 10%, and a rival's guide put Kora in the table but not in the final picks. California's ban on chatbot toys for under-16s starts January 1.",
+  "generated_at": "Daily run",
+  "item_count": 8,
+  "zh": {
+   "headline": "亚马逊在谈让 Meta 和 OpenAI 的代理进店购物，Skylight 圣诞热度退潮，聊天机器人玩具周五起被加州禁售",
+   "brief": "《金融时报》说，亚马逊正慢慢谈着向对手的 AI 代理开门，但要收费。Skylight 的应用在加拿大一天从第 41 掉到第 77，Hearth 的折扣缩到九折，还有一家对手的指南把 Kora 写进了表格，却没写进最后的推荐。加州针对 16 岁以下的聊天机器人玩具禁令 1 月 1 日生效。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-28-01",
+   "date": "2026-12-28",
+   "rank": 1,
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "AskTraders, citing the Financial Times",
+   "url": "https://asktraders.com/analysis/amazon-in-talks-with-meta-openai-over-ai-shopping-agents-ft-says",
+   "published": "Dec 28",
+   "title": "Amazon is reportedly in talks to let Meta's and OpenAI's shopping agents into its store, for a 'fair fee'",
+   "summary": "The Financial Times reported on Friday that Amazon is talking to Meta and OpenAI about connecting their AI agents to its store. Amazon blocks both today. No deal has been announced, and the FT says progress is slow. Some Amazon executives reportedly worry about sharing data with Meta, and about Meta charging commission later.",
+   "relevance": "Kora hands grocery lists to Instacart and may want other stores one day. If Amazon sets a price for agent access, other retailers could copy it, and small companies will need a clear reason to be let in.",
+   "take": "In September Amazon blocked Muse at the door. By December they're discussing the cover charge. Nobody changed their principles, they just found the price list. Kora should be the guest every store wants: it says who it is, brings a full basket and never asks for the password.",
+   "runtu": "I don't care whose agent talks to whose. I care that the right diapers come and that I see the total first. If somebody has to pay a fee for that, I'd like to know it isn't quietly me.",
+   "zh": {
+    "published": "12月28日",
+    "title": "《金融时报》：亚马逊正谈着放 Meta 和 OpenAI 的购物代理进店，但要收“合理费用”",
+    "summary": "《金融时报》周五报道，亚马逊正与 Meta 和 OpenAI 商谈，让它们的 AI 代理接入自家商店。目前两家都被亚马逊挡在门外。还没有宣布任何协议，报道说进展缓慢。据称，亚马逊部分高管担心把数据交给 Meta，也担心 Meta 以后反过来收佣金。",
+    "relevance": "Kora 现在把购物清单交给 Instacart，将来也可能想接别的商店。亚马逊一旦给“代理进店”定了价，其他零售商可能照学，小公司就得拿出让人放行的理由。",
+    "take": "九月份还把 Muse 拦在门口，十二月就坐下来谈门票多少钱了。原则没变，只是找到了价目表。Kora 要做每家店都欢迎的那种客人：先报家门，提着满满一篮子来，从不打听密码。",
+    "runtu": "谁家的代理跟谁家的代理聊，我不操心。我操心的是尿布别买错号，付钱前让我看见总价。真有人要交这笔进门费，最好别悄悄算到我头上。",
+    "deep_analysis": {
+     "what": "据 AskTraders 转述，亚马逊对《金融时报》表示，代理应当公开透明地运作，商家也应该有权拒绝。Meta 不予置评，OpenAI 没有回应。九月份，亚马逊说 Muse 没有表明身份，而且似乎会抓取并保存顾客的登录信息；Meta 则说 Muse 看不到密码和付款方式。目前真正落地的只有 Instinct：12 月 21 日起，美国用户可以用短信拿到商品推荐，付款还得回亚马逊自己的应用或网站。",
+     "impact": "亚马逊 2025 年的广告收入超过 680 亿美元。代理跳过商品页，也就跳过了广告，这多少能解释它为什么想收费。CEO Andy Jassy 说过，他认为多数代理购物会由零售商自己的代理完成。Instinct 那笔合作已经露出折中方案的样子：外人可以推荐，收银台归商店。",
+     "next": [
+      "写一页纸，讲清 Kora 怎么向商店表明身份、分享什么、绝不碰什么，哪家零售商来谈都能直接用。",
+      "购物车交接保持简单：Kora 列清单，家人在商店自己的页面付款。",
+      "留意第一份公开的收费或佣金条款，拿一单普通家庭的买菜账算算影响。"
+     ]
+    }
+   },
+   "deep_analysis": {
+    "what": "According to AskTraders' account of the FT report, Amazon told the FT that agents should operate transparently and that businesses should be able to opt out. Meta declined to comment and OpenAI did not respond. In September, Amazon said Muse did not identify itself and appeared to capture customer login details. Meta said Muse cannot see passwords or payment methods. The one live deal is with Instinct, since December 21: US users get product recommendations by text but still pay on Amazon's own app or site.",
+    "impact": "Amazon made more than $68 billion from advertising in 2025, and an agent that skips the page also skips the ads. That helps explain why access could come with a fee. CEO Andy Jassy has said he expects most agent shopping to go through the retailer's own agent. The Instinct deal shows the likely compromise: outsiders may suggest, and the store keeps the checkout.",
+    "next": [
+     "Write one page on how Kora identifies itself to stores, what it shares and what it never sees, ready for any retail partner.",
+     "Keep Kora's cart handoff simple: Kora builds the list, the family pays in the store's own checkout.",
+     "Watch for the first published fee or commission terms, and test what they would do to a typical family grocery order."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-28-02",
+   "date": "2026-12-28",
+   "rank": 2,
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Hi Anna",
+   "url": "https://www.hianna.ai/blog/comparisons/best-ai-family-assistants",
+   "published": "Updated Dec 28",
+   "title": "A rival's 2027 guide to family assistants lists Kora as a kitchen screen option, but leaves it out of the final picks",
+   "summary": "Hi Anna, a US$20-a-month family assistant you text, updated its comparison guide today and names itself the top pick. It says openly that it makes Anna. Kora appears beside Skylight and Nori as a kitchen screen, with a free plan and displays 'from US$399'. The chore-chart pick and the closing advice on screens name others and skip Kora, although the guide's own table says Kora's free plan includes chores and rewards. The authors read company websites and did not test the products.",
+   "relevance": "Parents comparing options in January will find pages like this. The table is mostly kind to Kora, so the gaps are worth a polite correction. Check the currency too: Kora's base price is CA$399.",
+   "take": "Anna judged the family assistant contest and Anna won. Shocking scenes. At least the judge declared it. Kora made the table and missed the podium, so send a friendly note with two fixes: the chore chart and the dollar sign.",
+   "runtu": "I'd read this at 11 p.m. and buy whatever the last paragraph says. Most tired people do. The useful bit is that it sorts by problem, school emails or chores or a screen, because nobody lies awake wanting an 'assistant'.",
+   "zh": {
+    "published": "12月28日更新",
+    "title": "对手写的 2027 家庭助理指南把 Kora 列进厨房屏选项，最后推荐时却漏了它",
+    "summary": "Hi Anna 是一款靠发短信使用的家庭助理，每月 20 美元。它今天更新了对比指南，首推自己，也明说了 Anna 是自家产品。Kora 和 Skylight、Nori 一起被列为厨房屏选项，写着有免费版、屏幕“399 美元起”。但家务表推荐和结尾的选屏建议都只提了别家，而指南自己的表格里明明写着 Kora 免费版就有家务和奖励。作者只看了各家网站，没有实际测试。",
+    "relevance": "一月份做功课的家长，搜到的就是这类页面。表格对 Kora 总体友好，漏掉的地方值得客气地请对方补上。币种也要核对：Kora 的基础定价是 399 加元。",
+    "take": "Anna 当评委，Anna 拿第一，这瓜保熟。好在人家自己亮了身份。Kora 进了表格，没上领奖台。发封客气的邮件，请对方改两处就行：家务表，还有那个美元符号。",
+    "runtu": "这种文章我多半是夜里十一点看，最后一段说买啥就买啥，累了的人都这样。它有一点写得好：按麻烦来分，学校邮件、家务、要块屏。谁也不会半夜睡不着，就为了想要个“助理”。"
+   }
+  },
+  {
+   "id": "2026-12-28-03",
+   "date": "2026-12-28",
+   "rank": 3,
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "Apple App Store charts",
+   "url": "https://apps.apple.com/us/iphone/charts/36",
+   "published": "Checked Dec 28",
+   "title": "Skylight's Christmas bump is already fading: from #41 to #77 in Canada in a day, and #15 to #20 in the US",
+   "summary": "We checked Apple's free iPhone app feed again this morning. Skylight is #20 in the US, down from #15 yesterday, and #77 in Canada, down from #41. Alexa slipped as well, from #21 to #32 in the US and from #8 to #18 in Canada. Apple's live chart page showed Skylight at #18 in the US at a slightly different moment. Ranks move through the day and show download momentum, not sales or daily use.",
+   "relevance": "The gift setup wave looks short, and shorter in Canada. The next wave is people comparing after a week of real use, and Kora can reach them in January.",
+   "take": "Thirty-six places in one day. Some Christmas trees lasted longer. Skylight is still in the US top 20, so hold the victory lap. Start the 'what I wish I'd known' ads the week school is back, when the novelty has gone and the calendar hasn't filled itself.",
+   "runtu": "Of course it drops. You only set the thing up once. The real test is the first Monday of school, when somebody asks where the gym bag is and either the screen knows or I do.",
+   "zh": {
+    "published": "12月28日查看",
+    "title": "Skylight 的圣诞热度开始退了：加拿大一天从第 41 掉到第 77，美国从第 15 到第 20",
+    "summary": "我们今早又查了一遍苹果的 iPhone 免费榜数据。Skylight 在美国第 20，昨天是第 15；在加拿大第 77，昨天是第 41。Alexa 也在往下走：美国从第 21 到第 32，加拿大从第 8 到第 18。苹果的实时榜单页时间略有出入，显示 Skylight 在美国第 18。名次一天里会变，反映的是下载势头，不是销量，也不是使用量。",
+    "relevance": "拆礼物、装设备的这波热度看来不长，在加拿大更短。下一波是用了一周后开始比较的人，Kora 一月份就能接住他们。",
+    "take": "一天掉三十六名，圣诞树都比它站得久。不过人家在美国还在前二十，先别急着敲锣。等开学那周再投“早知道就好了”的广告：新鲜劲没了，日历也没自己填满，正是时候。",
+    "runtu": "掉是正常的，这东西本来就只装一回。真考验在开学头一个周一：有人喊“我运动包呢”，是屏幕知道，还是又得我知道。"
+   }
+  },
+  {
+   "id": "2026-12-28-04",
+   "date": "2026-12-28",
+   "rank": 4,
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "Hearth",
+   "url": "https://hearthdisplay.com/products/hearth-display",
+   "published": "Seen Dec 28",
+   "title": "Hearth's New Year sale is 10% off, half its holiday discount, and setup still requires a membership",
+   "summary": "Hearth's display is $629.10 with code NEWYEAR10, down from $699. Further down, the same page still carries a holiday message offering 20% off. A family membership is required to set up the screen, at $9 a month or $86.40 a year, with the first month free. Hearth's page says basic calendar features keep working if you cancel, and it now offers two- and three-year plans that bring the cost down to $5.76 a month.",
+   "relevance": "A Hearth buyer still needs a plan just to switch the screen on. Kora's free plan with every display is a simple contrast to show in January.",
+   "take": "One page, two discounts, and the bigger one is the old one. Then a membership to turn on the screen you just bought. A gym at least lets you look at the treadmill first. Kora's line writes itself: 'Plug it in. That's the setup fee.'",
+   "runtu": "A three-year plan for a wall calendar is a long promise. In three years the soccer kid may be a drummer. Tell me what still works if I stop paying, and put it near the price.",
+   "zh": {
+    "published": "12月28日查看",
+    "title": "Hearth 新年促销只打九折，比节日优惠少一半，开机设置照样得先办会员",
+    "summary": "Hearth 屏幕用优惠码 NEWYEAR10 后是 629.10 美元，原价 699 美元。同一页往下翻，还挂着八折的节日宣传。要设置屏幕，必须先选家庭会员：每月 9 美元，或每年 86.40 美元，首月免费。页面说取消后基本日历功能还能用；现在还有两年和三年套餐，最低折合每月 5.76 美元。",
+    "relevance": "买 Hearth 的人，光是把屏幕用起来就得先选套餐。Kora 每块屏都带免费版，一月份拿来对比，一句话就讲清楚。",
+    "take": "一个页面两个折扣，大的那个还是过期没撕的。屏幕买回家，先办卡才能开机，健身房好歹还让你先看一眼跑步机呢。Kora 的广告词都现成了：“插上电，就算办完手续。”",
+    "runtu": "给一块挂墙日历签三年，这承诺可不短。三年后，踢球的娃说不定改打鼓了。不续费还剩哪些能用，请写在价格旁边。"
+   }
+  },
+  {
+   "id": "2026-12-28-05",
+   "date": "2026-12-28",
+   "rank": 5,
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Recording Law",
+   "url": "https://www.recordinglaw.com/us-laws/new-laws/ai-laws/",
+   "published": "Checked Dec 28",
+   "title": "From Friday, California bans chatbot toys for under-16s, and three states make chatbots say they are AI",
+   "summary": "New US state rules start January 1. California will bar making or selling toys for children under 16 that include a companion chatbot, until 2031. Colorado, Connecticut and Washington will require chatbots covered by their laws to disclose that they are AI, with extra protections for minors. The details and exemptions differ by state, and this source is a legal explainer rather than legal advice.",
+   "relevance": "Kora is a family organizer, not a toy, but it talks in homes with children. Someone should check which rules, if any, apply to Kora's voice and chat before new features for kids ship.",
+   "take": "The teddy bear has been told to stop pretending it's your best friend. Fair. For everyone building something friendly for kids: 'companion' is now a word lawyers read first. Take it out of any kids' copy until counsel has had a look.",
+   "runtu": "Good. If it talks to my kids, it should say what it is, plainly and more than once. I don't need a screen to be their friend. I need it to remind them about teeth.",
+   "zh": {
+    "published": "12月28日查看",
+    "title": "这周五起，加州禁售带聊天机器人的儿童玩具，另有三个州要求机器人表明自己是 AI",
+    "summary": "美国几个州的新规 1 月 1 日生效。加州将禁止生产和销售面向 16 岁以下、带陪伴型聊天机器人的玩具，有效期到 2031 年。科罗拉多、康涅狄格和华盛顿州则要求受各自法律管辖的聊天机器人说明自己是 AI，并给未成年人更多保护。各州细则和豁免不同。本文来源是法律科普网站，不是法律意见。",
+    "relevance": "Kora 是家庭助手，不是玩具，但它确实在有孩子的家里开口说话。给孩子做的新功能上线前，该有人查清楚哪些规定管得到 Kora 的语音和聊天。",
+    "take": "泰迪熊接到通知：别再装孩子最好的朋友了。合理。各位做儿童产品的注意，“陪伴”这个词，现在第一个读它的是律师。法务看过之前，先从儿童文案里拿掉。",
+    "runtu": "挺好。跟孩子说话的东西，就该老老实实讲明自己是什么，多讲几遍也行。我不指望一块屏当他们的朋友，提醒他们刷牙就够了。"
+   }
+  },
+  {
+   "id": "2026-12-28-06",
+   "date": "2026-12-28",
+   "rank": 6,
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "TechTimes",
+   "url": "https://www.techtimes.com/articles/332914/20261223/senators-say-doordash-instacart-deal-would-give-77-delivery-app-share-grocery-data-says-19-share.htm",
+   "published": "Dec 23",
+   "title": "DoorDash plus Instacart: 77% of the market or 19%? It depends on whether you count Walmart and Amazon",
+   "summary": "Lawmakers reviewing the $17 billion deal say the pair would hold 77% of delivery-app spending. TechTimes notes that across US online grocery, where Amazon has 40.4% and Walmart 27.3%, the two add up to about 19%. The measures cover different markets and periods. The lawmakers want answers from DoorDash by January 5, and California's attorney general is reportedly preparing a separate review.",
+   "relevance": "Which number regulators accept will shape whether the deal passes, and with it Kora's main grocery partner. January 5 is the next date to note.",
+   "take": "Seventy-seven percent when a senator counts, nineteen when you invite Walmart. Same groceries, different calculator. The useful number is Amazon plus Walmart: about 68% of online grocery. Keep that in mind when choosing where Kora's lists go next.",
+   "runtu": "In my kitchen the market is whoever can bring milk before breakfast. If two of the apps become one, I have one less price to compare. That's the share I notice.",
+   "zh": {
+    "published": "12月23日",
+    "title": "DoorDash 加 Instacart，到底占 77% 还是 19%？就看算不算沃尔玛和亚马逊",
+    "summary": "关注这笔 170 亿美元收购的议员说，两家合并后将占外送应用消费额的 77%。TechTimes 指出，如果看整个美国线上买菜市场，亚马逊占 40.4%，沃尔玛占 27.3%，这两家加起来只有约 19%。两组数字的市场范围和时间都不一样。议员要求 DoorDash 在 1 月 5 日前答复；据报道，加州总检察长也在准备单独审查。",
+    "relevance": "监管方认哪个数字，会影响这笔交易能不能过，也就影响 Kora 最主要的买菜伙伴。下一个要记的日子是 1 月 5 日。",
+    "take": "议员来算是七成七，把沃尔玛请上桌就剩不到两成。菜还是那些菜，计算器换了一个。真正该看的是另一个数：亚马逊加沃尔玛约占线上买菜的 68%。Kora 的清单下一站往哪儿送，心里先装着这个数。",
+    "runtu": "在我家厨房，所谓市场就是谁能赶在早饭前把牛奶送来。两个应用并成一个，我就少一个价格可以比。这种份额，我感觉得到。"
+   }
+  },
+  {
+   "id": "2026-12-28-07",
+   "date": "2026-12-28",
+   "rank": 7,
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "GitHub",
+   "url": "https://github.com/Jeff9James/instinct-wrapped",
+   "published": "Seen Dec 28",
+   "title": "Year-end 'Wrapped' reaches AI agents: an open tool turns a year with Instinct into ten shareable scenes",
+   "summary": "A public GitHub project called Instinct Wrapped asks your own Instinct agent to build a year in review from your records. Its ten scenes include your first message, your peak hour and the longest thing you typed. The project says the finished page makes no network requests and shows only a first name, but holds your data inside the file, so it should be kept private. It is one user's project, and the page does not claim to be official.",
+   "relevance": "Families already have a year of dinners, chores and practices in their calendar. A family version of this could be warm and easy to share, if private details stay out by default.",
+   "take": "Your agent knows your peak hour and the longest rant you ever typed, and would like to make slides about it. Charming, and slightly like a performance review. For a family version, count dinners cooked and stars earned, never who forgot what. Nobody wants a pie chart at breakfast.",
+   "runtu": "I'd love to see how many practices we drove to this year. I'd also want to check it before Grandma does. Let me pick the cards, and leave the doctor's visits out.",
+   "zh": {
+    "published": "12月28日查看",
+    "title": "年终“Wrapped”刮到 AI 代理：有人做了开源工具，把你和 Instinct 的一年变成十个画面",
+    "summary": "GitHub 上有个公开项目叫 Instinct Wrapped，让你自己的 Instinct 代理根据你的记录生成一份年度回顾。十个画面里有第一条消息、最活跃的时段、打过最长的一段话。项目说明写道，生成的网页不联网、只显示名字，但数据就存在文件里，所以要自己收好。这是一位用户的个人项目，页面没有自称官方。",
+    "relevance": "一家人一年的晚饭、家务、训练，本来就都在日历里。做个家庭版，会很温馨，也容易分享，前提是隐私内容默认不放进去。",
+    "take": "你的代理知道你几点最活跃，也记得你打过最长的那段牢骚，现在还想给你做成幻灯片。挺可爱，就是有点像年终考评。家庭版数数做了多少顿饭、攒了多少颗星就好，千万别统计谁忘了什么，大过年的。",
+    "runtu": "今年一共接送了多少趟训练，我还真想知道。但得让我先过一遍，再给奶奶看。卡片让我自己挑，看病的那些就别放了。"
+   }
+  },
+  {
+   "id": "2026-12-28-08",
+   "date": "2026-12-28",
+   "rank": 8,
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "HomeKit News",
+   "url": "https://homekitnews.com/2026/12/28/tp-link-issues-security-advisory-for-four-matter-compatible-robot-vacs/",
+   "published": "Dec 28",
+   "title": "TP-Link tells owners of four Tapo robot vacuums to update after finding three security flaws",
+   "summary": "The advisory covers version 1 hardware of the Tapo RV20 Max, RV20 Max Plus, RV30 Max and RV30 Max Plus. The most serious flaw, rated 8.5 out of 10, could let someone who already has logged-in access run commands with higher privileges and take control. Two others could make a vacuum freeze or keep stopping. Updated firmware is available in the Tapo app. The flaws are in TP-Link's firmware, not in Matter.",
+   "relevance": "Families judge every connected thing in the house by the worst one. Kora should make its own updates automatic and say in plain words when one was a security fix.",
+   "take": "The vacuum could be hijacked by someone who already has the login, which describes most teenagers. Still, a clear list of models and a fix is how it should be done. Copy the format: which device, what was wrong, what to press. Kora's version should end with 'nothing, it's done.'",
+   "runtu": "I have never once woken up and thought, let me update the vacuum. If it matters, do it at night while we're asleep, and leave me a one-line note.",
+   "zh": {
+    "published": "12月28日",
+    "title": "TP-Link 四款 Tapo 扫地机器人发现三个安全漏洞，提醒用户尽快更新",
+    "summary": "公告涉及 Tapo RV20 Max、RV20 Max Plus、RV30 Max 和 RV30 Max Plus 的 V1 硬件版本。最严重的漏洞评分 8.5（满分 10）：已经有登录权限的人，可能以更高权限运行命令并控制机器。另外两个会让机器卡死或反复中断。新固件已经可以在 Tapo 应用里更新。问题出在 TP-Link 自己的固件，不在 Matter。",
+    "relevance": "一家人看待联网设备，往往以最糟的那台为准。Kora 应该自动更新，如果是安全修复，也用大白话说一声。",
+    "take": "得先有登录权限才能劫持这台扫地机，那嫌疑最大的就是家里的青少年了。说正经的，列清型号、给出补丁，这事办得规矩。格式可以照抄：哪台设备、哪里有问题、要按什么。Kora 版的最后一栏最好写：“不用按，已经好了。”",
+    "runtu": "我从没哪天早上醒来想着：该给扫地机更新了。真要紧，就趁我们睡觉时弄好，给我留一行字就行。"
+   }
+  }
+ ]
+}
