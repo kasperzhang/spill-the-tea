@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-29",
+   "number": 65,
+   "headline": "Maple deletes its families' data on Thursday, Apple's HomeView is still hard to get, and Skylight falls off Canada's top 100",
+   "brief": "Maple closes on December 31, and a rival's tally counts three more family organizers that shut this year. Apple still quotes February for HomeView, while Skylight slid to #45 in the US and out of Canada's top 100. The UK's money watchdog says never give an AI agent your bank password, and South Korea spells out what an agent may tell a hotel.",
+   "generated_at": "Daily run",
+   "item_count": 9,
+   "zh": {
+    "headline": "Maple 周四清空用户数据，HomeView 圣诞后仍难买到，Skylight 跌出加拿大前一百",
+    "brief": "家庭应用 Maple 12 月 31 日关停，据同行统计，今年还有三款家庭管理应用已经关门。HomeView 要等到二月，Skylight 在美国滑到第 45，在加拿大跌出前一百。英国金融监管机构提醒大家别把银行密码交给 AI 代理，韩国则写明了代理订酒店时什么能说、什么不能说。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-28",
    "number": 64,
    "headline": "Amazon talks to Meta and OpenAI about letting their agents shop, Skylight's Christmas bump fades, and chatbot toys face a Friday ban",

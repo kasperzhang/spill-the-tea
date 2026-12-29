@@ -1,0 +1,242 @@
+{
+ "issue": {
+  "id": "2026-12-29",
+  "number": 65,
+  "headline": "Maple deletes its families' data on Thursday, Apple's HomeView is still hard to get, and Skylight falls off Canada's top 100",
+  "brief": "Maple closes on December 31, and a rival's tally counts three more family organizers that shut this year. Apple still quotes February for HomeView, while Skylight slid to #45 in the US and out of Canada's top 100. The UK's money watchdog says never give an AI agent your bank password, and South Korea spells out what an agent may tell a hotel.",
+  "generated_at": "Daily run",
+  "item_count": 9,
+  "zh": {
+   "headline": "Maple 周四清空用户数据，HomeView 圣诞后仍难买到，Skylight 跌出加拿大前一百",
+   "brief": "家庭应用 Maple 12 月 31 日关停，据同行统计，今年还有三款家庭管理应用已经关门。HomeView 要等到二月，Skylight 在美国滑到第 45，在加拿大跌出前一百。英国金融监管机构提醒大家别把银行密码交给 AI 代理，韩国则写明了代理订酒店时什么能说、什么不能说。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-29-01",
+   "date": "2026-12-29",
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Codot, with Maple's own notice",
+   "url": "https://codot.ai/blog/calendar-comparisons/why-family-ai-assistants-keep-shutting-down-ollie-maple-milo-life-sorted-and-how-to-pick-one-that-won-t-strand-you",
+   "published": "Updated Dec 26",
+   "title": "Two days left for Maple families, in a year when at least four family organizer apps closed or set a closing date",
+   "summary": "Maple's family app closes Thursday, December 31. Its site says all data will then be deleted for good, along with links to Google Calendar, Apple Calendar, Outlook and TeamSnap. A tally by Codot, which sells a rival app, says Milo, Life Sorted and Ollie also closed this year. Maple's notice tells families to export or move their data, but does not explain how.",
+   "relevance": "These families already share a calendar, meals and lists in one app, and they need a new home this week. They will also ask any new app what happens if it closes too.",
+   "take": "Four family organizers, one year, and Maple's farewell note is grateful to have shared the journey. The data gets a hard stop on New Year's Eve, which is at least festive. Post a plain 'moving from Maple' guide today, and answer the awkward question in it: how do I get my stuff out of Kora?",
+   "runtu": "If this were my family's app, I'd spend tonight taking screenshots of the recipes and the practice times. Then I'd be slow to trust the next one. Show me the way out before you show me the features.",
+   "deep_analysis": {
+    "what": "Maple was bought by Wander, which Codot describes as a vacation-rental company. Annual subscriptions no longer renew and monthly ones run until December 31. Codot's tally gives reasons for the others: Milo said it could not get reliable results at scale, Life Sorted cited an old tech stack, and Ollie said it had become harder to grow and fund. Ollie closed on November 6 after one week's notice, though it had raised a $7.5 million seed round. Microsoft To Do is also due to retire on June 30, 2027.",
+    "impact": "The need did not go away, the companies did. Families who planned dinners and pickups in these apps still have dinners and pickups. But each closure makes parents warier of handing their family's routine to a small company. Codot has its own product to sell, so its views on why these apps fail are opinion. The closing dates and Maple's deletion notice are the solid part.",
+    "next": [
+     "Publish a short 'moving from Maple' page before Thursday: reconnect your Google, Apple or Outlook calendar, then add recipes and lists from screenshots.",
+     "Write down what a Kora family can export today and what happens to their data if the service ever ends, and link it from the pricing page.",
+     "Have support ready for Maple questions through the first week of January, and note which feature people miss most."
+    ]
+   },
+   "zh": {
+    "published": "12月26日更新",
+    "title": "Maple 只剩两天：今年至少四款家庭管理应用关门或定下关门日",
+    "summary": "家庭应用 Maple 本周四（12 月 31 日）关停。官网说，届时所有数据会被永久删除，与 Google 日历、Apple 日历、Outlook 和 TeamSnap 的连接也一并断开。同类应用 Codot 统计，Milo、Life Sorted 和 Ollie 今年也都关了。Maple 的公告建议大家导出或搬走数据，却没写具体怎么操作。",
+    "relevance": "这些家庭早就习惯把日历、膳食和清单放在一个应用里，这周正急着找新家。他们也一定会问下一家：你要是也关了，我怎么办？",
+    "take": "一年走了四家。Maple 的告别信写得很深情，感谢大家一路同行，然后数据在跨年夜清零，也算赶上了倒计时。今天就发一篇大白话的“从 Maple 搬家”指南，顺便把那个尴尬问题答了：东西怎么从 Kora 里拿出来？",
+    "runtu": "换成我家在用，今晚就得坐下来截图，菜谱、训练时间，一张张存。存完了，下一个应用我也不敢轻易信。先告诉我怎么搬走，再跟我讲你有什么功能。",
+    "deep_analysis": {
+     "what": "Maple 被 Wander 收购，Codot 称后者是一家度假租赁公司。年费订阅不再续费，月费订阅用到 12 月 31 日为止。其他几家关停的原因，Codot 也列了：Milo 说规模一大，结果就做不到稳定可靠；Life Sorted 说技术架构太老；Ollie 说增长和融资都越来越难。Ollie 拿过 750 万美元种子轮，却只提前一周通知，11 月 6 日就关了。微软 To Do 也定在 2027 年 6 月 30 日退役。",
+     "impact": "消失的是公司，不是需求。原来靠这些应用安排晚饭和接送的家庭，晚饭照样要做，孩子照样要接。但每关一家，家长把日常交给小公司时就多一分犹豫。Codot 自己也卖产品，它对“为什么会倒”的分析只能算观点；靠得住的是各家的关停日期，还有 Maple 的删数据公告。",
+     "next": [
+      "周四前上线一页简短的“从 Maple 搬家”说明：先重新连上 Google、Apple 或 Outlook 日历，再用截图把菜谱和清单加进来。",
+      "写清楚 Kora 用户今天能导出什么、万一服务终止数据怎么处理，并在价格页放上链接。",
+      "一月第一周前，客服先备好 Maple 相关问题的答复，顺便记下大家最舍不得哪个功能。"
+     ]
+    }
+   },
+   "rank": 1
+  },
+  {
+   "id": "2026-12-29-02",
+   "date": "2026-12-29",
+   "topic": "agents",
+   "priority": "high",
+   "source": "Reuters, via Global Banking & Finance Review",
+   "url": "https://www.globalbankingandfinance.com/uk-watchdog-tells-consumers-share-bank-details-ai-agents/",
+   "published": "Dec 29",
+   "title": "UK money watchdog to the public: never give your bank password to an AI agent",
+   "summary": "The Financial Conduct Authority warned consumers today not to share banking passwords or logins with AI agents. Its research found 16% of adults have used a personal AI agent, rising to nearly a third of 18 to 24-year-olds. One in eight would let an agent invest £100 without approving each trade. HSBC is among the UK banks that ban customers from using agents to access accounts or pay online.",
+   "relevance": "Kora reads receipts and makes calls for families, so the same worry will reach it. A clear 'we never ask for your bank login' is easy to say if it is true everywhere in the product.",
+   "take": "One in eight adults would hand a chatbot £100 and look away. The other seven have met a chatbot. The regulator just wrote your trust copy for free: check what it can access, set clear limits. Put Kora's version beside the receipt feature, where people start to wonder.",
+   "runtu": "I'd let it remind me the swim club fee is due. I'd pay it myself. That's the whole line for me, and it isn't complicated.",
+   "zh": {
+    "published": "12月29日",
+    "title": "英国金融监管机构提醒公众：银行密码别交给 AI 代理",
+    "summary": "英国金融行为监管局（FCA）今天提醒消费者，不要把网银密码或登录信息交给 AI 代理。它的调查显示，16% 的成年人用过个人 AI 代理，18 到 24 岁的人里接近三分之一。每八个人里就有一个，愿意让代理拿 100 英镑去投资，不用逐笔批准。汇丰等英国银行已禁止客户用 AI 代理登录账户或在线付款。",
+    "relevance": "Kora 会读小票，也会替家里打电话，同样的担心迟早会问到它头上。如果产品里处处都做得到，“我们从不索要银行登录信息”这句话就值得大声说。",
+    "take": "八个人里有一个，敢给聊天机器人一百英镑，然后转身去泡茶。另外七个，大概跟聊天机器人聊过。监管机构等于免费帮你写好了文案：看清它能碰什么，把界限划好。Kora 照着写一句，就放在小票功能旁边，人就是在那儿开始犯嘀咕的。",
+    "runtu": "提醒我游泳班该交费了，行。钱我自己付。我的界限就这么一条，不复杂。"
+   },
+   "rank": 2
+  },
+  {
+   "id": "2026-12-29-03",
+   "date": "2026-12-29",
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/",
+   "published": "Dec 28",
+   "title": "Apple's HomeView is still hard to get after Christmas: one US store out of 269 had it for same-day pickup",
+   "summary": "Apple still quotes February 4 to 11 for delivery of the $299 tabletop HomeView. On Monday, only one of the 269 US Apple Stores checked had one for same-day pickup, and Best Buy listed every color as sold out. Amazon offered the rose pink model for January 9 to 14. The silver wall-mount version could arrive by December 30, but it costs the same and lacks the speaker base and the wall mount.",
+   "relevance": "People who wanted a kitchen screen for New Year have a six-week gap. A display that ships now, with a shared family calendar and chores, has a simple opening.",
+   "take": "The wall-mount HomeView is easy to get. It just comes without the wall mount. Everyone else can have February. Run one ad this week with a delivery date in the headline, because right now 'it arrives' is a feature Apple can't match.",
+   "runtu": "The school calendar starts again next week, not in February. If I'm sorting us out over the holidays, I'll buy the one that gets here. Just be honest about the date.",
+   "zh": {
+    "published": "12月28日",
+    "title": "圣诞过了 HomeView 还是买不到：全美 269 家苹果店，只有一家当天能取",
+    "summary": "299 美元的桌面版 HomeView，苹果官网的送达时间仍是 2 月 4 日到 11 日。周一查询的 269 家美国苹果店里，只有一家当天能取货；Best Buy 四个颜色全部售罄。亚马逊有玫瑰粉款，1 月 9 日到 14 日送到。银色壁挂版倒是 12 月 30 日前就能送达，但价格一样，既没有扬声器底座，也不带墙面支架。",
+    "relevance": "想在新年给厨房添块屏的人，中间空出了六周。一块现在就能发货、带共享日历和家务的屏，这时候最好开口。",
+    "take": "壁挂版 HomeView 有现货，就是不带壁挂架。剩下的人，二月见。这周投一条广告，把到货日期写进标题。眼下“真能送到”这个功能，苹果还没有。",
+    "runtu": "学校下周就开学，可不等到二月。趁放假想把家里理顺，谁先送到我就买谁。日期说实话就行。"
+   },
+   "rank": 3
+  },
+  {
+   "id": "2026-12-29-04",
+   "date": "2026-12-29",
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "Apple App Store charts",
+   "url": "https://apps.apple.com/ca/iphone/charts/36",
+   "published": "Checked Dec 29",
+   "title": "Skylight drops out of Canada's top 100 four days after Christmas, and slides to #45 in the US",
+   "summary": "We checked Apple's free iPhone app feed again this morning. Skylight is #45 in the US, down from #20 yesterday. In Canada it was #77 yesterday and is no longer in the top 100. Alexa fell too, to #59 in the US and #29 in Canada. Muse is #1 in Canada and #2 in the US. Ranks show download momentum, not sales or daily use.",
+   "relevance": "The Christmas setup rush is over. None of the family calendar apps we track is in Canada's top 100 now, so January attention is open to whoever asks for it.",
+   "take": "From #41 to nowhere in two days. The Canadian chapter was brief and, by all accounts, polite. Don't gloat, Kora isn't on that chart either. Pick one January message for Canada and put it out while the shelf is empty.",
+   "runtu": "By now the box is in recycling and the screen is either useful or a nice clock. I'd like a small nudge this week: add school, add practice, done. Ten minutes, not a project.",
+   "zh": {
+    "published": "12月29日查看",
+    "title": "圣诞后第四天，Skylight 跌出加拿大前一百，美国滑到第 45",
+    "summary": "我们今早又查了苹果的 iPhone 免费榜数据。Skylight 在美国第 45，昨天是第 20；在加拿大昨天还是第 77，今天已经不在前一百。Alexa 也在跌，美国第 59，加拿大第 29。Muse 在加拿大第 1，美国第 2。名次反映下载势头，不是销量，也不是使用量。",
+    "relevance": "圣诞装机潮结束了。我们关注的家庭日历应用，眼下没有一款在加拿大前一百，一月份谁先开口，注意力就归谁。",
+    "take": "两天工夫，从第 41 到查无此人。来得快，走得也安静，很加拿大。先别笑，那张榜上也没有 Kora。趁瓜摊空着，给加拿大定一句一月份的话，赶紧喊出去。",
+    "runtu": "到今天，包装盒早进了回收桶，那块屏要么有用，要么就是个好看的钟。这周轻轻提醒我一下就好：加上学校，加上训练，完事。十分钟能弄完，别搞成工程。"
+   },
+   "rank": 4
+  },
+  {
+   "id": "2026-12-29-05",
+   "date": "2026-12-29",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "PPC Land",
+   "url": "https://ppc.land/book-the-hotel-skip-the-medical-history-south-korea-briefs-ai-agents",
+   "published": "Dec 28",
+   "title": "South Korea's privacy guide for AI agents: book the hotel, leave out the doctor's appointment",
+   "summary": "South Korea's privacy commission published a 71-page guide on how its existing law applies to AI agents. An agent booking a room may pass on a name and phone number, but not unrelated matters such as a medical visit. Phoning a hotel, paying or canceling needs the user's approval, given then or within limits set earlier. Deletion must also reach summaries and caches. The guide adds no new legal duties.",
+   "relevance": "Kora Plus phones businesses for families, and a family calendar is full of things a restaurant does not need to know. This is a ready-made checklist, even though Korean law may not apply.",
+   "take": "Seventy-one pages to say 'don't tell the hotel about the colonoscopy'. Some lessons need a commission. The rule is excellent all the same: share what the job needs and nothing else. Read ten Kora call transcripts and mark every detail the restaurant didn't need.",
+   "runtu": "When I book a table I say four people, six o'clock, one nut allergy. I don't explain why Grandpa isn't coming. A helper on the phone should have the same manners.",
+   "zh": {
+    "published": "12月28日",
+    "title": "韩国给 AI 代理划线：酒店可以订，看病的事别往外说",
+    "summary": "韩国个人信息保护委员会发布了一份 71 页的指南，讲现行法律怎么管 AI 代理。代理订房时可以给出姓名和电话，但不能提看病之类不相干的事。给酒店打电话、付款、取消，都要用户同意，可以当场点头，也可以事先划好范围。删除数据时，摘要和缓存也得一起删。指南没有新增法律义务。",
+    "relevance": "Kora Plus 会替家里给商家打电话，而一家人的日历里，多的是餐厅不必知道的事。就算韩国法律未必管得到，这也是一份现成的检查清单。",
+    "take": "写了 71 页，中心思想是：订酒店别顺嘴把肠镜也说了。有些道理，还真得成立个委员会来讲。不过规矩是好规矩，办事需要什么就说什么，多一句都不说。挑十通 Kora 的通话记录，把餐厅用不着知道的话全圈出来。",
+    "runtu": "我订位就说：四个人，六点，有一个坚果过敏。爷爷为什么不来，我不会跟餐厅解释。替我打电话的，也该懂这点分寸。"
+   },
+   "rank": 5
+  },
+  {
+   "id": "2026-12-29-06",
+   "date": "2026-12-29",
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "TechRepublic, via NewsBreak",
+   "url": "https://www.newsbreak.com/techrepublic-320365869/5087151777305-5-best-digital-family-calendars-for-2027-skylight-echo-show-16-cozyla-hearth-and-everblog",
+   "published": "Prices checked Dec 23",
+   "title": "TechRepublic's five best family calendars for 2027 run from $399 to $999.99, and Kora isn't one of them",
+   "summary": "The picks are Skylight Calendar Max ($599.99) for simple scheduling, Echo Show 16 ($499.99) for Alexa homes, Cozyla Calendar Plus 3 (from $799.99) for customization, Hearth ($699) for kids' routines and Everblog FridgeCal 2 ($399) for a cordless kitchen screen. The guide compares specs and prices and draws on other outlets' reviews. It counts subscription limits against Skylight and Hearth.",
+   "relevance": "Shoppers read lists like this in January. Kora would sit at the low end on price, and no pick owns meal planning from fridge photos or phone calls.",
+   "take": "Five screens, five 'best for' labels, and one of them is 'best for being cordless'. The bar for a category is clearly negotiable. Email the writer with one line, not a deck: 'best for the question what's for dinner', plus the price and a review unit.",
+   "runtu": "I like that it says what each one is best for, because I have one problem, not five. Mine is dinner at five o'clock. Which one is best for that?",
+   "zh": {
+    "published": "价格查于12月23日",
+    "title": "TechRepublic 评出 2027 五款最佳家庭日历屏，399 到 999.99 美元，没有 Kora",
+    "summary": "入选的是：Skylight Calendar Max（599.99 美元），适合简单排日程；Echo Show 16（499.99 美元），适合 Alexa 家庭；Cozyla Calendar Plus 3（799.99 美元起），适合爱自定义的人；Hearth（699 美元），适合培养孩子习惯；Everblog FridgeCal 2（399 美元），无线厨房屏。文章对比参数和价格，并参考了其他媒体的评测。Skylight 和 Hearth 有些功能要订阅，被记为缺点。",
+    "relevance": "一月份买屏的人就看这类清单。论价格，Kora 会排在偏低的一头；而拍冰箱配菜谱、代打电话，五款里没有一款占住。",
+    "take": "五块屏，五个“最适合”，其中一个最适合“不想插电”。可见奖项是可以量身定做的。给作者写封邮件，一句话就够，别发 PPT：“最适合回答今晚吃什么”，附上价格，再寄台样机。",
+    "runtu": "它写清楚每款最适合谁，这点我喜欢，因为我家的麻烦就一个，不是五个：下午五点，晚饭吃啥。所以哪款最适合这个？"
+   },
+   "rank": 6
+  },
+  {
+   "id": "2026-12-29-07",
+   "date": "2026-12-29",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "WinFuture",
+   "url": "https://winfuture.de/news,163592.html",
+   "published": "Dec 29",
+   "title": "German consumer advocates send Meta a legal warning over Muse's terms, from surprise fees to other people's contacts",
+   "summary": "The consumer center in Lower Saxony says Muse's terms unfairly disadvantage users. It objects that Meta can add fees at any time, possibly retroactively during a trial. It also objects that users must secure legal consent from third parties whose contacts or emails Muse reads. How Meta estimates ages is unclear too, it says. This is a warning letter, not a court ruling, and the report includes no reply from Meta.",
+   "relevance": "Family apps also hold other people's details, such as coaches, teachers and friends' parents. Plain terms on fees and on those people's data are a cheap way to stand out.",
+   "take": "Under these terms, before Muse reads your inbox you should get a signature from everyone in it. Start with Grandma, end with the plumber. Have someone outside the company read Kora's terms aloud and stop at every sentence that would need a lawyer or an apology.",
+   "runtu": "Nobody I know has read the terms. We find out about them when a charge shows up. Tell me the price, tell me before it changes, and let me leave without a phone call.",
+   "zh": {
+    "published": "12月29日",
+    "title": "德国消费者组织向 Meta 发警告函：Muse 条款能随时收费，还要用户替联系人担责",
+    "summary": "德国下萨克森州消费者中心认为，Muse 的条款对用户不公平。它反对的有：Meta 可以随时开始收费，试用期内甚至可能追溯；Muse 读取联系人和邮件时，要由用户去取得第三方的合法同意；Meta 如何推断用户年龄也没讲清楚。这是一封法律警告函，不是法院判决，报道中也没有 Meta 的回应。",
+    "relevance": "家庭应用里同样存着别人的信息，比如教练、老师、同学家长。收费和这些人的数据，用大白话写清楚，花不了多少钱，却很显诚意。",
+    "take": "照这条款，让 Muse 看邮箱之前，你得先找通讯录里每个人签字。从奶奶签起，签到修水管的师傅。Kora 的条款，找个公司外面的人大声念一遍，哪句念完得请律师或者得道歉，就改哪句。",
+    "runtu": "条款这东西，我身边没人看过，都是扣了钱才知道有这么一条。多少钱先说，要涨价提前说，不想用了别让我打电话才能退。"
+   },
+   "rank": 7
+  },
+  {
+   "id": "2026-12-29-08",
+   "date": "2026-12-29",
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "Port City Daily",
+   "url": "https://portcitydaily.com/latest-news/2026/12/28/county-to-expand-instacart-food-access-program-in-new-year",
+   "published": "Dec 28",
+   "title": "A North Carolina county pays for families' Instacart memberships, and from January 4 more of them qualify",
+   "summary": "New Hanover County covers the $10-a-month Instacart membership for residents with transport, mobility or food access problems. From January 4 they no longer have to live in one of eight food deserts, as long as income is under a limit of $99,000 for a family of four. So far 427 of 600 applications were accepted, and more than 200 people have used it. Members still pay for groceries, service fees and tips.",
+   "relevance": "Even with the membership free, only a little over half of those approved have used it. Free access does not build a habit, which also matters for Kora's free plan and its Instacart handoff.",
+   "take": "They made it free and nearly half the approved people still haven't used it. Every app with a free plan just felt a chill. Count how many Kora families send a first grocery list in week one, and fix that before adding another feature.",
+   "runtu": "Free delivery helps when there's no car. But the groceries, the fee and the tip still add up, and app prices can be higher. Show the full total next to the store price and let people decide.",
+   "zh": {
+    "published": "12月28日",
+    "title": "美国北卡一个县替居民付 Instacart 会员费，1 月 4 日起更多家庭能申请",
+    "summary": "北卡罗来纳州新汉诺威县，为出行不便、行动困难或买菜难的居民支付每月 10 美元的 Instacart 会员费。1 月 4 日起，不再要求住在八个“食品荒漠”之内，收入不超标即可，四口之家上限是 99,000 美元。到目前为止，600 份申请通过了 427 份，用过的有 200 多人。买菜钱、服务费和小费仍要自己付。",
+    "relevance": "会员费全免，获批的人里也只有一半多一点用过。免费不等于会养成习惯，Kora 的免费版和 Instacart 下单同样要想这个问题。",
+    "take": "都免费了，获批的人还有将近一半没用过。所有靠免费版拉新的应用，此刻后背一凉。先数数有多少 Kora 家庭第一周就发出过第一张买菜清单，把这个数弄上去，再谈加新功能。",
+    "runtu": "家里没车，免配送费是真能帮上忙。可菜钱、服务费、小费加起来也不少，应用里的标价还可能比店里贵。把总价和店里的价摆在一起，让人自己挑。"
+   },
+   "rank": 8
+  },
+  {
+   "id": "2026-12-29-09",
+   "date": "2026-12-29",
+   "topic": "agents",
+   "priority": "fyi",
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/",
+   "published": "Dec 28",
+   "title": "Online merchants expect AI agents to handle 13% of digital sales within two years, and 80% expect to pay a fee for it",
+   "summary": "PYMNTS surveyed 60 US merchants with $50 million to $1 billion in annual revenue. On average they expect agents to complete 13% of digital sales within two years. 80% think merchants will pay a fee or commission on those orders. 82% expect more sales, but only 42% expect better margins. The survey ran in August, and the sample is small.",
+   "relevance": "If stores expect to pay for agent orders, someone has to say who earns what. Kora should decide early how it will explain any commission on a family's groceries.",
+   "take": "Eighty-two percent expect more sales, forty-two percent expect to make money on them. That gap has a name, and it's 'the commission'. Agents placed 0.4% of online orders in November, by Bain's count, so breathe. Then write one sentence on whether Kora ever earns from a basket.",
+   "runtu": "If my helper gets paid when I pick a certain brand of pasta, I want to know. I might still buy the pasta. I just don't want to find out later.",
+   "zh": {
+    "published": "12月28日",
+    "title": "商家预计两年内 13% 的线上销售由 AI 代理完成，八成认为得为此交钱",
+    "summary": "PYMNTS 调查了 60 家年收入 5000 万到 10 亿美元的美国商家。平均来看，它们预计两年内 13% 的线上销售会由 AI 代理完成。80% 认为商家要为这类订单付手续费或佣金。82% 预计销量会涨，但只有 42% 预计利润率会变好。调查在八月进行，样本不大。",
+    "relevance": "既然商家都准备好为代理订单付钱，就得有人讲清楚这钱谁赚。家里买菜如果有佣金，Kora 该早点想好怎么跟用户说。",
+    "take": "82% 觉得能多卖，42% 觉得能多赚，中间差的那一截，学名叫佣金。先别慌，按贝恩十一月的统计，代理下的单只占线上订单的 0.4%。趁现在清静，写好一句话：用户的菜篮子，Kora 到底抽不抽成。",
+    "runtu": "我选了哪个牌子的意面，要是帮我挑的那位能拿钱，得跟我说一声。面我可能照买，就是不想事后才知道。"
+   },
+   "rank": 9
+  }
+ ]
+}
