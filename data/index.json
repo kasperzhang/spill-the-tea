@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-30",
+   "number": 66,
+   "headline": "California makes apps ask your age from Friday, Skylight moves into the group chat, and Amazon's $500 screen still can't plan dinner",
+   "brief": "A new California law means apps must ask for a user's age bracket from January 1, and that includes family apps. Skylight sells a text-message assistant for $14.99 a month, and The Verge likes the Echo Show 16 but not its missing features. South Korea tells public call centers when they may hang up on an AI.",
+   "generated_at": "Daily run",
+   "item_count": 9,
+   "zh": {
+    "headline": "加州周五起要求应用先问年龄，Skylight 住进家庭群，亚马逊 500 美元的屏还排不了晚饭",
+    "brief": "加州新法 1 月 1 日生效，应用必须请求用户的年龄段，家庭应用也不例外。Skylight 在卖每月 14.99 美元的短信助理；The Verge 喜欢 Echo Show 16，却嫌它承诺的功能没到齐。韩国则写明了公共热线什么时候可以挂 AI 的电话。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-29",
    "number": 65,
    "headline": "Maple deletes its families' data on Thursday, Apple's HomeView is still hard to get, and Skylight falls off Canada's top 100",

@@ -1,0 +1,242 @@
+{
+ "issue": {
+  "id": "2026-12-30",
+  "number": 66,
+  "headline": "California makes apps ask your age from Friday, Skylight moves into the group chat, and Amazon's $500 screen still can't plan dinner",
+  "brief": "A new California law means apps must ask for a user's age bracket from January 1, and that includes family apps. Skylight sells a text-message assistant for $14.99 a month, and The Verge likes the Echo Show 16 but not its missing features. South Korea tells public call centers when they may hang up on an AI.",
+  "generated_at": "Daily run",
+  "item_count": 9,
+  "zh": {
+   "headline": "加州周五起要求应用先问年龄，Skylight 住进家庭群，亚马逊 500 美元的屏还排不了晚饭",
+   "brief": "加州新法 1 月 1 日生效，应用必须请求用户的年龄段，家庭应用也不例外。Skylight 在卖每月 14.99 美元的短信助理；The Verge 喜欢 Echo Show 16，却嫌它承诺的功能没到齐。韩国则写明了公共热线什么时候可以挂 AI 的电话。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-30",
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "The Machine Herald, with PPC Land and 9to5Mac",
+   "url": "https://machineherald.io/article/2026-12/29-california-age-signals-reach-app-developers-on-january-1-while-apple-and-google-wait-on-alabama-rules/",
+   "published": "Dec 29",
+   "title": "From Friday, apps in California must ask the phone how old the user is, and Apple has already started checking",
+   "summary": "California's age signal law takes effect January 1. Apps must request an age bracket when they are downloaded and launched: under 13, 13 to 15, 16 to 17, or 18 and over. Apple began age checks on new California accounts on December 29, and a parent must confirm a minor's birthday. The state can seek up to $2,500 per affected child for negligent violations and $7,500 for intentional ones.",
+   "relevance": "Kora has a US app and is made for homes with kids, so this one is about our own product, not a rival's. Someone should confirm this week whether the app asks for the signal and what it does with the answer.",
+   "take": "California has asked every app to card people at the door. A flashlight app will now know you're 14 and have to live with that knowledge. A family app has no excuse for being surprised that children exist. Pick one owner before Friday, and get one written answer from a lawyer.",
+   "runtu": "So I confirm my kid's birthday once, and the apps are told an age group, not the date. I can live with that. Just don't make me do it again in every app.",
+   "deep_analysis": {
+    "what": "The law is AB 1043, amended by AB 1856. Apple passes the age bracket through its Declared Age Range API, which needs iOS, iPadOS or macOS 27.3 or later for automatic sharing. Apple says it does not hand over the birthdate. Google's Play Age Signals API returns age ranges for California users on a mandatory basis from January. An app that receives a signal is treated as knowing the user's age range, even if it ignores it. There is a second date: by July 1, 2027, developers must also request the signal for apps downloaded before 2027 and last updated on or after January 1, 2026.",
+    "impact": "The hard part is not the API call. It is that an app can no longer say it did not know a user was a child. A family app may have children using a parent's account, a child's own account, or a shared screen, and the reports we read do not say how the law treats a shared kitchen display. Good-faith developers get some protection under the amendment, and individuals cannot sue under this act. Two smaller limits matter: apps must not ask for more information than they need, and Google bars using the signal for ads, profiling or analytics.",
+    "next": [
+     "Check today whether the iPhone and Android apps request the age signal at launch, and log what happens when the answer is under 13.",
+     "Ask a lawyer two questions: does a shared family display count, and what changes once we are told a user is a child?",
+     "Put July 1, 2027 on the calendar for people who installed the app before January, and keep the signal out of analytics from day one."
+    ]
+   },
+   "zh": {
+    "published": "12月29日",
+    "title": "周五起，加州的应用得先问手机“用户多大”，苹果已经开始查了",
+    "summary": "加州的年龄信号法 1 月 1 日生效。应用在下载并启动时，必须向系统请求用户的年龄段：13 岁以下、13 到 15、16 到 17、18 岁及以上。苹果从 12 月 29 日起已对加州新账户做年龄确认，未成年人的生日要由家长来确认。违规的话，过失每涉及一名儿童最高罚 2500 美元，故意的最高 7500 美元。",
+    "relevance": "Kora 的应用在美国上架，用户家里又都有孩子，所以这条说的是我们自己，不是对手。这周得有人确认：应用有没有请求这个信号，拿到之后怎么用。",
+    "take": "加州让每个应用都站到门口查身份证。以后连手电筒都知道你十四岁，还得对此负责。别人可以装意外，做家庭应用的总不能说没想到家里有小孩吧。周五前定一个负责人，再找律师要一句白纸黑字的答复。",
+    "runtu": "就是说孩子生日我确认一次，应用只知道年龄段，不知道哪天生的。这个我能接受。别每装一个应用都让我再来一遍就行。",
+    "deep_analysis": {
+     "what": "这部法律是 AB 1043，后经 AB 1856 修订。苹果通过 Declared Age Range API 传递年龄段，自动共享需要 iOS、iPadOS 或 macOS 27.3 以上，苹果说不会给出具体生日。谷歌的 Play Age Signals API 从一月起对加州用户强制返回年龄段。应用一旦收到信号，就算没理会，法律上也视为已经知道用户的年龄段。还有第二个日期：2027 年 7 月 1 日前，对于 2027 年之前就被下载、且在 2026 年 1 月 1 日或之后更新过的应用，开发者也要补上请求。",
+     "impact": "难的不是调一个接口，而是以后不能再说“我们不知道用户是小孩”。家庭应用里，孩子可能用家长的账户，可能用自己的账户，也可能就在一块共用的屏幕上点。厨房里的共用屏算哪种，我们读到的报道都没说。修订后的法律给善意合规的开发者留了一定保护，个人也不能依据这部法律起诉。另外两条限制别忘了：不能索取超出需要的信息；谷歌还禁止把年龄信号用于广告、用户画像和数据分析。",
+     "next": [
+      "今天就查清楚：iPhone 和安卓应用启动时有没有请求年龄信号，返回“13 岁以下”时会发生什么。",
+      "问律师两个问题：全家共用的屏幕算不算？知道用户是孩子之后，我们哪些做法要改？",
+      "把 2027 年 7 月 1 日记进日历，处理一月前就装了应用的老用户；从第一天起，别让年龄信号进数据分析。"
+     ]
+    }
+   },
+   "rank": 1,
+   "id": "2026-12-30-01"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Skylight, with SmartFrameLab",
+   "url": "https://assistant.myskylight.com/",
+   "published": "Pricing help page updated Dec 11",
+   "title": "Skylight Assistant runs the family by group text for $14.99 a month, no screen needed",
+   "summary": "Skylight sells an assistant that works entirely over SMS. It texts the family group a daily rundown, follows up with each person on tasks, and lets you add or move events by text. It costs $14.99 a month or $119.99 a year after a 7-day trial, with Calendar Plus included. It has been out for some weeks, and we had not covered it. Skylight says it is available in the US and Canada, while reviewer SmartFrameLab says US only.",
+   "relevance": "This is Skylight stepping off the wall and into the phone, where Kora already has a free app. It also sets a price that families may use to judge any paid family assistant.",
+   "take": "Skylight spent years selling you a screen, then launched the version where you don't need one. Growth, apparently, was hiding in the group chat all along. Take the 7-day trial with a made-up family and count how many nudges it takes before someone mutes the group.",
+   "runtu": "Our group chat is already where plans go to get lost. A reminder that chases the right person might really help. But that's $120 a year to nag my family, and I currently do it for free.",
+   "zh": {
+    "published": "价格页更新于12月11日",
+    "title": "Skylight 推出短信版家庭助理：不用买屏，每月 14.99 美元",
+    "summary": "Skylight 在卖一款纯靠短信的助理。它每天往家庭群里发一份日程，挨个提醒各人的任务，加日程、改日程发条短信就行。试用 7 天，之后每月 14.99 美元或每年 119.99 美元，包含 Calendar Plus。它上线有几周了，我们之前没写过。Skylight 说美国和加拿大都能用，测评网站 SmartFrameLab 则说只限美国。",
+    "relevance": "Skylight 这是从墙上走进了手机，而 Kora 在手机上本来就有免费应用。它的定价，以后也可能成为大家衡量付费家庭助理的一把尺子。",
+    "take": "卖了这么多年屏幕，最后推出一个不需要屏幕的版本。闹了半天，瓜田就在家庭群里。去开个 7 天试用，编一家人放进去，数数它催到第几次，有人把群设成免打扰。",
+    "runtu": "我们家的群，本来就是各种安排石沉大海的地方。能盯着该盯的人，倒真有用。可一年 120 美元，请它替我唠叨家里人？这活我现在免费干着呢。"
+   },
+   "rank": 2,
+   "id": "2026-12-30-02"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "bigtech",
+   "priority": "high",
+   "source": "The Verge, via BigGo Finance",
+   "url": "https://finance.biggo.com/news/fbd3b469-a9f7-4c9e-99c3-903bab898653",
+   "published": "Dec 28",
+   "title": "The Verge likes the Echo Show 16 but calls $500 a hard sell, because meal planning and other promised features haven't shipped",
+   "summary": "After a week of testing, The Verge called Amazon's new wall screen the smart display it had long asked for, according to BigGo's write-up. It is built for touch first, with a family calendar that gives each person a color. But the announced meal planning feature is missing, and so is the proactive help shown at launch. Grocery orders only work with Whole Foods and Amazon Fresh.",
+   "relevance": "Dinner is the gap. A family comparing screens this week can ask one question: which one plans meals today, and from the store I already use?",
+   "take": "Amazon demoed a home that checks whether the dog was fed. What shipped can't plan dinner for the humans either. It's a very good screen waiting for its personality. Put one line on the product page: meal planning, working now. Then make sure ours works on the first try, because someone will check.",
+   "runtu": "If the big thing I'm buying it for is coming later, I'll buy it later. And I'm not changing grocery stores for a screen. Does it work with where I already shop?",
+   "zh": {
+    "published": "12月28日",
+    "title": "The Verge 测完 Echo Show 16：屏是好屏，500 美元不好卖，说好的膳食计划还没上线",
+    "summary": "据 BigGo 转述，The Verge 用了一周后说，这正是他们盼了多年的智能屏。它以触屏操作为主，家庭日历给每个人分一种颜色。但亚马逊宣布过的膳食计划还没上线，发布会上演示的主动帮忙也没来。买菜只能从 Whole Foods 和 Amazon Fresh 下单。",
+    "relevance": "缺口就在晚饭上。这周在比屏的家庭，问一句就够了：哪一块今天就能排菜单，还能从我常去的超市买？",
+    "take": "发布会上，亚马逊演示了一个会查狗喂没喂的家。真到货了，人的晚饭它也还管不了。屏很好，就等灵魂快递到家。产品页上加一行字：“膳食计划，现在就能用”。然后确保咱们的一次就跑通，肯定有人会去试。",
+    "runtu": "我就冲着那个功能买，你说以后才有，那我也以后再买。为块屏换家超市更不可能。我平时买菜那家，它连得上吗？"
+   },
+   "rank": 3,
+   "id": "2026-12-30-03"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "agents",
+   "priority": "high",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/society/2026/12/30/public-call-center-agents-can-hang-up-on-ai-callers-under",
+   "published": "Dec 30",
+   "title": "South Korea lets public call centers hang up on AI callers that hide what they are or ask the same thing three times",
+   "summary": "The government issued an emergency guideline today for AI agents that phone public offices. Staff may end a call if the caller doesn't say it is an AI, repeats a question three or more times, runs long or turns abusive. Identity checks and personal information are generally off limits. Weekly users of major personal AI agents in Korea reached about 1.17 million in December, up from about 23,000 in October.",
+   "relevance": "Kora Plus makes phone calls for families. These rules are a ready checklist for a polite AI caller, even though they only cover Korea's public sector.",
+   "take": "It took two months to go from novelty to a government memo on how to hang up on it. Asked three times and still not getting it? Even humans get disconnected for that. Copy the list into our call tests: say it's an AI first, never ask a third time, and leave when told to.",
+   "runtu": "Someone's at work on the other end of that phone. If my helper is polite and quick, they'll help me next time too. If it goes round in circles, I'm the one with no appointment.",
+   "zh": {
+    "published": "12月30日",
+    "title": "韩国新规：AI 打来电话不表明身份，或同一问题问三遍，公共热线可以直接挂",
+    "summary": "韩国政府今天发布紧急指南，专管 AI 代理打给公共机构的电话。对方不说自己是 AI、同一问题重复三次以上、通话过长或出言不逊，接线员都可以挂断。身份核实、个人信息这类事，原则上不答复。韩国主要个人 AI 代理的周用户，10 月约 2.3 万，12 月已到约 117 万。",
+    "relevance": "Kora Plus 会替家里打电话。这份指南虽然只管韩国公共部门，拿来当“AI 打电话礼仪清单”却正合适。",
+    "take": "从新鲜玩意到政府发文教人怎么挂它电话，前后两个月。同一句问三遍还没听懂，换成真人也该挂了。这份清单直接抄进我们的通话测试：开口先说自己是 AI，绝不问第三遍，人家说再见就走。",
+    "runtu": "电话那头也是个上班的人。我的帮手客气、利索，下回人家还愿意搭理。它要是来回绕圈子，最后没约上号的是我。"
+   },
+   "rank": 4,
+   "id": "2026-12-30-04"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "Memkee press release, via Wedbush",
+   "url": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-12-28-your-first-family-agent-memkee-mind-to-make-its-global-debut-at-ces-2027",
+   "published": "Dec 28",
+   "title": "Memkee's official CES pitch: a screen that listens to dinner and drafts the shopping list, but no word on placing the order",
+   "summary": "An update on the family screen we covered on December 26. Memkee's press release says Mind picks up family conversation and turns it into calendar events, to-dos and shopping items for review. Three siblings are planned: a photo display, a voice wristband and a magnetic e-paper schedule board. The release gives no price, no ship date and no mention of checkout. Its site is still taking a waitlist.",
+   "relevance": "It describes capturing the family's plans, not finishing the job. Kora can show the whole path at CES, from what's in the fridge to an order. The e-paper board is also worth a look as a cheaper second screen.",
+   "take": "Its own example is a child asking for blueberry jam at dinner. Mind hears it, remembers it, and leaves you to go and buy the jam. At the booth, ask for one full errand, start to finish. Then time ours doing the same thing.",
+   "runtu": "A thing that listens to dinner every night? I'd want to know exactly when it's on. The paper-like board on the fridge, though, I'd use that. It doesn't listen to anybody.",
+   "zh": {
+    "published": "12月28日",
+    "title": "Memkee 正式亮出 CES 卖点：饭桌上说的话自动变购物清单，下单的事只字未提",
+    "summary": "12 月 26 日写过的那块家庭屏，有后续了。Memkee 的新闻稿说，Mind 能听懂家人聊天，整理成日程、待办和购物项，等你确认。同系列还有三款：相册屏、语音手环，以及一块磁吸电子纸日程板。新闻稿没写价格、发货时间，也没提结账。官网目前只能登记候补。",
+    "relevance": "它讲的是把家里的事记下来，没讲怎么办完。Kora 在 CES 上可以把整条路走给人看：从冰箱里有什么，一直到下单。那块电子纸板作为便宜的第二块屏，也值得去看一眼。",
+    "take": "新闻稿自己举的例子：孩子吃饭时说想要蓝莓果酱。Mind 听见了，记住了，然后你自己去买。到了展位，请它从头到尾办完一件事，再拿咱们的掐表跑一遍同样的。",
+    "runtu": "每天晚上听我们家吃饭聊天？那它什么时候开着，我得一清二楚。倒是冰箱上那块像纸的板子，我会用，它谁的话都不听。"
+   },
+   "rank": 5,
+   "id": "2026-12-30-05"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Hostie",
+   "url": "https://hostie.ai/articles/google-gemini-calling-restaurants",
+   "published": "Dec 22",
+   "title": "Google's calling agent won't read out a card number, so a table that needs a deposit is still your job",
+   "summary": "Hostie, which sells phone answering to restaurants, has a guide to Gemini's calls. The agent always says it is a Google AI on a recorded line, and users can't turn that off. It won't share card numbers, so a booking that needs a deposit can't be finished by the agent alone. Restaurants can opt their number out. In Hostie's own survey of 979 US diners, 63% said they gave up or went elsewhere in the past year because they couldn't get through.",
+   "relevance": "The last step of a booking is where calling agents stall, and big nights are when deposits show up. Kora's calls need a clear handoff: here is the link, here is how long the table is held.",
+   "take": "The robot charms the host, gets the 7 p.m. table, and freezes when the bill for the deposit arrives. We've all had that friend. Script our version now: when a card is needed, stop, text the family the link and the deadline, and say so on the call.",
+   "runtu": "I don't want anything reading my card number down the phone, so good. Just tell me straight away that it isn't booked yet. Finding out at the door with hungry kids is the bad version.",
+   "zh": {
+    "published": "12月22日",
+    "title": "谷歌的代打电话助手不报卡号，要押金的餐厅还得你自己来",
+    "summary": "Hostie 是给餐厅做电话接听的公司，它写了份 Gemini 来电指南。Gemini 开口必说自己是谷歌的 AI、通话会录音，用户关不掉。它不会在电话里报银行卡号，所以要付押金的位子，光靠它订不成。餐厅也可以登记号码，拒接这类来电。Hostie 自己调查了 979 名美国食客，63% 说过去一年里因为电话打不通而放弃或换了一家。",
+    "relevance": "代打电话的，往往卡在订位的最后一步，而越是热门的晚上越要押金。Kora 打电话也得有个清楚的交接：链接在这儿，位子留到几点。",
+    "take": "机器人把前台哄得很开心，七点的位子到手，一说付押金，它不吭声了。这种朋友谁没有。咱们的流程现在就写好：一要刷卡就停，把链接和截止时间发给家里人，电话里也跟店家讲明白。",
+    "runtu": "电话里替我报卡号？免了，这样挺好。但没订成要马上告诉我。带着饿肚子的孩子到了门口才知道，那才叫糟。"
+   },
+   "rank": 6,
+   "id": "2026-12-30-06"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+   "published": "Dec 27",
+   "title": "Walmart's app starts taking Google Pay and Apple Pay at checkout",
+   "summary": "Google Pay already shows up at checkout for some people in Walmart's Android app, and Apple Pay is appearing for some iPhone users. Walmart expects both to be fully available by early 2027. Tap to pay now works in most of its US stores, with fuel stations due by mid-2027.",
+   "relevance": "Families judge a grocery handoff by its last ten seconds. When the biggest stores accept the wallet already on the phone, a list that ends in a clumsy checkout feels worse.",
+   "take": "Walmart has discovered the phone payment, roughly a decade after the phone did. Still, it moved, which means shoppers wore it down. Count the taps from our grocery list to 'order placed', and cut one this month.",
+   "runtu": "One less card to dig out with a kid on my hip. That's a real improvement. Nobody will write a poem about it, but I'll notice.",
+   "zh": {
+    "published": "12月27日",
+    "title": "沃尔玛应用终于能用 Google Pay 和 Apple Pay 了",
+    "summary": "在沃尔玛的安卓应用里，一部分人结账时已经能看到 Google Pay；iPhone 上，Apple Pay 也开始对部分用户出现。沃尔玛预计 2027 年初全面开放。门店方面，美国大多数店已支持手机碰一碰付款，加油站要等到 2027 年年中。",
+    "relevance": "买菜好不好用，大家只记得最后十秒。连最大的超市都接受手机钱包了，清单列得再好，结账别扭就更显眼。",
+    "take": "沃尔玛发现了手机支付，只比手机晚了十来年。不过它肯松口，说明顾客真把它磨服了。数一数从咱们的购物清单到“下单成功”要点几下，这个月砍掉一下。",
+    "runtu": "抱着孩子还要翻包找卡，这下能省了。没人会为这个写诗，但我真用得上。"
+   },
+   "rank": 7,
+   "id": "2026-12-30-07"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
+   "published": "Dec 29",
+   "title": "A $129.95 wall mount will power HomeView over one network cable, listed for January 15",
+   "summary": "Schneider Electric's new mount sends power and data to Apple's display through a single Ethernet cable. It needs a compatible network switch. Two simpler mounts already exist at $59.95 and $79.95, and HomeView itself costs $299. Apple's site still marks the new one as unavailable and hasn't confirmed the date.",
+   "relevance": "Hanging a screen neatly is part of the price. With this mount, a 7-inch HomeView comes to about $429 before the network gear, and that is a number shoppers can compare.",
+   "take": "One cable, no clutter. You just need a powered network switch and a cable run inside your kitchen wall, as every busy family has. State what's in our box and how long it takes to hang, in minutes, right beside the price.",
+   "runtu": "I have a screw, a wall and about ten minutes before someone needs a snack. If it needs a network anything, it's staying on the counter.",
+   "zh": {
+    "published": "12月29日",
+    "title": "HomeView 新壁挂架 129.95 美元，一根网线供电加联网，标注 1 月 15 日上市",
+    "summary": "施耐德电气的新支架只用一根网线，就能给苹果的家庭屏同时供电和联网，但要配兼容的供电交换机。现有两款简单些的支架，分别卖 59.95 和 79.95 美元，HomeView 本身 299 美元。苹果官网仍显示这款暂不可用，日期也没确认。",
+    "relevance": "屏幕要挂得好看，也是要花钱的。配上这个支架，7 英寸的 HomeView 约 429 美元，还不算网络设备。这个数，买家会拿来比。",
+    "take": "只要一根线，清清爽爽。前提是你有台供电交换机，厨房墙里还预埋了网线，忙碌家庭嘛，谁家没有呢。咱们就在价格旁边写清楚：盒子里有什么，几分钟能挂好。",
+    "runtu": "我有一颗螺丝、一面墙，外加十分钟，十分钟后就有人喊饿。要是还得配什么网络设备，那它就摆台面上吧。"
+   },
+   "rank": 8,
+   "id": "2026-12-30-08"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+   "published": "Dec 29",
+   "title": "Google says an intruder copied code for two Gemini 4 models over Christmas, with no sign that user data was touched",
+   "summary": "Google says an attacker exploited a flaw involving an employee credential and reached a separate test environment on December 24 and 25. They took code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google reports no signs of access to customer or user data, and none of tampering with the models. It is working with law enforcement.",
+   "relevance": "Parents won't read the details. They will ask any AI product at home whether it is safe. A short, accurate answer is worth having ready.",
+   "take": "Somebody spent Christmas Eve at Google and left with two models. All that AI, and the way in still involved somebody's login. A classic. Use the quiet week: turn on two-step sign-in for every work account, and delete the test environments nobody remembers making.",
+   "runtu": "What I want to know is simple: did they get my stuff? Google says there's no sign of it. Good. Any company that has my family's calendar should be able to answer that fast, too.",
+   "zh": {
+    "published": "12月29日",
+    "title": "谷歌称圣诞期间有人盗走两款 Gemini 4 模型的代码，未发现用户数据受影响",
+    "summary": "谷歌说，攻击者利用一个涉及员工登录凭证的漏洞，在 12 月 24 日和 25 日进入一处独立的测试环境，拿走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。目前没发现客户或用户数据被访问，模型也没有被篡改的迹象。谷歌正配合执法部门调查。",
+    "relevance": "家长不会细看技术细节，只会问：家里这些 AI 安全吗？有个简短、准确的答案备着，用得上。",
+    "take": "有人平安夜去谷歌串门，走的时候带了两个模型。AI 都到第四代了，进门靠的还是员工的登录凭证，经典款。趁这周清静，把每个工作账户的两步验证打开，没人记得谁建的测试环境，删了吧。",
+    "runtu": "我就想知道一件事：我家的东西被拿走没有？谷歌说没发现，那就好。手里有我家日历的公司，都该能这么快答上来。"
+   },
+   "rank": 9,
+   "id": "2026-12-30-09"
+  }
+ ]
+}
