@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2026-12-31",
+   "number": 67,
+   "headline": "An AI agent signed mom's name on an email to the teacher, Google is tipped to buy Instinct, and Everblog brings new fridge calendars to CES",
+   "brief": "The LA Times finds parents who love their AI helpers and are writing rules to keep them in line. The Information predicts Google could buy Instinct's maker in 2027, though no talks are under way. From Friday, big companies in California must try to put a human on the line within 15 minutes.",
+   "generated_at": "Daily run",
+   "item_count": 9,
+   "zh": {
+    "headline": "AI 代理替妈妈签名给老师发邮件，谷歌被预测会买 Instinct，Everblog 带冰箱日历新品去 CES",
+    "brief": "《洛杉矶时报》采访的家长很喜欢 AI 帮手，也都在忙着给它立规矩。The Information 预测谷歌 2027 年可能买下 Instinct 的开发商，但双方目前没在谈。周五起，加州大公司要尽量在 15 分钟内给顾客接上真人。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-30",
    "number": 66,
    "headline": "California makes apps ask your age from Friday, Skylight moves into the group chat, and Amazon's $500 screen still can't plan dinner",
