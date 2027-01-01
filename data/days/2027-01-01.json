@@ -1,0 +1,265 @@
+{
+ "issue": {
+  "id": "2027-01-01",
+  "number": 68,
+  "headline": "Pickle's staff can still read your chats, Bob Vila crowns Skylight, and OpenAI's camera speaker is tipped for spring",
+  "brief": "Pickle encrypts your passwords with a key made on your phone, but your conversations sit under its own key. Bob Vila tested five kitchen calendars and picked Skylight, with Kora missing from the list. Korean tests show AI assistants succeed where they have partners and stumble where they don't.",
+  "generated_at": "Daily run",
+  "item_count": 10,
+  "zh": {
+   "headline": "Pickle 员工仍能看你的聊天，Bob Vila 把第一给了 Skylight，OpenAI 带摄像头的音箱据说春天来",
+   "brief": "Pickle 用你手机上的密钥锁住密码，聊天记录的钥匙却在它自己手里。Bob Vila 实测五款厨房日历屏，Skylight 第一，Kora 没上榜。韩国的实测则说明，AI 助手接通了哪家服务，就在哪家办得成事。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2027-01-01",
+   "topic": "agents",
+   "priority": "high",
+   "source": "Pickle",
+   "url": "https://pickle.com/privacy",
+   "published": "Checked Jan 1",
+   "title": "Pickle locks your passwords with a key made on your phone, but its staff can still open your chats",
+   "summary": "Pickle is the AI agent that raised $73 million last month. Its privacy pages say passwords, card numbers and account logins are encrypted with a key created on your phone, and never reach the AI. Conversations and memories are different: Pickle holds that key, and authorized staff can view them, with every view logged. The code for the vault that handles logins is public on GitHub.",
+   "relevance": "Pickle is on the US App Store, makes phone calls and connects to Instacart and Google Calendar. That is close to what Kora Plus and our grocery ordering do, and it explains its privacy more clearly than most.",
+   "take": "The vault is a bank. The diary is on the front desk, with a sign-in sheet. Still, Pickle says plainly who can read what, which is more than most of this industry manages. Copy the \"Who can see what?\" table, fill it in for Kora, and fix any row we'd be embarrassed to publish.",
+   "runtu": "Card numbers I can cancel. What I said about my kid's bad week, I can't. Tell me in one line who can read our family's messages, and I'll decide from there.",
+   "deep_analysis": {
+    "what": "Pickle's key is created on the phone and kept in iCloud Keychain, or in Google's Block Store on Android. It is lent to a sealed vault, built on AWS Nitro Enclaves, for a period the user sets, from 1 to 30 days. The vault fills in a password or card number and hides the value from the AI. Each use is logged, and Pickle says nobody can delete the log for a year. The limits are stated too. Emails and booking details that Pickle fetches are processed on its servers and by AI providers. Staff can view conversations, memories and task records to run the service, fix problems, handle safety issues and meet legal duties. We read Pickle's own pages and its GitHub README. We did not run the check ourselves.",
+    "impact": "The phrase \"encrypted on your device\" is true here, but only for credentials. It does not cover what a family says to the agent, which is often the more private part. That gap matters in practice: Korean media reported in November that Pickle repeated a user's private conversation to the person on the other end of a call, and the company said it fixed the problem. Encryption would not have stopped that, because the AI already knew the information. For a product in the kitchen, the harder question is what the assistant may say, and to whom.",
+    "next": [
+     "Write a one-page \"who can see what\" table for Kora: the assistant, AI providers, our team, and other family members.",
+     "Check whether Kora's stored Google, Apple and Outlook calendar credentials could be kept in a separate vault, apart from the rest of our data.",
+     "Test Kora's calls for oversharing: give it a private family detail, then see whether it comes up when it phones a restaurant."
+    ]
+   },
+   "zh": {
+    "published": "1月1日查看",
+    "title": "Pickle 用你手机里的钥匙锁住密码，但聊天记录，它的员工还是能看",
+    "summary": "Pickle 就是上个月宣布拿到 7300 万美元的那个 AI 代理。它的隐私页面说，密码、卡号和账号登录信息，用的是在你手机上生成的密钥加密，AI 碰不到。聊天和记忆是另一回事：密钥在 Pickle 自己的服务器上，获授权的员工可以查看，每次查看都留记录。管登录信息的那个“保险库”，代码在 GitHub 上公开。",
+    "relevance": "Pickle 已经上了美国 App Store，能打电话，也能连 Instacart 和谷歌日历，跟 Kora Plus 和咱们的买菜下单很接近。它把隐私讲得比多数同行都明白。",
+    "take": "密码进了金库，日记搁在前台，旁边放本访客登记簿。不过话说回来，谁能看到什么，它肯一条条写出来，这行里已经算老实人了。那张“谁能看到什么”的表，照着给 Kora 填一份，哪一行不好意思公开，就先改哪一行。",
+    "runtu": "卡号泄露了，我能换卡。孩子哪天在学校受了委屈，我跟它念叨的那些话，可换不了。我们家的消息谁看得到，一句话说清楚，用不用我自己定。",
+    "deep_analysis": {
+     "what": "Pickle 的密钥在手机上生成，存在 iCloud 钥匙串里，安卓则用谷歌的 Block Store。用的时候，密钥“借”给一个封闭的保险库（建在 AWS Nitro Enclaves 上），借多久由用户定，1 到 30 天。保险库把密码或卡号直接填进网页，AI 看不到真实内容。每次使用都有记录，Pickle 说一年之内谁也删不掉。它也写明了边界：取回来的邮件内容和预订信息，会经过它的服务器和 AI 供应商；员工为了运营、排障、处理安全问题和履行法律义务，可以查看聊天、记忆和任务记录。以上来自 Pickle 官网和 GitHub 说明，我们没有亲自跑过验证。",
+     "impact": "“在你手机上加密”这话不假，但只管账号和卡。一家人跟代理说的话不在里面，而那往往才是更私密的部分。这个缺口不是纸上谈兵：去年 11 月韩国媒体报道，Pickle 打电话时把用户的私人对话说给了对方听，公司说已经修好。加密拦不住这种事，因为 AI 本来就知道。对放在厨房里的产品来说，更难的问题是：助手能说什么，能对谁说。",
+     "next": [
+      "给 Kora 写一页“谁能看到什么”：助手、AI 供应商、我们团队、其他家庭成员，各占一行。",
+      "看看 Kora 保存的谷歌、苹果和 Outlook 日历凭证，能不能单独放进一个保险库，跟其他数据分开。",
+      "测一测 Kora 打电话会不会说漏嘴：先告诉它一件家里的私事，再让它给餐厅打电话，看会不会提起。"
+     ]
+    }
+   },
+   "rank": 1,
+   "id": "2027-01-01-01"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Bob Vila",
+   "url": "https://www.bobvila.com/reviews/best-smart-calendars/",
+   "published": "Jan 1",
+   "title": "Bob Vila tests five kitchen calendars for two weeks and picks Skylight, though its tester isn't sold on paying for Plus",
+   "summary": "Skylight is best overall at 4.8 out of 5. Cozyla's Calendar Plus 2 has the same score, and Greenlight's Family Hub is named best value at 4.7. The tester isn't convinced Skylight's $79-a-year Plus plan is worth it at home, and noted that Greenlight has no meal planning and the Echo Show 15 has no meal or chore widget. Kora isn't on the list.",
+   "relevance": "This is a New Year's Day buying guide from a big home site, and meal planning is the gap it keeps finding. Kora has that feature and no seat at the table.",
+   "take": "Skylight won a contest where the judge wasn't sure the prize was worth paying for. Greenlight forgot dinner, Echo Show forgot dinner and chores, and Kora forgot to show up. Send Bob Vila a unit this month, and lead the pitch with meal planning.",
+   "runtu": "Two weeks in a real kitchen tells me more than any spec sheet. I'd have the same question about the yearly fee. If dinner planning costs extra, it had better save me a few takeout nights.",
+   "zh": {
+    "published": "1月1日",
+    "title": "Bob Vila 在厨房实测五款家庭日历屏：Skylight 夺冠，可测评人觉得它的会员未必值",
+    "summary": "家装网站 Bob Vila 花两周实测五款，Skylight 拿下综合第一，4.8 分；Cozyla Calendar Plus 2 同分，Greenlight Family Hub 4.7 分，评为最划算。测评人坦言，Skylight 每年 79 美元的 Plus 会员，对自己家来说未必值，还指出Greenlight 没有膳食计划，Echo Show 15 连膳食和家务小组件都没有。榜单里没有 Kora。",
+    "relevance": "这是一家大型家装网站元旦当天发的选购指南，几款产品反复被挑出来的短板就是膳食计划。这个功能 Kora 有，榜上却没有 Kora。",
+    "take": "冠军是选出来了，评委对会员费直摇头。Greenlight 忘了晚饭，Echo Show 把晚饭和家务都忘了，Kora 呢，忘了到场。这个月就给 Bob Vila 寄一台，邮件第一句写膳食计划。",
+    "runtu": "在真厨房里用两周，比什么参数表都管用。年费这事我也犯嘀咕：排晚饭要另外交钱，那总得让我少点几回外卖吧。"
+   },
+   "rank": 2,
+   "id": "2027-01-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "agents",
+   "priority": "high",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/20139e57-a430-4b1e-9aed-7213082925f3",
+   "published": "Dec 31",
+   "title": "Korea put its AI assistants to work: one reserved in a second, one got the train fare wrong by about $80",
+   "summary": "Naver's Bird made a booking on Naver's own service in one second, but couldn't open the restaurant app CatchTable. Pickle was the reverse: it finished CatchTable in about five minutes and left Naver bookings to the user. SK Telecom's Adot All quoted about 160,000 won for a family train trip that costs 264,600. Pickle leads with 1.25 million daily users.",
+   "relevance": "Success depended on which services each agent was connected to, more than on how smart it was. Kora's calls and Instacart orders will be judged the same way.",
+   "take": "A genius inside its own app, a tourist one door over. The smartest thing any of these agents did was already have a partnership. Publish a short list of what Kora reliably finishes today, and keep \"it can try\" off that list.",
+   "runtu": "I don't mind hearing \"I can't do that one.\" I mind finding out at the ticket counter. Get three errands right every time and I'll hand over the fourth.",
+   "zh": {
+    "published": "12月31日",
+    "title": "韩国几款 AI 助手实测：有的一秒订好位，有的把火车票少算了十万韩元",
+    "summary": "Naver 的 Bird 在自家预订平台上一秒搞定，却打不开订餐应用 CatchTable。Pickle 正好反过来：CatchTable 花五分钟左右订成，Naver 的预订得用户自己来。SK 电讯的 Adot All 给一家三口算往返火车票，报了约 16 万韩元，实际要 26.46 万。论日活，Pickle 以 125 万领先。",
+    "relevance": "事情办不办得成，主要看接没接通那家服务，倒不全看 AI 聪不聪明。Kora 打电话、下 Instacart 订单，用户也会这么打分。",
+    "take": "在自己家里是神童，出了门连路都不认得。这几位最聪明的地方，是提前签好了合作。Kora 现在哪些事能稳稳办完，列张短清单公布出去，“可以试试”的别往上写。",
+    "runtu": "它说一句“这个我办不了”，我不怪它。到了检票口才发现钱算错，那我可要急了。先把三件小事件件办牢，第四件我自然交给它。"
+   },
+   "rank": 3,
+   "id": "2027-01-01-03"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "Fortune",
+   "url": "https://fortune.com/2027/01/01/amazon-instinct-ai-agent-shopping-texts/",
+   "published": "Jan 1",
+   "title": "Your shopping agent may earn 20% to 30% on what it recommends, and Amazon's Instinct deal terms stay secret",
+   "summary": "Fortune looks at Instinct, the invite-only texting agent that now recommends Amazon products. Its founder told Bloomberg in December that partnerships could pay 20% to 30% per transaction. Amazon wouldn't share its terms, and said sponsored listings may appear once shoppers click through. In an American Express survey, 52% were comfortable letting an agent buy cheap everyday items, and 15% for big purchases.",
+   "relevance": "Groceries are the cheap, everyday category where people already say yes. Families will also ask whether Kora's Instacart suggestions are paid for.",
+   "take": "\"Our job isn't to sell people more things,\" says the founder, next to a possible 30% cut. Helpful friends rarely invoice. If Kora ever earns on an order, say so on the cart screen before a reporter does it for us.",
+   "runtu": "Milk and bananas, sure, go ahead. But if you're steering me to the pricier pasta because someone paid you, I want to know. Groceries are where I count every dollar.",
+   "zh": {
+    "published": "1月1日",
+    "title": "给你推荐商品的 AI 代理，可能每单抽两三成；亚马逊和 Instinct 怎么分，不肯说",
+    "summary": "《财富》写了 Instinct，一款仍需邀请、靠短信聊天的代理，现在会推荐亚马逊商品。创始人 12 月对彭博说，合作抽成可能达到每笔 20% 到 30%。亚马逊不透露条款，只说用户点进去之后可能看到赞助商品。美国运通的调查里，52% 的人放心让代理买便宜日用品，换成贵重物品只剩 15%。",
+    "relevance": "买菜正是大家已经点头的那一类：便宜、天天要买。用户迟早也会问，Kora 推荐的 Instacart 商品是不是收了钱。",
+    "take": "创始人说“我们不是来让人多买东西的”，旁边写着可能抽三成。真朋友帮忙可不开发票。Kora 哪天要是从订单里赚钱，就在购物车页面写明白，别等记者替咱们写。",
+    "runtu": "牛奶香蕉，你看着买就行。可要是有人给了你钱，你就把我往贵的那款意面上引，这得让我知道。买菜这块，我是一块钱一块钱算的。"
+   },
+   "rank": 4,
+   "id": "2027-01-01-04"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+   "published": "Dec 31",
+   "title": "CNBC's advice before you trust an AI agent: some banks won't cover its mistakes, so a small prepaid wallet may be safer",
+   "summary": "CNBC reports that Ally Bank and several other major banks now hold customers liable when their AI agent gets something wrong. JPMorgan, Citi and others are restricting unvetted agents from logging in to accounts. One startup, AGI, Inc., is offering an \"agent wallet\": a prepaid account with a limited balance that alerts you whenever the agent spends.",
+   "relevance": "Kora can place grocery orders for a family. A spending cap and an instant alert are easy to explain, and they answer the first worry a parent will have.",
+   "take": "The banks have read the brochure for AI agents and decided it's your problem. So the best idea here is an allowance, which parents invented long ago. Add a weekly grocery cap in Kora, with an alert on every order, and call it exactly that.",
+   "runtu": "An allowance is something every house already understands. Give the helper fifty dollars and a list. If it messes up, we're eating odd cereal for a week, and the rent is safe.",
+   "zh": {
+    "published": "12月31日",
+    "title": "用 AI 代理之前，CNBC 提醒：它花错钱，有的银行不赔，不如先给它一个小钱包",
+    "summary": "CNBC 报道，Ally Bank 和另外几家大银行已经写明，客户的 AI 代理出了错，责任算客户的。摩根大通、花旗等银行则在限制未经审核的代理登录账户。创业公司 AGI, Inc. 推出“代理钱包”：预存一笔钱，额度有限，代理一动用就通知你。",
+    "relevance": "Kora 能替一家人下单买菜。花钱上限加即时提醒，一听就懂，也正好回答家长最先担心的那件事。",
+    "take": "银行把 AI 代理的宣传册读完，得出结论：出事算你的。所以全篇最好的主意是给零花钱，这招爸妈用了多少年了。给 Kora 加个每周买菜上限，每下一单就提醒一次，名字就叫“买菜上限”，别起花名。",
+    "runtu": "零花钱这事，哪家都懂。给它五十块和一张单子，买砸了，大不了全家吃一周怪味麦片，房租还在。"
+   },
+   "rank": 5,
+   "id": "2027-01-01-05"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/",
+   "published": "Dec 31",
+   "title": "OpenAI's first gadget is reportedly due this spring: a portable speaker with cameras, no screen and no wake word",
+   "summary": "PYMNTS cites a Financial Times report that says the device, built with former Apple designer Jony Ive, could be spoken to without a \"wake word.\" The FT says always-on devices that see and record will test what people accept. PYMNTS' own research found 45% of US consumers are comfortable with an AI agent buying for them, while 95% have at least one concern.",
+   "relevance": "A well-known rival for the kitchen counter may arrive in months. It has no screen, so it can't show a family the week at a glance, and its cameras will put privacy questions to every home device.",
+   "take": "Cameras, a microphone and no wake word. Most people call that a houseguest who never leaves. Its weak spot is that a family of four can't read a speaker. Get our camera and microphone answers ready before spring, because the question is coming to us too.",
+   "runtu": "I can't ask a speaker to show everyone who has practice on Thursday. And something that watches the kitchen without being called? I'd need a cover and an off switch before it got a spot on the counter.",
+   "zh": {
+    "published": "12月31日",
+    "title": "OpenAI 的第一款硬件据说春天见：便携音箱，带摄像头，没屏幕，也不用唤醒词",
+    "summary": "PYMNTS 援引《金融时报》报道，这款设备由前苹果设计师乔尼·艾维参与打造，不喊唤醒词也能对话。《金融时报》认为，这类一直开着、能看能录的设备，会考验大家的接受程度。PYMNTS 自己的研究显示，45% 的美国消费者愿意让 AI 代理替自己买东西，但 95% 至少有一项担心。",
+    "relevance": "几个月后，厨房台面上可能多一个名气很大的对手。它没有屏幕，没法让全家一眼看到这周的安排；它的摄像头，则会让所有家用设备都被追问隐私。",
+    "take": "有摄像头，有麦克风，还不用叫它，这不就是住下不走的客人吗？软肋也明显：没有屏，一家四口围着它，看不出周四谁有训练。摄像头和麦克风的问题，咱们春天之前就把答案备好，这一问迟早轮到 Kora。",
+    "runtu": "周四谁要训练，音箱可没法摆出来给全家看。没叫它，它也在厨房看着？先给我个镜头盖和关机键，再谈放哪儿。"
+   },
+   "rank": 6,
+   "id": "2027-01-01-06"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "smarthome",
+   "priority": "watch",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+   "published": "Dec 30",
+   "title": "A bad update cut power to some Samsung smart fridges in Korea, and Ars says gadget makers passed their mistakes to customers",
+   "summary": "Ars Technica looks back at 2026. In September a faulty update left some Samsung Bespoke AI fridges in Korea without power, and food spoiled just before the Chuseok holiday. In August, a server outage stopped some Petlibro pet feeders, though the company had said scheduled feeding would work through network errors. Weather station maker AcuRite moved a free sharing feature behind a subscription.",
+   "relevance": "Families will lean on a kitchen display the same way. If the internet drops or an update fails, today's calendar and dinner plan should still be on the screen.",
+   "take": "A fridge has one job, and an update managed to get it fired. Petlibro promised offline meals and delivered offline. Unplug the router in our office for a day, see what Kora still shows, and only advertise that.",
+   "runtu": "When the Wi-Fi goes out at 7 a.m., I still need to know who has gym. Keep today's plan on the screen no matter what. That's the feature I'd notice.",
+   "zh": {
+    "published": "12月30日",
+    "title": "一次更新让韩国部分三星智能冰箱断了电，Ars：厂商犯的错，买单的是用户",
+    "summary": "Ars Technica 盘点 2026 年的智能家电。9 月，一次出错的更新让韩国部分三星 Bespoke AI 冰箱断电，中秋前夕食物坏在里面。8 月，宠物喂食器 Petlibro 服务器故障，有些机器到点没出粮，而厂家之前说断网也能按时喂。气象站厂商 AcuRite 则把原本免费的数据分享挪进了订阅。",
+    "relevance": "厨房里的屏，一家人也会这么依赖。断网也好，更新失败也好，今天的日程和晚饭安排都该还在屏幕上。",
+    "take": "冰箱就一份差事，一次更新把它干下岗了。Petlibro 说断网照喂，结果断网是真的，照喂没有。咱们把办公室路由器拔一天，看看 Kora 还剩什么，宣传里就只写剩下的那些。",
+    "runtu": "早上七点断网，我照样得知道今天谁有体育课。别的先不管，今天的安排得一直在屏幕上。这种功能，我是真会念它的好。"
+   },
+   "rank": 7,
+   "id": "2027-01-01-07"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "Agency Reporter",
+   "url": "https://agencyreporter.com/samsung-ai-tv-home-screen-ads/",
+   "published": "Jan 1",
+   "title": "Samsung wants a TV that acts for every family member, and its pitch doesn't mention the ads it sells on that screen",
+   "summary": "Samsung's TV chief wrote on December 28 that future sets will understand what a household needs, with privacy and choice. Agency Reporter points out that the article never mentions advertising. Samsung already sells ads on the TV home screen, and in June said brands could soon buy them through automated tools. A Samsung executive called them \"premium, non-skippable placements.\" More is due at its January 4 event.",
+   "relevance": "The big screens in the home are turning into ad space. A family display with no ads is a promise people understand right away, as long as we can keep it.",
+   "take": "It learns your family's routines, and it also rents out the wall. Samsung calls that a companion. \"No ads, ever\" would do the work of a whole campaign. Decide whether Kora can say it in writing, ideally before Monday's show.",
+   "runtu": "The TV can have its ads, I've made my peace with that. The screen with my kids' names and school times is different. Nobody should be selling next to that.",
+   "zh": {
+    "published": "1月1日",
+    "title": "三星想让电视替全家人操心，却没提这块屏上正在卖广告",
+    "summary": "三星电视业务负责人 12 月 28 日撰文说，未来的电视会懂一家人需要什么，也会尊重隐私和选择。行业媒体 Agency Reporter 指出，通篇没提广告。三星早就在电视首页卖广告，6 月还说品牌很快能用自动化工具来买，一位高管称之为“不可跳过的优质位置”。1 月 4 日的发布会上会有更多消息。",
+    "relevance": "家里的大屏正在变成广告位。“家庭屏没有广告”这句话谁都听得懂，前提是我们守得住。",
+    "take": "一边学你家作息，一边把墙租出去，三星管这叫“陪伴”。“永远没有广告”，六个字抵得上一整轮投放。Kora 敢不敢白纸黑字写下来，趁周一三星开场之前定了吧。",
+    "runtu": "电视里有广告，我早认了。可写着孩子名字、几点放学的那块屏不一样，那旁边谁也别来吆喝。"
+   },
+   "rank": 8,
+   "id": "2027-01-01-08"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "competitors",
+   "priority": "fyi",
+   "source": "Apolosign, via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/apolosign-introduces-interactive-virtual-fish-130000763.html",
+   "published": "Dec 31",
+   "title": "Apolosign gives each family member a digital fish that grows with chores and shrinks when you skip a day",
+   "summary": "The Virtual Fish Tank launched on Apolosign's calendars on December 31. Finish at least one routine in a day and your fish goes up a level, to a maximum of five. Skip a day and it drops one. Users can also tap an on-screen hammer to make the fish react. The update adds custom colors and a New Year theme, and the company says its core features need no subscription.",
+   "relevance": "Kora has chores and a reward shop for kids. Apolosign is adding a daily reason to look at the screen, and it does so without a monthly fee.",
+   "take": "Last week Apolosign launched milestones that a missed day can't erase. This week, a fish that shrinks if you miss one. Pick a parenting style. Borrow the shared pet, skip the punishment, and let kids in our reward shop grow something that only goes up.",
+   "runtu": "The fish would work in most homes for about two weeks. Then someone gets the flu and comes back to a smaller fish and tears. Let it nap on sick days.",
+   "zh": {
+    "published": "12月31日",
+    "title": "Apolosign 给全家每人发一条电子鱼：做家务就长大，一天没做就缩水",
+    "summary": "“虚拟鱼缸”12 月 31 日上线 Apolosign 日历屏。一天里至少完成一项日常任务，鱼就升一级，最高五级；一天一项没做，就掉一级。屏幕上还有把小锤子，敲一下鱼会有反应。这次更新还加了自定义配色和新年主题，公司说核心功能不用订阅。",
+    "relevance": "Kora 有家务和孩子的奖励商店。Apolosign 在给大家找一个每天看屏幕的理由，而且不收月费。",
+    "take": "上周刚推出“漏一天也不清零”的里程碑，这周就来了条漏一天会缩水的鱼，唱红脸唱白脸它一家包了。全家养一只宠物，这点子可以借；罚就免了。咱们奖励商店里也养点什么，只长不缩。",
+    "runtu": "这鱼在多数人家能火两个礼拜。然后有孩子发烧躺两天，回来一看鱼小了，哇一声就哭。生病那几天，让鱼也睡会儿吧。"
+   },
+   "rank": 9,
+   "id": "2027-01-01-09"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "grocery",
+   "priority": "fyi",
+   "source": "Tasting Table",
+   "url": "https://www.tastingtable.com/2356745/can-you-buy-costco-groceries-online-without-membership/",
+   "published": "Dec 31",
+   "title": "You can order Costco groceries on Instacart without a membership, but you pay a 5% surcharge and higher prices",
+   "summary": "Tasting Table explains the catch. Non-members can order Costco groceries through Instacart or Uber Eats and get them the same day. Instacart adds a 5% non-member surcharge, item prices are higher than in the warehouse, and delivery fees come on top. Costco members avoid the surcharge by using Costco's own same-day site, which Instacart also runs.",
+   "relevance": "Kora sends families to Instacart. If a cart costs more than the same shop in person, people will blame the screen they tapped.",
+   "take": "Bulk savings, minus the savings. It's still a fair trade if you know you're making it. Show the fees and the store's markup note on Kora's cart before checkout, and ask once whether the family has a Costco membership.",
+   "runtu": "Some weeks I'll happily pay extra to skip that parking lot. Just show me how much extra. Then it's my choice, and I won't get a surprise on the card.",
+   "zh": {
+    "published": "12月31日",
+    "title": "没有会员也能在 Instacart 上买 Costco，只是要多付 5%，单价也更高",
+    "summary": "Tasting Table 把门道讲清楚了：没有会员的人，可以通过 Instacart 或 Uber Eats 买 Costco 的食品杂货，当天送到。代价是 Instacart 加收 5% 的非会员附加费，单价比店里高，另外还有配送费。有会员的话，走 Costco 自家的当日达网站就不收这笔附加费，那个网站背后也是 Instacart。",
+    "relevance": "Kora 会把用户带到 Instacart 下单。同一车东西比去店里贵，用户怪的是自己点的那块屏。",
+    "take": "来 Costco 图个便宜，结果便宜没跟着一起送来。明码标价的话，这买卖也说得过去。Kora 的购物车里，结账前就把费用和加价说明摆出来，再问一次家里有没有 Costco 会员。",
+    "runtu": "有些周末，多花点钱不用去抢那个停车位，我乐意。多花多少先告诉我，这钱就是我自己愿意出的，看账单也不会吓一跳。"
+   },
+   "rank": 10,
+   "id": "2027-01-01-10"
+  }
+ ]
+}

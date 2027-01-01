@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2027-01-01",
+   "number": 68,
+   "headline": "Pickle's staff can still read your chats, Bob Vila crowns Skylight, and OpenAI's camera speaker is tipped for spring",
+   "brief": "Pickle encrypts your passwords with a key made on your phone, but your conversations sit under its own key. Bob Vila tested five kitchen calendars and picked Skylight, with Kora missing from the list. Korean tests show AI assistants succeed where they have partners and stumble where they don't.",
+   "generated_at": "Daily run",
+   "item_count": 10,
+   "zh": {
+    "headline": "Pickle 员工仍能看你的聊天，Bob Vila 把第一给了 Skylight，OpenAI 带摄像头的音箱据说春天来",
+    "brief": "Pickle 用你手机上的密钥锁住密码，聊天记录的钥匙却在它自己手里。Bob Vila 实测五款厨房日历屏，Skylight 第一，Kora 没上榜。韩国的实测则说明，AI 助手接通了哪家服务，就在哪家办得成事。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2026-12-31",
    "number": 67,
    "headline": "An AI agent signed mom's name on an email to the teacher, Google is tipped to buy Instinct, and Everblog brings new fridge calendars to CES",
