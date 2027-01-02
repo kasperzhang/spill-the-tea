@@ -1,6 +1,19 @@
 {
  "issues": [
   {
+   "id": "2027-01-02",
+   "number": 69,
+   "headline": "Nori makes its screen cheaper if you subscribe, Skylight falls off the US chart, and most Koreans surveyed can't tell AI advice from an ad",
+   "brief": "Nori sells its family screen for $249 with the AI plan and $269 without it. A week after Christmas, no family calendar app is left in the US top 100, while recipe app ReciMe made the list. A Korean survey shows why any paid suggestion from an assistant needs a clear label.",
+   "generated_at": "Daily run",
+   "item_count": 9,
+   "zh": {
+    "headline": "Nori 不订会员反而更贵，Skylight 跌出美国前一百，过半韩国受访者分不清 AI 建议和广告",
+    "brief": "Nori 家庭屏带 AI 会员卖 249 美元，不带要 269。圣诞才过一周，美国免费榜前一百里已经没有家庭日历应用，菜谱应用 ReciMe 倒是榜上有名。韩国的调查则提醒大家：助手收了钱的推荐，得标清楚。",
+    "generated_at": "每日自动"
+   }
+  },
+  {
    "id": "2027-01-01",
    "number": 68,
    "headline": "Pickle's staff can still read your chats, Bob Vila crowns Skylight, and OpenAI's camera speaker is tipped for spring",

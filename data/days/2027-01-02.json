@@ -1,0 +1,242 @@
+{
+ "issue": {
+  "id": "2027-01-02",
+  "number": 69,
+  "headline": "Nori makes its screen cheaper if you subscribe, Skylight falls off the US chart, and most Koreans surveyed can't tell AI advice from an ad",
+  "brief": "Nori sells its family screen for $249 with the AI plan and $269 without it. A week after Christmas, no family calendar app is left in the US top 100, while recipe app ReciMe made the list. A Korean survey shows why any paid suggestion from an assistant needs a clear label.",
+  "generated_at": "Daily run",
+  "item_count": 9,
+  "zh": {
+   "headline": "Nori 不订会员反而更贵，Skylight 跌出美国前一百，过半韩国受访者分不清 AI 建议和广告",
+   "brief": "Nori 家庭屏带 AI 会员卖 249 美元，不带要 269。圣诞才过一周，美国免费榜前一百里已经没有家庭日历应用，菜谱应用 ReciMe 倒是榜上有名。韩国的调查则提醒大家：助手收了钱的推荐，得标清楚。",
+   "generated_at": "每日自动"
+  }
+ },
+ "items": [
+  {
+   "date": "2027-01-02",
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Nori",
+   "url": "https://heynori.com/familyhub",
+   "published": "Checked Jan 2",
+   "title": "Nori charges $20 less for its family screen if you take the AI plan with it",
+   "summary": "Nori's New Year sale lists its 15.6-inch Family Hub at $249 with a free month of Nori Plus, or $269 for the device alone. The page says it plainly: \"Skip the Plus Plan and pay more for your Family Hub.\" After the free month, Plus costs $59.90 a year. The sale countdown points to Sunday night, Pacific time.",
+   "relevance": "Nori ships to the US and Canada and offers most of what Kora does, from calendar sync to AI meal plans. It is now using the hardware price to push families into a subscription, and it has promised product previews at CES from January 6.",
+   "take": "Most companies charge you for the subscription. Nori fines you for refusing it. It's shameless, and it's also a tidy way to get a card on file before the box ships. Put our first-year total next to theirs, and make sure a parent can read it in five seconds.",
+   "runtu": "Twenty dollars off today, then a bill next month I'll have forgotten about. I'd take the deal, but I'd want the screen to remind me before it charges me.",
+   "deep_analysis": {
+    "what": "The bundle is $249, shown against a $319 list price, and includes one free month of Plus. The device alone is $269. Without Plus, families still get the shared calendar, tasks, rewards, recipes, shopping lists and manual meal plans for free. Plus adds the \"Hey Nori\" voice assistant, import from photos, emails and PDFs, and AI meal plans. It costs $7.99 a month or $59.90 a year. A desktop stand and wall mount are in the box. Nori will be at CES from January 6 to 9, at booth 53852 in the Venetian Expo.",
+    "impact": "The first year comes to about $309 with Plus, if you take the annual plan after the free month. That is $40 more than the device alone. The $20 gap is small, but it makes the subscription the default choice and the plain device the odd one. It also turns voice into a paid feature, while rewards and basic meal planning stay free. Skylight does the reverse with meal planning and keeps it in its paid plan. Families comparing screens this weekend will see three different answers to the same question: what do I get if I never subscribe?",
+    "next": [
+     "Write one line for the Kora product page that says what works with no subscription, and check it against Nori's free list.",
+     "Compare first-year and third-year totals for Kora, Nori, Skylight and Hearth, in both Canadian and US dollars.",
+     "Watch Nori's CES previews from January 6, and note any new screen size or price."
+    ]
+   },
+   "zh": {
+    "published": "1月2日查看",
+    "title": "Nori 家庭屏：带上 AI 会员 249 美元，不要会员反而贵 20",
+    "summary": "Nori 新年促销，15.6 英寸家庭屏带一个月免费 Plus 会员卖 249 美元，只买机器要 269 美元。页面写得很直白：不要 Plus，就得多付钱。免费期过后，Plus 每年 59.9 美元。按页面倒计时，促销到太平洋时间周日晚结束。",
+    "relevance": "Nori 在美国和加拿大都发货，从日历同步到 AI 排菜，功能跟 Kora 大面积重合。现在它拿硬件价格把用户往会员里推，还预告 1 月 6 日起在 CES 展示新东西。",
+    "take": "别家是订会员要加钱，它家是不订会员要罚款。脸皮是厚，算盘也是真精：机器还没发货，会员先开上了。咱们把 Kora 第一年总共花多少跟它并排列出来，要让家长五秒钟看明白。",
+    "runtu": "今天省二十，下个月扣钱的时候我早忘了。便宜我会占，不过扣费之前，这块屏最好先提醒我一声。",
+    "deep_analysis": {
+     "what": "套餐价 249 美元，划线原价 319，含一个月 Plus。单买机器 269 美元。不订 Plus，共享日历、任务、奖励、菜谱、购物清单和手动排菜照样免费。Plus 多出来的是 “Hey Nori” 语音助手、照片邮件 PDF 导入，还有 AI 排菜，每月 7.99 美元或每年 59.9 美元。桌面支架和壁挂件都在盒子里。CES 期间（1 月 6 日至 9 日），Nori 的展位在 Venetian Expo 53852 号。",
+     "impact": "免费月过后选年付，第一年总共约 309 美元，比只买机器多 40 美元。20 美元的差价不大，作用却不小：订会员成了顺手的选择，不订反倒显得奇怪。语音要付费，奖励和基础排菜免费；Skylight 正好相反，排菜要订会员才有。这个周末比价的家庭会拿同一个问题问每一家：我要是一直不订，能用什么？",
+     "next": [
+      "给 Kora 产品页写一句话，说清不订会员能用什么，再跟 Nori 的免费清单逐项对一遍。",
+      "把 Kora、Nori、Skylight、Hearth 的第一年和三年总花费列成表，加元美元各一份。",
+      "1 月 6 日起盯着 Nori 在 CES 的预览，看有没有新尺寸、新价格。"
+     ]
+    }
+   },
+   "rank": 1,
+   "id": "2027-01-02-01"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "competitors",
+   "priority": "high",
+   "source": "Apple App Store charts",
+   "url": "https://rss.marketingtools.apple.com/api/v2/us/apps/top-free/100/apps.json",
+   "published": "Checked Jan 2",
+   "title": "Skylight is out of the US top 100 a week after Christmas, and no family calendar app is left in it",
+   "summary": "We checked Apple's free iPhone app feed this morning. Skylight, #15 in the US on December 27 and #45 on December 29, is no longer in the top 100. Alexa has dropped out in the US too, and sits at #91 in Canada. Muse is #1 in the US and #2 in Canada. Ranks show download momentum, not sales or daily use.",
+   "relevance": "The gift rush is over in both countries. Families who got a screen are now finding out whether they still use it, and everyone else is making New Year's plans.",
+   "take": "From the top of the tree to the recycling bin in one week. To be fair, we weren't on the tree at all. New Year's planning is the next reason to download something, so get Kora's January offer in front of parents before school routines settle.",
+   "runtu": "Nobody in my house checks app charts. What counts is whether the calendar still has this week on it. Ask people on day ten, not day one.",
+   "zh": {
+    "published": "1月2日查看",
+    "title": "圣诞才过一周，Skylight 跌出美国前一百，榜上一款家庭日历都不剩",
+    "summary": "今早我们又查了苹果的免费 iPhone 应用榜。Skylight 12 月 27 日在美国排第 15，29 日第 45，现在前一百里已经找不到。Alexa 在美国也掉出去了，在加拿大排第 91。Muse 美国第一、加拿大第二。排名看的是下载势头，不等于销量，也不等于有人天天用。",
+    "relevance": "两国的送礼热都过去了。收到屏的家庭，正在试自己会不会一直用；没收到的，正在做新年计划。",
+    "take": "一周前还挂在圣诞树上，今天就跟包装纸一起进了回收箱。当然，咱们连树都没上过，也别笑得太大声。下一个让人下载应用的由头是新年计划，趁开学作息还没定下来，赶紧把 Kora 一月的活动推到家长眼前。",
+    "runtu": "我们家没人看排行榜，只看日历上有没有写这个星期的事。要问好不好用，别第一天问，第十天再来问。"
+   },
+   "rank": 2,
+   "id": "2027-01-02-02"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "PPC Land",
+   "url": "https://ppc.land/advice-or-an-ad-when-ai-recommends-57-of-koreans-surveyed-cant-tell/",
+   "published": "Dec 29",
+   "title": "57% of Koreans surveyed can't tell an AI's honest advice from an ad",
+   "summary": "South Korea's Fair Trade Commission surveyed about 500 adults from September to November. 56.8% said they can't tell a neutral AI product tip from a paid one, and 17.6% said they can. Another 38.8% didn't know an AI service might recommend things it profits from. The report sets no new rules and accuses no company.",
+   "relevance": "Kora suggests meals and builds shopping lists, so families may ask who chose the brand. A clear answer now costs little. It gets harder once money is involved.",
+   "take": "Ads used to have the decency to look like ads. Now they say \"great question\" first. Decide today that Kora labels any paid suggestion on the screen itself, and write it down before someone offers us money to forget.",
+   "runtu": "If it says buy this pasta, I want to know if that's because it's cheap, because we like it, or because someone paid. One small word on the list would do.",
+   "zh": {
+    "published": "12月29日",
+    "title": "AI 推荐的东西是不是广告？韩国调查里 57% 的人说分不清",
+    "summary": "韩国公平交易委员会在 9 月到 11 月调查了约 500 名成年人：56.8% 分不清 AI 给的是客观建议还是收了钱的推荐，只有 17.6% 说分得清。还有 38.8% 压根不知道，AI 可能会推荐跟自己有利益关系的东西。这份报告没定新规，也没点名哪家公司。",
+    "relevance": "Kora 会推荐菜、列购物清单，用户迟早要问：这牌子是谁挑的？现在说清楚很容易，等牵扯到钱再说就难了。",
+    "take": "以前的广告好歹长得像广告，现在的广告开口先夸你问得好。今天就把规矩定下来：Kora 上凡是收了钱的推荐，屏幕上直接标出来。趁还没人拿着钱来找咱们，先写成白纸黑字。",
+    "runtu": "它让我买这款意面，是因为便宜，因为我们家爱吃，还是因为有人给了钱？清单上标两个字就行，别让我猜。"
+   },
+   "rank": 3,
+   "id": "2027-01-02-03"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "competitors",
+   "priority": "watch",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "published": "Dec 31",
+   "title": "TechCrunch puts family assistant Ollie in its AI graveyard, and its CEO names Muse and Instinct as the heavyweights",
+   "summary": "TechCrunch's list of AI products that didn't make it includes Ollie, which turned school messages, calendars and group chats into texts for parents. It launched in June and closed on November 6. CEO Bill Lennon cited trouble standing out, slow growth and not raising enough money, and named \"heavyweights like Muse and Instinct\" as competition. Humane's AI Pin is on the list too.",
+   "relevance": "Ollie did one of Kora's core jobs, sorting a family's messages into a plan. It had good security credentials and still couldn't explain why a family needed it next to a big-name agent.",
+   "take": "Ollie was one of the first assistants with a serious security certificate. It now has a very secure tombstone. Nobody buys on paperwork, so finish this sentence in ten words: \"Muse can't do this for a family, and Kora can.\"",
+   "runtu": "I've moved our family's stuff to a new app before, and it eats a weekend. Before I do it again, show me how I get everything back out.",
+   "zh": {
+    "published": "12月31日",
+    "title": "TechCrunch 的 AI 墓地里多了家庭助手 Ollie，CEO 说对手是 Muse 和 Instinct 这种重量级",
+    "summary": "TechCrunch 列了一份没撑下来的 AI 产品名单，Ollie 在上面。它把学校通知、日历和群聊整理成短信发给家长，6 月上线，11 月 6 日关停。CEO Bill Lennon 说，产品很难脱颖而出，增长上不去，钱也没融够，还点名 Muse 和 Instinct 是重量级对手。名单上还有 Humane 的 AI Pin。",
+    "relevance": "把一家人的消息理成计划，Ollie 干的正是 Kora 的核心活。它的安全资质不差，却没讲清楚：有了大厂的代理，家里为什么还需要它。",
+    "take": "Ollie 是最早拿到正经安全认证的助手之一，如今墓碑也很安全。没有谁是冲着证书掏钱的。咱们用一句话把这个空填上：“这件事 Muse 替一家人办不了，Kora 能。”填不出来就接着想。",
+    "runtu": "全家的东西搬一次家，一个周末就没了。让我再搬一回可以，先告诉我，哪天想走，东西怎么拿得出来。"
+   },
+   "rank": 4,
+   "id": "2027-01-02-04"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "agents",
+   "priority": "watch",
+   "source": "PYMNTS",
+   "url": "https://pymnts.com/news/artificial-intelligence/2026/car-dealers-learn-ai-agents-drive-hard-bargains",
+   "published": "Dec 30",
+   "title": "Car buyers are sending AI agents to haggle, and dealers are learning to spot them",
+   "summary": "The Wall Street Journal, as reported by PYMNTS, finds US car buyers using AI agents to bargain with dealers by email and text. One service, CarEdge, writes to dealers under alias names. The agents push until they get details that salespeople avoid putting in writing. A BMW dealer in New Jersey says the bots want the best price and won't book appointments.",
+   "relevance": "Kora Plus also contacts businesses for families. Once dealers and shops start screening for bots, an agent that says who it is may get further than one using a made-up name.",
+   "take": "An industry famous for \"let me check with my manager\" has met something that never gets tired of waiting. Delicious. The fake names are the weak spot, though. Have Kora say it's an AI calling for a real customer, and track how often businesses still say yes.",
+   "runtu": "I'd happily skip a Saturday at the dealership. But if it writes to people for me, it should use my name, because I'm the one who has to pick up the car.",
+   "zh": {
+    "published": "12月30日",
+    "title": "美国人派 AI 去跟车行砍价，车行开始学着认机器人",
+    "summary": "PYMNTS 援引《华尔街日报》报道，美国买车的人开始用 AI 代理发邮件、发短信跟车行谈价。其中一家 CarEdge 会用化名联系经销商。这些代理会一直追问，直到对方把平时不愿落到纸面上的细节写出来。新泽西一家宝马经销店的总经理说，机器人只要最低价，不肯约时间到店。",
+    "relevance": "Kora Plus 也替用户联系商家。等商家都开始筛机器人，老实亮明身份的代理，可能比用假名的走得更远。",
+    "take": "车行最拿手的一句是“我去问问经理”，这回碰上个等多久都不嫌烦的。痛快。不过用假名迟早要吃亏。Kora 打电话就直说自己是 AI，替哪位真客户来问，再统计一下有多少商家照样愿意办。",
+    "runtu": "周六不用耗在车行，我求之不得。可它替我写信就该用我的名字，最后去提车的人是我呀。"
+   },
+   "rank": 5,
+   "id": "2027-01-02-05"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "grocery",
+   "priority": "watch",
+   "source": "App Store",
+   "url": "https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280",
+   "published": "Checked Jan 2",
+   "title": "The dinner app in the US top 100 this week is ReciMe, which turns TikTok recipes into a grocery list",
+   "summary": "ReciMe is #84 on Apple's free iPhone chart in the US and #5 in Food & Drink. It saves recipes from Instagram, TikTok, YouTube and Pinterest, plans the week, sorts the grocery list by aisle and lets you order groceries in the app. It claims 15 million users and has 362,000 US ratings averaging 4.8. Paid plans are listed from $6.99 to $59.99.",
+   "relevance": "January is when people decide to cook more, and this is what they're downloading. ReciMe starts with the recipe a parent already saved. Kora starts with a photo of the fridge.",
+   "take": "Skylight left the chart. An app for hoarding recipes you'll never cook walked in. It knows its customer. Test how many taps it takes to get a TikTok recipe onto Kora's dinner plan, then cut that number in half.",
+   "runtu": "I have forty saved recipes and we eat the same six. Put one on Tuesday and the missing ingredients on the list, and I might actually make it.",
+   "zh": {
+    "published": "1月2日查看",
+    "title": "新年第一周，挤进美国免费榜前一百的做饭应用是 ReciMe，专治收藏了不做",
+    "summary": "ReciMe 在美国 iPhone 免费榜排第 84，在美食佳饮类排第 5。它能存下 Instagram、TikTok、YouTube、Pinterest 上的菜谱，排一周的菜，按货架给购物清单分类，还能在应用里直接下单买菜。官方称有 1500 万用户，美区 36.2 万个评分，平均 4.8。付费选项标价 6.99 到 59.99 美元。",
+    "relevance": "每到一月，大家都发誓多做饭，下载的就是这种应用。ReciMe 从用户已经收藏的菜谱入手，Kora 从冰箱照片入手，路子不一样。",
+    "take": "Skylight 出榜，“收藏了等于会做”进榜，这家是真懂用户。咱们数一数，把一条 TikTok 菜谱放进 Kora 的晚餐计划要点几下，然后砍掉一半。",
+    "runtu": "收藏夹里四十道菜，端上桌的来回就那六道。你替我把其中一道排到周二，缺的料写进清单，没准我真就做了。"
+   },
+   "rank": 6,
+   "id": "2027-01-02-06"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "bigtech",
+   "priority": "watch",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+   "published": "Dec 31",
+   "title": "Apple's $95 million Siri privacy settlement sends out a second payment, often under $10",
+   "summary": "Some iPhone owners are getting a second, smaller payment from the settlement over Siri switching on by accident during private conversations. It covers US users of Siri devices from September 2014 to December 2024. The first round was capped at $20 a device. 9to5Mac's writer got $7.85 this time, and posts on social media show amounts under $10.",
+   "relevance": "Accidental wake-ups have now cost a voice assistant maker real money. Kora listens for \"Hey Kora\" in the kitchen, where families say the most.",
+   "take": "Ten years of accidental eavesdropping, and your share buys a sandwich. No drink. The lesson costs less than that: show clearly when Kora is listening, and let people see and delete anything it heard by mistake.",
+   "runtu": "Seven dollars won't make me feel better about what it heard. I want a light I can see from the stove, and an off switch my kids can find too.",
+   "zh": {
+    "published": "12月31日",
+    "title": "Siri 误听案 9500 万美元和解金发第二轮，很多人到手不足 10 美元",
+    "summary": "Siri 被指在私人谈话时误启动，苹果为此付了 9500 万美元和解金，现在第二轮小额赔款开始到账。对象是 2014 年 9 月到 2024 年 12 月用过 Siri 设备的美国用户。第一轮每台设备最多 20 美元，这一轮 9to5Mac 的作者收到 7.85 美元，社交平台上晒出来的也大多不到 10 美元。",
+    "relevance": "语音助手误唤醒，是真要赔钱的。Kora 在厨房里等着听 “Hey Kora”，偏偏一家人话最多的地方就是厨房。",
+    "take": "误听了十年，分到手够买个三明治，饮料自理。教训倒是比三明治还便宜：Kora 什么时候在听，要让人一眼看出来；听错了的，让用户自己查、自己删。",
+    "runtu": "七块多钱，可抹不平它听走的那些话。我要的是站在灶台边就能看见的灯，还有孩子也找得到的关闭键。"
+   },
+   "rank": 7,
+   "id": "2027-01-02-07"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "smarthome",
+   "priority": "fyi",
+   "source": "Tech Bytes",
+   "url": "https://techbytes.app/posts/what-to-expect-at-ces-2027/",
+   "published": "Jan 1",
+   "title": "CES preview: the next smart home wants to sense your family without an indoor camera",
+   "summary": "Tech Bytes, citing The Verge, expects CES exhibitors to push radar, Wi-Fi and radio sensing next week. These systems can tell a big dog from an intruder, keep the lights on when someone sits still, and watch for falls or breathing problems without indoor cameras. Home robots will be there too, with doubts about whether they can do real chores.",
+   "relevance": "Families may start to expect a home that knows who is around without filming them. That sets the bar for any kitchen screen with sensors or a microphone.",
+   "take": "So the pitch is: no camera, we just track your breathing. Much better. Radar is a real privacy gain only if someone explains it in plain words. Write Kora's own short list of what it senses and what it never does, and publish it during CES week.",
+   "runtu": "Lights that stay on while I'm reading, yes please. But if it knows who's in the kitchen, I'd like to know where that information goes.",
+   "zh": {
+    "published": "1月1日",
+    "title": "CES 前瞻：下一代智能家居想不装摄像头，也知道家里谁在动",
+    "summary": "Tech Bytes 援引 The Verge 的前瞻说，下周 CES 上，厂商会主推毫米波雷达、Wi-Fi 和射频感应。这类系统分得清半夜走过厨房的是大狗还是外人，人坐着不动时灯也不会灭，还能留意老人孩子有没有跌倒、呼吸是否正常，全程不用室内摄像头。家用机器人也会亮相，只是能不能真干家务，还得打个问号。",
+    "relevance": "以后大家可能会觉得，家里就该知道谁在，又不该拍下来。厨房里任何带传感器或麦克风的屏，都会被拿这把尺子量。",
+    "take": "翻译一下：放心，我们不拍你，只是数着你的呼吸。听着真踏实。雷达确实比摄像头少露点隐私，前提是有人肯用人话讲明白。CES 这周，咱们就把 Kora 感应什么、绝不感应什么列成短清单，公布出去。",
+    "runtu": "我看书的时候灯别自己灭，这个我要。可它既然知道谁在厨房，那这些消息送到哪儿去了，也得告诉我。"
+   },
+   "rank": 8,
+   "id": "2027-01-02-08"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "bigtech",
+   "priority": "fyi",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
+   "published": "Dec 31",
+   "title": "Apple ties AI search for home cameras to its bigger iCloud+ plans, starting at $9.99 a month for one camera",
+   "summary": "With iOS 27, iCloud+ plans of 2TB and up add written descriptions of camera clips and plain-language search. The $9.99 plan covers one camera, $29.99 covers two and $59.99 covers five. You also need a compatible camera, a home hub such as HomeView, and an iPhone that supports Apple Intelligence.",
+   "relevance": "Apple is selling home AI as part of a storage plan that many families already pay for. Any separate family subscription, ours included, now competes with a bill people have stopped noticing.",
+   "take": "One camera for ten dollars, two for thirty. Apple math. The clever part is hiding AI inside a bill nobody reads. Kora Plus doesn't have that cover, so send subscribers a monthly note on what it did for them: calls made, dinners planned, events added.",
+   "runtu": "I pay for storage because of the kids' photos, not to search the driveway. If it comes free with that, fine. I won't pay extra to find out it was the mail.",
+   "zh": {
+    "published": "12月31日",
+    "title": "苹果把家庭摄像头的 AI 搜索塞进大容量 iCloud+，每月 9.99 美元起，只管一台",
+    "summary": "iOS 27 起，2TB 及以上的 iCloud+ 套餐会给摄像头录像自动写文字说明，还能用大白话搜画面。9.99 美元档支持 1 台，29.99 美元 2 台，59.99 美元 5 台。另外还得有兼容的摄像头、HomeView 这类家居中枢，以及支持 Apple 智能的 iPhone。",
+    "relevance": "苹果把家庭 AI 打包进很多人本来就在交的存储费里。单独收费的家庭会员，包括咱们的，对手是一张大家早就不看的账单。",
+    "take": "一台十块，两台三十，苹果的算术一向自成一派。高明的是把 AI 藏进一张没人细看的账单。Kora Plus 没处藏，那就每月给会员发张小结：打了几通电话，排了几顿晚饭，加了几件日程。",
+    "runtu": "我买存储空间是为了放孩子的照片，又不是为了查谁从门口路过。顺带送的我就用，为了知道是快递来了再多掏钱，那不必。"
+   },
+   "rank": 9,
+   "id": "2027-01-02-09"
+  }
+ ]
+}
